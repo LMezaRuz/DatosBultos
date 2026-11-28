@@ -21912,10 +21912,6 @@
     "ItemName": "DULCE DE LECHE EL SOSIEGO 1X10 KG"
   },
   {
-    "ItemCode": "103980004",
-    "ItemName": "CABALLA AL NATURAL CAJA 24 UNIDADES (CAMANCHACA)"
-  },
-  {
     "ItemCode": "104010032",
     "ItemName": "SALSA TERIYAKY BAJA EN SODIO VIDRIO KIKKOMAN 12 X 296 ML"
   },
@@ -31520,10 +31516,6 @@
     "ItemName": "COSTILLAR DE CERDO AHUMADO 10 KG APROX (MM)"
   },
   {
-    "ItemCode": "200303015",
-    "ItemName": "CROQUETA MERLUZA APANADA EL GOLFO 60X100 GR"
-  },
-  {
     "ItemCode": "204140013",
     "ItemName": "PAN FRICA REBANADO 75X115GR"
   },
@@ -35974,10 +35966,6 @@
   {
     "ItemCode": "304760440",
     "ItemName": "POSTA NEGRA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
-  },
-  {
-    "ItemCode": "100002007",
-    "ItemName": "ACEITE BELMONT 12X1 LTS"
   },
   {
     "ItemCode": "304760446",
@@ -42452,10 +42440,6 @@
     "ItemName": "FOSFOROS COPIHUE 1X10 UN."
   },
   {
-    "ItemCode": "202670000",
-    "ItemName": "SOFRITO DIEZ PUNTOS 25X200 GR"
-  },
-  {
     "ItemCode": "400005007",
     "ItemName": "GUANTE MULTIUSO TALLA L 1X1 UN"
   },
@@ -42478,10 +42462,6 @@
   {
     "ItemCode": "100302002",
     "ItemName": "FANTA 6 X 1,5 LTS"
-  },
-  {
-    "ItemCode": "300154034",
-    "ItemName": "MARGARINA CALO 12X450"
   },
   {
     "ItemCode": "103880033",
@@ -43116,10 +43096,6 @@
     "ItemName": "JUGO NECTAR WATTS NARANJA 12X1 LT"
   },
   {
-    "ItemCode": "100002004",
-    "ItemName": "ACEITE MARAVILLA CHEF 12X1 LT"
-  },
-  {
     "ItemCode": "300353111",
     "ItemName": "GANSO PARAGUAY CAT. V - LOCAL X KG"
   },
@@ -43718,10 +43694,6 @@
   {
     "ItemCode": "300157028",
     "ItemName": "YOGURT GRIEGO OIKOS SABOR FRUTILLA 48X110"
-  },
-  {
-    "ItemCode": "300152006",
-    "ItemName": "MANTECA CRUCINA PANADERA 10X1"
   },
   {
     "ItemCode": "101201046",
@@ -47864,10 +47836,6 @@
     "ItemName": "PASTEL MOLTEN CHOCOLATE 1X36 UN"
   },
   {
-    "ItemCode": "300153001",
-    "ItemName": "MANTEQUILLA CALO 40X125"
-  },
-  {
     "ItemCode": "204010003",
     "ItemName": "SALSA ALFREDO GARLIC 6 X 2,3 KG"
   },
@@ -48950,5 +48918,37 @@
   {
     "ItemCode": "101002004",
     "ItemName": "CREMA COLUN UHT 12X1 LT."
+  },
+  {
+    "ItemCode": "103980004",
+    "ItemName": "CABALLA AL NATURAL CAJA 24 UNIDADES"
+  },
+  {
+    "ItemCode": "202670000",
+    "ItemName": "SOFRITO DIEZ PUNTOS 25X200 GR"
+  },
+  {
+    "ItemCode": "200303015",
+    "ItemName": "CROQUETA MERLUZA APANADA EL GOLFO 60X100 GR"
+  },
+  {
+    "ItemCode": "300152006",
+    "ItemName": "MANTECA CRUCINA PANADERA 10X1"
+  },
+  {
+    "ItemCode": "300153001",
+    "ItemName": "MANTEQUILLA CALO 40X125"
+  },
+  {
+    "ItemCode": "300154034",
+    "ItemName": "MARGARINA CALO 12X450"
+  },
+  {
+    "ItemCode": "100002007",
+    "ItemName": "ACEITE BELMONT 12X1 LTS"
+  },
+  {
+    "ItemCode": "100002004",
+    "ItemName": "ACEITE MARAVILLA CHEF 12X1 LT"
   }
 ]
