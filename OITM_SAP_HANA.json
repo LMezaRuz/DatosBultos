@@ -42592,10 +42592,6 @@
     "ItemName": "MARGARINA SOPROLE PAN 1X250 GR."
   },
   {
-    "ItemCode": "100303007",
-    "ItemName": "LIMONADA CONCENTRADA 4X5 LT"
-  },
-  {
     "ItemCode": "100302006",
     "ItemName": "SPRITE 6X1,5 LT"
   },
@@ -48124,10 +48120,6 @@
     "ItemName": "DURAZNO MITADES 24X580 GR"
   },
   {
-    "ItemCode": "300156001",
-    "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
     "ItemCode": "200051019",
     "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
   },
@@ -48856,10 +48848,6 @@
     "ItemName": "ALMENDRA LAMINADA 1X1 KG"
   },
   {
-    "ItemCode": "100556001",
-    "ItemName": "OREGANO ENTERO 1X250 GR"
-  },
-  {
     "ItemCode": "102660000",
     "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
   },
@@ -48950,5 +48938,17 @@
   {
     "ItemCode": "204150012",
     "ItemName": "MINI NAVETTE 100X15 GR"
+  },
+  {
+    "ItemCode": "100303007",
+    "ItemName": "LIMONADA CONCENTRADA 4X5 LT"
+  },
+  {
+    "ItemCode": "300156001",
+    "ItemName": "YOGURT NATURAL 1X1 LT."
+  },
+  {
+    "ItemCode": "100556001",
+    "ItemName": "OREGANO ENTERO 1X250 GR"
   }
 ]
