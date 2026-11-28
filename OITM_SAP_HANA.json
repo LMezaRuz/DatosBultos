@@ -39780,10 +39780,6 @@
     "ItemName": "GALLETA FRAC SABORES 36x110 GR"
   },
   {
-    "ItemCode": "103940023",
-    "ItemName": "MOSTAZA GRANO A LA ANTIGUA CLOVIS 6X770 GR"
-  },
-  {
     "ItemCode": "400011005",
     "ItemName": "ESPONJA DE ACERO 1X1 UN"
   },
@@ -41888,10 +41884,6 @@
     "ItemName": "ARROZ PARA SUSHI TUCAPEL 5X2 KG"
   },
   {
-    "ItemCode": "100600001",
-    "ItemName": "ATUN LOMITO AL AGUA 48X140 GR"
-  },
-  {
     "ItemCode": "200303019",
     "ItemName": "HAMBURGUESA MERLUZA APANADA EL GOLFO 52X200 GR"
   },
@@ -42190,10 +42182,6 @@
   {
     "ItemCode": "100951005",
     "ItemName": "HUEVO BLANCO MEDIANO 1X180 UN"
-  },
-  {
-    "ItemCode": "101355006",
-    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
   },
   {
     "ItemCode": "104670010",
@@ -42634,10 +42622,6 @@
   {
     "ItemCode": "100902007",
     "ItemName": "HARINA FORTALEZA PLUS (+) 1X25 KG"
-  },
-  {
-    "ItemCode": "101100031",
-    "ItemName": "CABELLO DE ANGEL CORTO CAROZZI 1X400 GR"
   },
   {
     "ItemCode": "100101012",
@@ -43192,10 +43176,6 @@
     "ItemName": "DURAZNO MITADES 24X580 GR"
   },
   {
-    "ItemCode": "100101017",
-    "ItemName": "ARROZ PREGRANEADO MIRAFLORES 10X1 KG"
-  },
-  {
     "ItemCode": "300350010",
     "ItemName": "ANTICUCHO CARNE MIXTO UND."
   },
@@ -43654,10 +43634,6 @@
   {
     "ItemCode": "203230006",
     "ItemName": "EMPANADA DE PINO DIEZ PUNTOS 10X10 UN"
-  },
-  {
-    "ItemCode": "101403009",
-    "ItemName": "PALMITOS ENTERO WASIL 24X400"
   },
   {
     "ItemCode": "100351006",
@@ -48272,10 +48248,6 @@
     "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
   },
   {
-    "ItemCode": "100101009",
-    "ItemName": "ARROZ G1 MIRAFLORES 10X1 KG"
-  },
-  {
     "ItemCode": "100152005",
     "ItemName": "SEMILLA DE SESAMO NEGRO 1X1 KG."
   },
@@ -48494,10 +48466,6 @@
   {
     "ItemCode": "101353019",
     "ItemName": "MAYONESA DELI HELLMANNS 6X1,94 KG"
-  },
-  {
-    "ItemCode": "103700006",
-    "ItemName": "LECHE CONDENSADA NESTLE 48X397 GR"
   },
   {
     "ItemCode": "100351011",
@@ -48764,10 +48732,6 @@
     "ItemName": "TE TWININGS ENGLISH BREAKFAST 20 GR 1X10 UN"
   },
   {
-    "ItemCode": "204790044",
-    "ItemName": "PRIMAVERA DE VERDURAS DIEZ PUNTOS 20X500 GR"
-  },
-  {
     "ItemCode": "103810010",
     "ItemName": "ALCOHOL HIGIENIZANTE 70° DEFORT 2X5 LT"
   },
@@ -48946,6 +48910,42 @@
   {
     "ItemCode": "200250041",
     "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
+  },
+  {
+    "ItemCode": "100101017",
+    "ItemName": "ARROZ PREGRANEADO MIRAFLORES 10X1 KG"
+  },
+  {
+    "ItemCode": "101403009",
+    "ItemName": "PALMITOS ENTERO WASIL 24X400"
+  },
+  {
+    "ItemCode": "103700006",
+    "ItemName": "LECHE CONDENSADA NESTLE 48X397 GR"
+  },
+  {
+    "ItemCode": "103940023",
+    "ItemName": "MOSTAZA GRANO A LA ANTIGUA CLOVIS 6X770 GR"
+  },
+  {
+    "ItemCode": "101100031",
+    "ItemName": "CABELLO DE ANGEL CORTO CAROZZI 1X400 GR"
+  },
+  {
+    "ItemCode": "101355006",
+    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
+  },
+  {
+    "ItemCode": "204790044",
+    "ItemName": "PRIMAVERA DE VERDURAS DIEZ PUNTOS 20X500 GR"
+  },
+  {
+    "ItemCode": "100600001",
+    "ItemName": "ATUN LOMITO AL AGUA 48X140 GR"
+  },
+  {
+    "ItemCode": "100101009",
+    "ItemName": "ARROZ G1 MIRAFLORES 10X1 KG"
   },
   {
     "ItemCode": "203210142",
