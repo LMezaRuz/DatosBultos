@@ -22640,10 +22640,6 @@
     "ItemName": "LOMO LISO AL VACIO CAT-V PARAGUAY LA TROPA BEEF 20 KG (APROX)"
   },
   {
-    "ItemCode": "102930009",
-    "ItemName": "CEREALCHOC DISPLAY 6X20X18 GR"
-  },
-  {
     "ItemCode": "100751052",
     "ItemName": "MERMELADA WATTS FRAMBUESA 6X1 KG"
   },
@@ -24086,10 +24082,6 @@
   {
     "ItemCode": "101202005",
     "ItemName": "PURE DE PAPAS KNORR 1X2 KG."
-  },
-  {
-    "ItemCode": "100852024",
-    "ItemName": "GALLETA TUAREG 35X120 GR"
   },
   {
     "ItemCode": "304760644",
@@ -27620,10 +27612,6 @@
     "ItemName": "ENTRAÑA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
   },
   {
-    "ItemCode": "203430014",
-    "ItemName": "ARANDANOS IQF RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "203430017",
     "ItemName": "FRUTILLA IQF RIO ALTO 5X1 KG"
   },
@@ -27786,10 +27774,6 @@
   {
     "ItemCode": "100450007",
     "ItemName": "ALGA NORI BLUE 1X100 UN."
-  },
-  {
-    "ItemCode": "204140008",
-    "ItemName": "MARRAQUETA HORNEADA CONGELADA 60X95 GR"
   },
   {
     "ItemCode": "103180000",
@@ -28430,10 +28414,6 @@
   {
     "ItemCode": "100351014",
     "ItemName": "CAFE CORONADO 24X170 GR"
-  },
-  {
-    "ItemCode": "204790019",
-    "ItemName": "BROCOLI SMART CHOICE 10X1 KG"
   },
   {
     "ItemCode": "304110001",
@@ -32304,10 +32284,6 @@
     "ItemName": "CAFE AMALFI EN CAPSULAS COMPATIBLE CON NESPRESSO 1X50 UN"
   },
   {
-    "ItemCode": "204100010",
-    "ItemName": "REINETA FILETE EL GOLFO 16X500 GR"
-  },
-  {
     "ItemCode": "102780005",
     "ItemName": "CAFE DESCAFEINADO MOLIDO 1X226.8 GR"
   },
@@ -32538,10 +32514,6 @@
   {
     "ItemCode": "304760636",
     "ItemName": "CHOCLILLO AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
-  },
-  {
-    "ItemCode": "203210042",
-    "ItemName": "CHURRASCO DE VACUNO DIEZ PUNTOS 25X120 GR (UN)"
   },
   {
     "ItemCode": "204090002",
@@ -44340,10 +44312,6 @@
     "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SECRETO DEL FRAILE 12X1 LTR"
   },
   {
-    "ItemCode": "200500079",
-    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
-  },
-  {
     "ItemCode": "200500035",
     "ItemName": "CHOCLO EN GRANO 16X1 KG"
   },
@@ -44666,10 +44634,6 @@
   {
     "ItemCode": "204300023",
     "ItemName": "PECHUGA DE POLLO S/H IQF S/MARINAR SADIA 12X1 KG"
-  },
-  {
-    "ItemCode": "204790020",
-    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
   },
   {
     "ItemCode": "303000002",
@@ -48072,10 +48036,6 @@
     "ItemName": "ALUSAFOIL ALUMINIO 1 X 7,5 MTS"
   },
   {
-    "ItemCode": "100559004",
-    "ItemName": "SAL FINA LOBOS 10X1 KG"
-  },
-  {
     "ItemCode": "100653001",
     "ItemName": "CASTAÑAS EN ALMIBAR FRASCO 1X1.150 GR."
   },
@@ -48234,10 +48194,6 @@
   {
     "ItemCode": "101305002",
     "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
-  },
-  {
-    "ItemCode": "101250001",
-    "ItemName": "QUINOA 1X1 KG"
   },
   {
     "ItemCode": "101009017",
@@ -48784,10 +48740,6 @@
     "ItemName": "MOSTAZA CAROZZI 10X1 KG"
   },
   {
-    "ItemCode": "100004005",
-    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
-  },
-  {
     "ItemCode": "101356002",
     "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
   },
@@ -48826,10 +48778,6 @@
   {
     "ItemCode": "202720041",
     "ItemName": "MINI MUFFIN CHIPS CHOCOLATES 80X20 GR"
-  },
-  {
-    "ItemCode": "200201032",
-    "ItemName": "MACARONS SURTIDOS BRIDOR 48X12 GR"
   },
   {
     "ItemCode": "100202002",
@@ -48950,5 +48898,57 @@
   {
     "ItemCode": "300152006",
     "ItemName": "MANTECA CRUCINA PANADERA 10X1"
+  },
+  {
+    "ItemCode": "204100010",
+    "ItemName": "REINETA FILETE EL GOLFO 16X500 GR"
+  },
+  {
+    "ItemCode": "200201032",
+    "ItemName": "MACARONS SURTIDOS BRIDOR 48X12 GR"
+  },
+  {
+    "ItemCode": "204140008",
+    "ItemName": "MARRAQUETA HORNEADA CONGELADA 60X95 GR"
+  },
+  {
+    "ItemCode": "102930009",
+    "ItemName": "CEREALCHOC DISPLAY 6X20X18 GR"
+  },
+  {
+    "ItemCode": "100004005",
+    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
+  },
+  {
+    "ItemCode": "100559004",
+    "ItemName": "SAL FINA LOBOS 10X1 KG"
+  },
+  {
+    "ItemCode": "200500079",
+    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
+  },
+  {
+    "ItemCode": "204790019",
+    "ItemName": "BROCOLI SMART CHOICE 10X1 KG"
+  },
+  {
+    "ItemCode": "204790020",
+    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
+  },
+  {
+    "ItemCode": "101250001",
+    "ItemName": "QUINOA 1X1 KG"
+  },
+  {
+    "ItemCode": "203210042",
+    "ItemName": "CHURRASCO DE VACUNO DIEZ PUNTOS 25X120 GR (UN)"
+  },
+  {
+    "ItemCode": "100852024",
+    "ItemName": "GALLETA TUAREG 35X120 GR"
+  },
+  {
+    "ItemCode": "203430014",
+    "ItemName": "ARANDANOS IQF RIO ALTO 5X1 KG"
   }
 ]
