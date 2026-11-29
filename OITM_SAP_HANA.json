@@ -27824,10 +27824,6 @@
     "ItemName": "PASAS MORENAS 1X100 GRS (P&H)"
   },
   {
-    "ItemCode": "100101007",
-    "ItemName": "ARROZ G2 GRAN SELECION TUCAPEL 10X1 KG"
-  },
-  {
     "ItemCode": "304760036",
     "ItemName": "ASADO CARNICERO  AL VACIO BRASIL CAT V LOCAL (CAJA 20 KG APROX.)"
   },
@@ -28406,10 +28402,6 @@
   {
     "ItemCode": "200303006",
     "ItemName": "MERLUZA AUSTRAL FILETE (AUSTRALIS) C/P S/E 1X10 KG"
-  },
-  {
-    "ItemCode": "300401004",
-    "ItemName": "QUESO CAMEMBERT 1X100 GR."
   },
   {
     "ItemCode": "300300009",
@@ -32170,10 +32162,6 @@
   {
     "ItemCode": "101201033",
     "ItemName": "BAVAROIS DE FRAMBUESA TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "100350003",
-    "ItemName": "CAFE KIMBO EN GRANO TOP FLAVOUR (100% ARABICA) 6X1 KG"
   },
   {
     "ItemCode": "100552004",
@@ -40436,10 +40424,6 @@
     "ItemName": "CEREALBAR CHIPS DE CHOCOLATE 6X20X21 GR."
   },
   {
-    "ItemCode": "100750008",
-    "ItemName": "MANJAR NESTLE BOLSA 12X1 KG"
-  },
-  {
     "ItemCode": "100150003",
     "ItemName": "AVENA INSTANTANEA  1X1 Kg"
   },
@@ -43020,10 +43004,6 @@
     "ItemName": "AGUA MINERAL CON GAS VITAL PET 12X600 CC."
   },
   {
-    "ItemCode": "101100027",
-    "ItemName": "ESPIRALES TRES COLORES 30X400 GR"
-  },
-  {
     "ItemCode": "303750002",
     "ItemName": "LECHE PROTEIN SHOT SABOR BERRIES PACK 6X100"
   },
@@ -43632,16 +43612,8 @@
     "ItemName": "CREMA PASTELERA TKF 1X1 KG"
   },
   {
-    "ItemCode": "100300007",
-    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
     "ItemCode": "204000007",
     "ItemName": "CHUNCHULES VACUNO CONG. KG (20 KG APROX.)"
-  },
-  {
-    "ItemCode": "100300006",
-    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
   },
   {
     "ItemCode": "100001008",
@@ -43698,10 +43670,6 @@
   {
     "ItemCode": "203190043",
     "ItemName": "PULLED PORK 8X1 KG"
-  },
-  {
-    "ItemCode": "204710001",
-    "ItemName": "TORTILLA DE TRIGO 12'' (30 CM) SYSCO 8X12 UN"
   },
   {
     "ItemCode": "204180017",
@@ -47868,10 +47836,6 @@
     "ItemName": "CEREZAS AL JUGO CON CAROZO 24X580 GR."
   },
   {
-    "ItemCode": "200500008",
-    "ItemName": "PASTA DE CHOCLO 7X1 KG."
-  },
-  {
     "ItemCode": "100558007",
     "ItemName": "LAUREL EN HOJAS 1X15 GR"
   },
@@ -48512,10 +48476,6 @@
     "ItemName": "ESPIRALES LUCCHETTI 30 UN X 400 GR"
   },
   {
-    "ItemCode": "101002004",
-    "ItemName": "CREMA COLUN UHT 12X1 LT."
-  },
-  {
     "ItemCode": "101100060",
     "ItemName": "CORBATAS LUCCHETTI 30X400 GR"
   },
@@ -48764,10 +48724,6 @@
     "ItemName": "MAYONESA REAL KRAFT 4X3,78 LT"
   },
   {
-    "ItemCode": "300351005",
-    "ItemName": "JAMON SERRANO 1X500 GR"
-  },
-  {
     "ItemCode": "300403009",
     "ItemName": "QUESO CREMA RENY PICOT 1 X 1,36 KG"
   },
@@ -48950,5 +48906,49 @@
   {
     "ItemCode": "103810005",
     "ItemName": "CLORO GEL DEFORT 2X5 LT"
+  },
+  {
+    "ItemCode": "100300007",
+    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "100300006",
+    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "100350003",
+    "ItemName": "CAFE KIMBO EN GRANO TOP FLAVOUR (100% ARABICA) 6X1 KG"
+  },
+  {
+    "ItemCode": "100750008",
+    "ItemName": "MANJAR NESTLE BOLSA 12X1 KG"
+  },
+  {
+    "ItemCode": "101100027",
+    "ItemName": "ESPIRALES TRES COLORES 30X400 GR"
+  },
+  {
+    "ItemCode": "100101007",
+    "ItemName": "ARROZ G2 GRAN SELECION TUCAPEL 10X1 KG"
+  },
+  {
+    "ItemCode": "204710001",
+    "ItemName": "TORTILLA DE TRIGO 12'' (30 CM) SYSCO 8X12 UN"
+  },
+  {
+    "ItemCode": "101002004",
+    "ItemName": "CREMA COLUN UHT 12X1 LT."
+  },
+  {
+    "ItemCode": "200500008",
+    "ItemName": "PASTA DE CHOCLO 7X1 KG."
+  },
+  {
+    "ItemCode": "300401004",
+    "ItemName": "QUESO CAMEMBERT 1X100 GR."
+  },
+  {
+    "ItemCode": "300351005",
+    "ItemName": "JAMON SERRANO 1X500 GR"
   }
 ]
