@@ -22112,10 +22112,6 @@
     "ItemName": "PANCETA DE CERDO MADURADA CONG. (CAJA DE 13 A 19 KG)"
   },
   {
-    "ItemCode": "200402019",
-    "ItemName": "EMPANADA MEDIA LUNA CON QUESO 70X50 GR"
-  },
-  {
     "ItemCode": "403810006",
     "ItemName": "LIMPIADOR CREMA BIODEGRADABLE VIRUTEX 12X750GR"
   },
@@ -41284,16 +41280,8 @@
     "ItemName": "PULPA DE CERDO KG (NV)"
   },
   {
-    "ItemCode": "103880018",
-    "ItemName": "MAYONESA TRAVERSO SACHET 300 X 8 GR"
-  },
-  {
     "ItemCode": "102780010",
     "ItemName": "CAFE KIMBO EN GRANO VENDING AUDACE 4X1 KG"
-  },
-  {
-    "ItemCode": "103670010",
-    "ItemName": "KETCHUP TRAVERSO SACHET 300 X 8 GR"
   },
   {
     "ItemCode": "101002008",
@@ -43434,10 +43422,6 @@
   {
     "ItemCode": "100951005",
     "ItemName": "HUEVO BLANCO MEDIANO 1X180 UN"
-  },
-  {
-    "ItemCode": "200200010",
-    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
   },
   {
     "ItemCode": "200500019",
@@ -47880,10 +47864,6 @@
     "ItemName": "PAPAS FRITAS KRYZPO ORIGINAL 8 DISPLAY x 6 UN 37 GRS"
   },
   {
-    "ItemCode": "200200032",
-    "ItemName": "PANAL DE MEMBRILLO 72X50 GR"
-  },
-  {
     "ItemCode": "200203008",
     "ItemName": "CIABATTA PARA SANDWICH TRADICIONAL BRIDOR 50X140 GR"
   },
@@ -48892,10 +48872,6 @@
     "ItemName": "BURRITOS 1X12X25 CM (640 GR)"
   },
   {
-    "ItemCode": "103940009",
-    "ItemName": "MOSTAZA TRAVERSO SACHET 300 X 8 GR"
-  },
-  {
     "ItemCode": "200003003",
     "ItemName": "GYOZAS DE POLLO 5X30 UN"
   },
@@ -48950,5 +48926,29 @@
   {
     "ItemCode": "100355011",
     "ItemName": "SYRUP MENTA MONIN 1X750 ML"
+  },
+  {
+    "ItemCode": "103940009",
+    "ItemName": "MOSTAZA TRAVERSO SACHET 300 X 8 GR"
+  },
+  {
+    "ItemCode": "103880018",
+    "ItemName": "MAYONESA TRAVERSO SACHET 300 X 8 GR"
+  },
+  {
+    "ItemCode": "103670010",
+    "ItemName": "KETCHUP TRAVERSO SACHET 300 X 8 GR"
+  },
+  {
+    "ItemCode": "200402019",
+    "ItemName": "EMPANADA MEDIA LUNA CON QUESO 70X50 GR"
+  },
+  {
+    "ItemCode": "200200010",
+    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
+  },
+  {
+    "ItemCode": "200200032",
+    "ItemName": "PANAL DE MEMBRILLO 72X50 GR"
   }
 ]
