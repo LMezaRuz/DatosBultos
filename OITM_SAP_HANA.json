@@ -35088,10 +35088,6 @@
     "ItemName": "YOGURT DAMASCO CALAN 48X110 GR"
   },
   {
-    "ItemCode": "102590002",
-    "ItemName": "FILETES DE ANCHOAS EN ACEITE ARCO IMP 6X700 GR"
-  },
-  {
     "ItemCode": "102840019",
     "ItemName": "CAFE ADESSO CLASICO EN CAPSULA COMPATIBLE (ESPRESSO POINT) 100 UN"
   },
@@ -35290,10 +35286,6 @@
   {
     "ItemCode": "203210140",
     "ItemName": "HAMBURGUESA DE VACUNO SMASH 32X113 GR"
-  },
-  {
-    "ItemCode": "304430008",
-    "ItemName": "QUESO CREMATTO POUCH 2X3,5 KG"
   },
   {
     "ItemCode": "203200018",
@@ -42804,10 +42796,6 @@
     "ItemName": "MAYONESA SUPREME HELLMANNS 6X1,9 KG"
   },
   {
-    "ItemCode": "300153003",
-    "ItemName": "MANTEQUILLA SIN SAL 1X250 GR."
-  },
-  {
     "ItemCode": "200100005",
     "ItemName": "HELADO SAN FCO. LUCUMA MANJAR (CREMA) 1 X 4,8 LTS"
   },
@@ -42830,10 +42818,6 @@
   {
     "ItemCode": "100304015",
     "ItemName": "NECTAR DE PIÑA 6X200 ML"
-  },
-  {
-    "ItemCode": "300157007",
-    "ItemName": "YOGURT NATURAL 1X800 GR"
   },
   {
     "ItemCode": "300154010",
@@ -47992,10 +47976,6 @@
     "ItemName": "PULPO ENTERO DEL NORTE NAC CALIBRE 2UP"
   },
   {
-    "ItemCode": "200302008",
-    "ItemName": "CAMARON IMP EC CRUDO PELADO DESV SMART CHOICE 36/40 1X1 KG"
-  },
-  {
     "ItemCode": "304760631",
     "ItemName": "LOMO LISO AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
@@ -48396,10 +48376,6 @@
     "ItemName": "SALMON FILETE PREMIUM 2/3 CON PIEL TRIM D AL VACIO KG"
   },
   {
-    "ItemCode": "100201003",
-    "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
-  },
-  {
     "ItemCode": "200250012",
     "ItemName": "PAPAS PREFRITAS STEAKHOUSE FARM FRITES 5X2,5 KG"
   },
@@ -48612,10 +48588,6 @@
     "ItemName": "JAMON DE PAVO AHUMADO LAMINADO 4X500 GR"
   },
   {
-    "ItemCode": "304440013",
-    "ItemName": "QUESO GAUDA LAMINADO BOLSON 4X2 KG"
-  },
-  {
     "ItemCode": "100302032",
     "ItemName": "SPRITE ZERO LATA 6X350 CC"
   },
@@ -48674,10 +48646,6 @@
   {
     "ItemCode": "200457001",
     "ItemName": "HAMBURGUESA DE VACUNO 32X100 GRS."
-  },
-  {
-    "ItemCode": "300153002",
-    "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
   },
   {
     "ItemCode": "100101014",
@@ -48788,10 +48756,6 @@
     "ItemName": "CAFE MOLIDO (100% ARABICA) 1X226.8 GR"
   },
   {
-    "ItemCode": "102660000",
-    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
-  },
-  {
     "ItemCode": "102660005",
     "ItemName": "AZUCAR GRANULADA GRADO-2 DAMA BLANCA 20X1 KG"
   },
@@ -48810,10 +48774,6 @@
   {
     "ItemCode": "104210035",
     "ItemName": "PASTA FETTUCCINE AL HUEVO ARCOORO IMP 10X500 GR"
-  },
-  {
-    "ItemCode": "100002004",
-    "ItemName": "ACEITE MARAVILLA CHEF 12X1 LT"
   },
   {
     "ItemCode": "100002005",
@@ -48950,5 +48910,45 @@
   {
     "ItemCode": "200500079",
     "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
+  },
+  {
+    "ItemCode": "200302008",
+    "ItemName": "CAMARON IMP EC CRUDO PELADO DESV SMART CHOICE 36/40 1X1 KG"
+  },
+  {
+    "ItemCode": "304440013",
+    "ItemName": "QUESO GAUDA LAMINADO BOLSON 4X2 KG"
+  },
+  {
+    "ItemCode": "102590002",
+    "ItemName": "FILETES DE ANCHOAS EN ACEITE ARCO IMP 6X700 GR"
+  },
+  {
+    "ItemCode": "100002004",
+    "ItemName": "ACEITE MARAVILLA CHEF 12X1 LT"
+  },
+  {
+    "ItemCode": "102660000",
+    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
+  },
+  {
+    "ItemCode": "100201003",
+    "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
+  },
+  {
+    "ItemCode": "300153003",
+    "ItemName": "MANTEQUILLA SIN SAL 1X250 GR."
+  },
+  {
+    "ItemCode": "300153002",
+    "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
+  },
+  {
+    "ItemCode": "304430008",
+    "ItemName": "QUESO CREMATTO POUCH 2X3,5 KG"
+  },
+  {
+    "ItemCode": "300157007",
+    "ItemName": "YOGURT NATURAL 1X800 GR"
   }
 ]
