@@ -31492,10 +31492,6 @@
     "ItemName": "BOLSA POUCH MOLIDA VACUNO DIEZ PUNTOS (250X300) 1X1700 UN"
   },
   {
-    "ItemCode": "403600000",
-    "ItemName": "VASO BIODEGRADABLE KIMBO 9 OZ 1X500 UN"
-  },
-  {
     "ItemCode": "404600007",
     "ItemName": "SERVILLETA NEGRA DINNER 12X150 UN SE70059"
   },
@@ -35086,10 +35082,6 @@
   {
     "ItemCode": "403040000",
     "ItemName": "VASO DE PAPEL KIMBO 25X40X8 OZ"
-  },
-  {
-    "ItemCode": "403600001",
-    "ItemName": "TAPA VASO KIMBO 9 OZ 1X2000 UN"
   },
   {
     "ItemCode": "403890000",
@@ -42952,10 +42944,6 @@
     "ItemName": "MAYONESA REAL KRAFT 15 OZ 12X394 GR"
   },
   {
-    "ItemCode": "404600008",
-    "ItemName": "SERVILLETA MESA BLANCA PREMIUM 50 UN 1X14 BLS (SE70060)"
-  },
-  {
     "ItemCode": "104210010",
     "ItemName": "LINGUINE (TALLARINES) IMP. BERRAK 2X5 KG"
   },
@@ -42974,10 +42962,6 @@
   {
     "ItemCode": "102610000",
     "ItemName": "ARROZ IMP. TUCAPEL BLUE BONNET G2 10X1 KG"
-  },
-  {
-    "ItemCode": "202730095",
-    "ItemName": "MINI CROISSANT BLEND 225X25 GR"
   },
   {
     "ItemCode": "103830005",
@@ -47772,10 +47756,6 @@
     "ItemName": "CAFE NESCAFE STICK 180 X1.8 GR"
   },
   {
-    "ItemCode": "200051023",
-    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "204700007",
     "ItemName": "CHEESECAKE DE OREO 14 PORCIONES"
   },
@@ -48198,10 +48178,6 @@
   {
     "ItemCode": "101354005",
     "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
-  },
-  {
-    "ItemCode": "204380016",
-    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
   },
   {
     "ItemCode": "100001007",
@@ -48724,10 +48700,6 @@
     "ItemName": "PULPA DE MARACUYA FINA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "200051019",
-    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "200500022",
     "ItemName": "BROCOLI IQF 6X1 KG."
   },
@@ -49022,5 +48994,33 @@
   {
     "ItemCode": "101355008",
     "ItemName": "SALSA INGLESA 1X1000 CC."
+  },
+  {
+    "ItemCode": "200051019",
+    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "204380016",
+    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
+  },
+  {
+    "ItemCode": "200051023",
+    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "403600001",
+    "ItemName": "TAPA VASO KIMBO 9 OZ 1X2000 UN"
+  },
+  {
+    "ItemCode": "403600000",
+    "ItemName": "VASO BIODEGRADABLE KIMBO 9 OZ 1X500 UN"
+  },
+  {
+    "ItemCode": "202730095",
+    "ItemName": "MINI CROISSANT BLEND 225X25 GR"
+  },
+  {
+    "ItemCode": "404600008",
+    "ItemName": "SERVILLETA MESA BLANCA PREMIUM 50 UN 1X14 BLS (SE70060)"
   }
 ]
