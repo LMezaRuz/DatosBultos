@@ -22304,10 +22304,6 @@
     "ItemName": "PULPA PIERNA CERDO DESHUESADA 98VL FRICASA (20 KG APROX)"
   },
   {
-    "ItemCode": "203210085",
-    "ItemName": "DESPUNTE VACUNO CADENAS KG (PMP)"
-  },
-  {
     "ItemCode": "103540002",
     "ItemName": "HARINA FINA 100% INTEGRAL WHOLE GRAIN 1X25 KG"
   },
@@ -27922,10 +27918,6 @@
   {
     "ItemCode": "101150055",
     "ItemName": "SOBRE PORTA SANDWICH JM 2.400 UN"
-  },
-  {
-    "ItemCode": "100850001",
-    "ItemName": "KIT KAT 4 FINGERS MILK 1X 41G"
   },
   {
     "ItemCode": "300100001",
@@ -34468,10 +34460,6 @@
     "ItemName": "LOMO LISO VACIO CAT-V BRASIL FRIBOI (20 KG APROX)(X-MAYOR)"
   },
   {
-    "ItemCode": "203190032",
-    "ItemName": "CARNE AL ROJO 5 KG(MM)"
-  },
-  {
     "ItemCode": "204530007",
     "ItemName": "SALMON EN PORCION CON PIEL EL GOLFO 20X500 GR"
   },
@@ -35998,10 +35986,6 @@
   {
     "ItemCode": "300154014",
     "ItemName": "MARGARINA DONA JUANITA 12X1KG"
-  },
-  {
-    "ItemCode": "102930015",
-    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
   },
   {
     "ItemCode": "200304001",
@@ -41804,10 +41788,6 @@
     "ItemName": "ACEITE CHEF PEPITA UVA 30x500  GR"
   },
   {
-    "ItemCode": "100903001",
-    "ItemName": "HARINA DE ARROZ 12 UN X  500 GRS"
-  },
-  {
     "ItemCode": "101358011",
     "ItemName": "TOMATE TRITURADO ITALIANO ARCO 1X10 KG"
   },
@@ -42488,10 +42468,6 @@
     "ItemName": "GALLETA OBLEA SABOR HELADO 1X140 GR."
   },
   {
-    "ItemCode": "100852007",
-    "ItemName": "GALLETA CHAMPAÑITA COSTA 1x85 gr"
-  },
-  {
     "ItemCode": "101008006",
     "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   },
@@ -42964,16 +42940,8 @@
     "ItemName": "LECHE SOPROLE ENTERA 12X1 LT"
   },
   {
-    "ItemCode": "100854010",
-    "ItemName": "PAPAS FRITAS KRYZPO ORIGINAL 8 DISPLAY x 6 UN 37 GRS"
-  },
-  {
     "ItemCode": "102490000",
     "ItemName": "ACEITE PARA FREIR CUKIT 100% MARAVILLA 1X5 LT"
-  },
-  {
-    "ItemCode": "100852008",
-    "ItemName": "GALLETA DE VINO 1X160 GR."
   },
   {
     "ItemCode": "102930008",
@@ -47072,10 +47040,6 @@
     "ItemName": "MERMELADA DE DAMASCO REGIMEL 1X200 GR"
   },
   {
-    "ItemCode": "203210101",
-    "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
-  },
-  {
     "ItemCode": "100202014",
     "ItemName": "ENDULZANTE IANSA CERO K  SUCRALOSA 1 X 250 ML"
   },
@@ -47190,10 +47154,6 @@
   {
     "ItemCode": "104210037",
     "ItemName": "PASTA LINGUINE N13 ARCOORO IMP 3X3 KG"
-  },
-  {
-    "ItemCode": "100250004",
-    "ItemName": "SALSA ESPAÑOLA MAGGI 1X1 KG."
   },
   {
     "ItemCode": "100100003",
@@ -48448,10 +48408,6 @@
     "ItemName": "PULPA DE FRAMBUESA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "200500026",
-    "ItemName": "PURE DE PALTA 1X1 KG."
-  },
-  {
     "ItemCode": "300153014",
     "ItemName": "MANTEQUILLA MINI POTE COLUN 1 X 200 UN X 10 GR"
   },
@@ -49022,5 +48978,49 @@
   {
     "ItemCode": "100559007",
     "ItemName": "SAL FINA 1X1 KG"
+  },
+  {
+    "ItemCode": "100250004",
+    "ItemName": "SALSA ESPAÑOLA MAGGI 1X1 KG."
+  },
+  {
+    "ItemCode": "100854010",
+    "ItemName": "PAPAS FRITAS KRYZPO ORIGINAL 8 DISPLAY x 6 UN 37 GRS"
+  },
+  {
+    "ItemCode": "100850001",
+    "ItemName": "KIT KAT 4 FINGERS MILK 1X 41G"
+  },
+  {
+    "ItemCode": "102930015",
+    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
+  },
+  {
+    "ItemCode": "203210101",
+    "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
+  },
+  {
+    "ItemCode": "203210085",
+    "ItemName": "DESPUNTE VACUNO CADENAS KG (PMP)"
+  },
+  {
+    "ItemCode": "203190032",
+    "ItemName": "CARNE AL ROJO 5 KG(MM)"
+  },
+  {
+    "ItemCode": "200500026",
+    "ItemName": "PURE DE PALTA 1X1 KG."
+  },
+  {
+    "ItemCode": "100852007",
+    "ItemName": "GALLETA CHAMPAÑITA COSTA 1x85 gr"
+  },
+  {
+    "ItemCode": "100852008",
+    "ItemName": "GALLETA DE VINO 1X160 GR."
+  },
+  {
+    "ItemCode": "100903001",
+    "ItemName": "HARINA DE ARROZ 12 UN X  500 GRS"
   }
 ]
