@@ -21964,10 +21964,6 @@
     "ItemName": "MUFFIN CON CHIPS DE CHOCOLATE FLOWPACK 20X110 GR"
   },
   {
-    "ItemCode": "302920000",
-    "ItemName": "PULPA PIERNA 59 REFRIGERADA 20 KG (APROX)"
-  },
-  {
     "ItemCode": "203190059",
     "ItemName": "BABY BACK RIBS SULITA (APROX 20 KG)"
   },
@@ -22298,10 +22294,6 @@
   {
     "ItemCode": "202620004",
     "ItemName": "ATUN EN TROZO IMP AL VACIO SMART CHOICE 10X500 GR"
-  },
-  {
-    "ItemCode": "202910075",
-    "ItemName": "PULPA PIERNA CERDO DESHUESADA 98VL FRICASA (20 KG APROX)"
   },
   {
     "ItemCode": "103540002",
@@ -43020,10 +43012,6 @@
     "ItemName": "MARGARINA CON SAL QUALY 12X500 GR"
   },
   {
-    "ItemCode": "200250041",
-    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
-  },
-  {
     "ItemCode": "202720006",
     "ItemName": "ROLLO DE CANELA GLASEADO 63X114 GR"
   },
@@ -43594,10 +43582,6 @@
   {
     "ItemCode": "204380021",
     "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
-  },
-  {
-    "ItemCode": "104670067",
-    "ItemName": "TE LIPTON ROYAL CEYLAN BLACK TB 16 X 50 BLS"
   },
   {
     "ItemCode": "202730076",
@@ -46772,10 +46756,6 @@
     "ItemName": "CHURRASCO DE VACUNO PAE FLOW PACK 1X30 UN (MM)"
   },
   {
-    "ItemCode": "100002005",
-    "ItemName": "ACEITE 100 % MARAVILLA 12X900 CC."
-  },
-  {
     "ItemCode": "103670005",
     "ItemName": "KETCHUP HEINZ FLEX 12X900 GR"
   },
@@ -46860,10 +46840,6 @@
     "ItemName": "QUESO MANTECOSO QUILQUE BARRA KG (3 KG APROX.)"
   },
   {
-    "ItemCode": "104670066",
-    "ItemName": "TE LIPTON ROYAL CEYLAN BLACK TB 16X100 BLS"
-  },
-  {
     "ItemCode": "200500021",
     "ItemName": "ESPINACA CONGELADA 1X1 KG."
   },
@@ -46910,10 +46886,6 @@
   {
     "ItemCode": "200455004",
     "ItemName": "SUPREMITAS (CHICKEN FINGERS) 2X3 KG"
-  },
-  {
-    "ItemCode": "100854012",
-    "ItemName": "PAPAS HILO TIKA 21X180 GR"
   },
   {
     "ItemCode": "200308003",
@@ -48196,10 +48168,6 @@
     "ItemName": "HABAS 15X1 KG"
   },
   {
-    "ItemCode": "204790043",
-    "ItemName": "POROTO VERDE CORTE FRANCES DIEZ PUNTOS 20X500 GR"
-  },
-  {
     "ItemCode": "204790020",
     "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
   },
@@ -48314,10 +48282,6 @@
   {
     "ItemCode": "202910063",
     "ItemName": "COSTILLAR DE CERDO BRASIL CONG. AURORA 25 KG (APROX)"
-  },
-  {
-    "ItemCode": "304760645",
-    "ItemName": "POSTA NEGRA AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
   },
   {
     "ItemCode": "203190007",
@@ -48948,10 +48912,6 @@
     "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
   },
   {
-    "ItemCode": "101356002",
-    "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
-  },
-  {
     "ItemCode": "101452004",
     "ItemName": "VINAGRE DE MANZANA TRAVERSO 4X5 LT 4% ACIDEZ"
   },
@@ -49000,14 +48960,6 @@
     "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
   },
   {
-    "ItemCode": "203210085",
-    "ItemName": "DESPUNTE VACUNO CADENAS KG (PMP)"
-  },
-  {
-    "ItemCode": "203190032",
-    "ItemName": "CARNE AL ROJO 5 KG(MM)"
-  },
-  {
     "ItemCode": "200500026",
     "ItemName": "PURE DE PALTA 1X1 KG."
   },
@@ -49022,5 +48974,53 @@
   {
     "ItemCode": "100903001",
     "ItemName": "HARINA DE ARROZ 12 UN X  500 GRS"
+  },
+  {
+    "ItemCode": "100002005",
+    "ItemName": "ACEITE 100 % MARAVILLA 12X900 CC."
+  },
+  {
+    "ItemCode": "104670066",
+    "ItemName": "TE LIPTON ROYAL CEYLAN BLACK TB 16X100 BLS"
+  },
+  {
+    "ItemCode": "204790043",
+    "ItemName": "POROTO VERDE CORTE FRANCES DIEZ PUNTOS 20X500 GR"
+  },
+  {
+    "ItemCode": "200250041",
+    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
+  },
+  {
+    "ItemCode": "100854012",
+    "ItemName": "PAPAS HILO TIKA 21X180 GR"
+  },
+  {
+    "ItemCode": "203210085",
+    "ItemName": "DESPUNTE VACUNO CADENAS KG (PMP)"
+  },
+  {
+    "ItemCode": "203190032",
+    "ItemName": "CARNE AL ROJO 5 KG(MM)"
+  },
+  {
+    "ItemCode": "302920000",
+    "ItemName": "PULPA PIERNA 59 REFRIGERADA 20 KG (APROX)"
+  },
+  {
+    "ItemCode": "202910075",
+    "ItemName": "PULPA PIERNA CERDO DESHUESADA 98VL FRICASA (20 KG APROX)"
+  },
+  {
+    "ItemCode": "101356002",
+    "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
+  },
+  {
+    "ItemCode": "104670067",
+    "ItemName": "TE LIPTON ROYAL CEYLAN BLACK TB 16 X 50 BLS"
+  },
+  {
+    "ItemCode": "304760645",
+    "ItemName": "POSTA NEGRA AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
   }
 ]
