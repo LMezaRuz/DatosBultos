@@ -31988,10 +31988,6 @@
     "ItemName": "PULPA DE DURAZNO RIO ALTO 5X1 KG."
   },
   {
-    "ItemCode": "103070006",
-    "ItemName": "FONDOS DE ALCACHOFA SMART CHOICE 6X900 GR"
-  },
-  {
     "ItemCode": "101150083",
     "ItemName": "SALSA QUESO CHEDDAR 12 UN X 1 KG"
   },
@@ -32306,10 +32302,6 @@
   {
     "ItemCode": "104680002",
     "ItemName": "TOALLA JUMBO PALANCA H/S TECNOPAPEL 2X250 MT"
-  },
-  {
-    "ItemCode": "200004004",
-    "ItemName": "SOPAIPILLA 9 CM 120UN X 40 GRS.APROX"
   },
   {
     "ItemCode": "101351023",
@@ -35006,10 +34998,6 @@
   {
     "ItemCode": "300353054",
     "ItemName": "PUNTA PICANA  KG (NV)"
-  },
-  {
-    "ItemCode": "102960006",
-    "ItemName": "CHOCOLATE EN POLVO KIT KAT 6X1,3 KG"
   },
   {
     "ItemCode": "203210106",
@@ -42372,10 +42360,6 @@
     "ItemName": "MANTEL NEGRO CHICO DOGGIS 1000 UN"
   },
   {
-    "ItemCode": "300403009",
-    "ItemName": "QUESO CREMA RENY PICOT 1 X 1,36 KG"
-  },
-  {
     "ItemCode": "100201001",
     "ItemName": "AZUCAR CUBO RUBIA IANSA 1X420 GR."
   },
@@ -42482,10 +42466,6 @@
   {
     "ItemCode": "100450006",
     "ItemName": "FIDEO DE ARROZ FINO 1X375 GR."
-  },
-  {
-    "ItemCode": "100700007",
-    "ItemName": "CREMA DE TOMATE (REND. 14 LT) TKF 1 X 1 KG"
   },
   {
     "ItemCode": "101250003",
@@ -43942,10 +43922,6 @@
   {
     "ItemCode": "300153011",
     "ItemName": "MANTEQUILLA CON SAL SOPROLE PAN 1X250 GR."
-  },
-  {
-    "ItemCode": "101402007",
-    "ItemName": "ALCAPARRAS 1X965 Gr"
   },
   {
     "ItemCode": "101100039",
@@ -46972,10 +46948,6 @@
     "ItemName": "PURE DE CASTAÑAS 1X1 KG"
   },
   {
-    "ItemCode": "100855003",
-    "ItemName": "CURRY 1X200 GR"
-  },
-  {
     "ItemCode": "101100001",
     "ItemName": "TALLARIN SAN REMO 25X400 GR 87"
   },
@@ -47544,10 +47516,6 @@
     "ItemName": "MOSTAZA JB 10x1KG"
   },
   {
-    "ItemCode": "101351007",
-    "ItemName": "AJI EN CREMA JB 10X1 KG"
-  },
-  {
     "ItemCode": "100904003",
     "ItemName": "LEVADURA EN POLVO 20X500 GR."
   },
@@ -47988,10 +47956,6 @@
     "ItemName": "CHUCHOCA 1X1 KG"
   },
   {
-    "ItemCode": "102680000",
-    "ItemName": "PREPARADO HELADO SOFT CALO FRUTILLA 12X1 L"
-  },
-  {
     "ItemCode": "200301003",
     "ItemName": "CALAMAR ANILLOS IMP 1x1 KG - LOCAL"
   },
@@ -48144,10 +48108,6 @@
     "ItemName": "VINO BLANCO TETRA 12X1 LT. 12°"
   },
   {
-    "ItemCode": "101352008",
-    "ItemName": "KETCHUP HELLMANNS FS 6X2 KG"
-  },
-  {
     "ItemCode": "204790054",
     "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
   },
@@ -48166,10 +48126,6 @@
   {
     "ItemCode": "101355008",
     "ItemName": "SALSA INGLESA 1X1000 CC."
-  },
-  {
-    "ItemCode": "101404002",
-    "ItemName": "TOMATE PELADO IMP. COPPOLA 6X2,5 KG"
   },
   {
     "ItemCode": "100201002",
@@ -48908,10 +48864,6 @@
     "ItemName": "POROTO HALLADO 10X1 KG."
   },
   {
-    "ItemCode": "100559007",
-    "ItemName": "SAL FINA 1X1 KG"
-  },
-  {
     "ItemCode": "100250005",
     "ItemName": "SALSA ESPAÑOLA TKF 1X1 KG"
   },
@@ -49022,5 +48974,53 @@
   {
     "ItemCode": "101150079",
     "ItemName": "SALSA DE CHOCOLATE SEMI AMARGO GYN 10 X 1 KG"
+  },
+  {
+    "ItemCode": "102680000",
+    "ItemName": "PREPARADO HELADO SOFT CALO FRUTILLA 12X1 L"
+  },
+  {
+    "ItemCode": "101351007",
+    "ItemName": "AJI EN CREMA JB 10X1 KG"
+  },
+  {
+    "ItemCode": "101352008",
+    "ItemName": "KETCHUP HELLMANNS FS 6X2 KG"
+  },
+  {
+    "ItemCode": "102960006",
+    "ItemName": "CHOCOLATE EN POLVO KIT KAT 6X1,3 KG"
+  },
+  {
+    "ItemCode": "100855003",
+    "ItemName": "CURRY 1X200 GR"
+  },
+  {
+    "ItemCode": "101402007",
+    "ItemName": "ALCAPARRAS 1X965 Gr"
+  },
+  {
+    "ItemCode": "300403009",
+    "ItemName": "QUESO CREMA RENY PICOT 1 X 1,36 KG"
+  },
+  {
+    "ItemCode": "103070006",
+    "ItemName": "FONDOS DE ALCACHOFA SMART CHOICE 6X900 GR"
+  },
+  {
+    "ItemCode": "100700007",
+    "ItemName": "CREMA DE TOMATE (REND. 14 LT) TKF 1 X 1 KG"
+  },
+  {
+    "ItemCode": "100559007",
+    "ItemName": "SAL FINA 1X1 KG"
+  },
+  {
+    "ItemCode": "101404002",
+    "ItemName": "TOMATE PELADO IMP. COPPOLA 6X2,5 KG"
+  },
+  {
+    "ItemCode": "200004004",
+    "ItemName": "SOPAIPILLA 9 CM 120UN X 40 GRS.APROX"
   }
 ]
