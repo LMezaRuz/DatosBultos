@@ -22580,10 +22580,6 @@
     "ItemName": "ALCACHOFAS ENTERAS Y MEDIANAS EN ACEITE ARCO IMP 12X720 ML"
   },
   {
-    "ItemCode": "102520002",
-    "ItemName": "ACEITUNA VERDE RELLENA C/PIMENTON MAIFRE 10X1 KG"
-  },
-  {
     "ItemCode": "103070019",
     "ItemName": "ALCAPARRAS CON TALLO EN VINAGRE IMP ITALCAR 12X720 ML"
   },
@@ -28196,10 +28192,6 @@
     "ItemName": "PANCETA DE CERDO S/PIEL C/HUESO IMP CONG (APROX 20KG)"
   },
   {
-    "ItemCode": "202910004",
-    "ItemName": "PULPA PIERNA DE CERDO DIEZ PUNTOS 10X800 GR"
-  },
-  {
     "ItemCode": "204300085",
     "ItemName": "ALITAS CROCANTES DE POLLO ALEGRA 6X1,5 KG"
   },
@@ -31594,10 +31586,6 @@
   {
     "ItemCode": "102560016",
     "ItemName": "AJI CREMA TRAVERSO SACHET 300 X 8 GR"
-  },
-  {
-    "ItemCode": "204090015",
-    "ItemName": "JAIBA MARMOLA CARNE ARTESANAL (CANCER EDWARDSII) 10X500 GR"
   },
   {
     "ItemCode": "101201042",
@@ -40048,10 +40036,6 @@
     "ItemName": "CAFIZA 1 X 1 UN"
   },
   {
-    "ItemCode": "200307007",
-    "ItemName": "ATLANTIC SALMON IVP FILETE TRIM D (INDUSTRIAL) KG"
-  },
-  {
     "ItemCode": "300404010",
     "ItemName": "GAUDA CALO LAMINADO 16X150G"
   },
@@ -41142,10 +41126,6 @@
   {
     "ItemCode": "204000019",
     "ItemName": "TRUTRO DE POLLO 1/4 EMPIRE 5X2,4 KG (KOSHER)"
-  },
-  {
-    "ItemCode": "300407001",
-    "ItemName": "QUESO PARMESANO TROZADO QUILLAYES 1X200 GR"
   },
   {
     "ItemCode": "400301034",
@@ -47948,10 +47928,6 @@
     "ItemName": "AJI JALAPEÑO LAMINADO 1 X 1 KG"
   },
   {
-    "ItemCode": "300351005",
-    "ItemName": "JAMON SERRANO 1X500 GR"
-  },
-  {
     "ItemCode": "101008001",
     "ItemName": "LECHE SOPROLE ENTERA 12X1 LT"
   },
@@ -48516,10 +48492,6 @@
     "ItemName": "CREMA PASTELERA TKF 1X1 KG"
   },
   {
-    "ItemCode": "300401004",
-    "ItemName": "QUESO CAMEMBERT 1X100 GR."
-  },
-  {
     "ItemCode": "101050001",
     "ItemName": "TORTILLA 1X12X18 CM.(330 GR)"
   },
@@ -49042,5 +49014,33 @@
   {
     "ItemCode": "200250015",
     "ItemName": "PAPAS PREFRITAS CRINKLE FARM FRITES 5X2,5 KG"
+  },
+  {
+    "ItemCode": "200307007",
+    "ItemName": "ATLANTIC SALMON IVP FILETE TRIM D (INDUSTRIAL) KG"
+  },
+  {
+    "ItemCode": "202910004",
+    "ItemName": "PULPA PIERNA DE CERDO DIEZ PUNTOS 10X800 GR"
+  },
+  {
+    "ItemCode": "204090015",
+    "ItemName": "JAIBA MARMOLA CARNE ARTESANAL (CANCER EDWARDSII) 10X500 GR"
+  },
+  {
+    "ItemCode": "102520002",
+    "ItemName": "ACEITUNA VERDE RELLENA C/PIMENTON MAIFRE 10X1 KG"
+  },
+  {
+    "ItemCode": "300407001",
+    "ItemName": "QUESO PARMESANO TROZADO QUILLAYES 1X200 GR"
+  },
+  {
+    "ItemCode": "300401004",
+    "ItemName": "QUESO CAMEMBERT 1X100 GR."
+  },
+  {
+    "ItemCode": "300351005",
+    "ItemName": "JAMON SERRANO 1X500 GR"
   }
 ]
