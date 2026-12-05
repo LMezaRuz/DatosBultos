@@ -28252,10 +28252,6 @@
     "ItemName": "SAL MINI PORCION BIDFOOD 2000X1GR"
   },
   {
-    "ItemCode": "100201002",
-    "ItemName": "AZUCAR MINI PORCION BIDFOOD 800X5GR"
-  },
-  {
     "ItemCode": "204300022",
     "ItemName": "TRUTRO ENTERO LOCAL 1X15 KG"
   },
@@ -28424,10 +28420,6 @@
     "ItemName": "CAJA PAPAS KIDS DOGGIS 1X300 UN"
   },
   {
-    "ItemCode": "204380021",
-    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
-  },
-  {
     "ItemCode": "102980006",
     "ItemName": "*** NO USAR *** GOMITA SOUR TROLLI 8 DISPLAY X 15 UN"
   },
@@ -28508,10 +28500,6 @@
     "ItemName": "COLIFLOR SMART CHOICE 10X1 KG"
   },
   {
-    "ItemCode": "204380034",
-    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "400301020",
     "ItemName": "CLAMSHELL HAMBURGUESA JUAN MAESTRO 1 X 400 UN"
   },
@@ -28530,10 +28518,6 @@
   {
     "ItemCode": "203430004",
     "ItemName": "MIX BERRIES CONGELADO 10X1 KG"
-  },
-  {
-    "ItemCode": "204380019",
-    "ItemName": "PULPA DE CHIRIMOYA RIO ALTO 5X1 KG."
   },
   {
     "ItemCode": "204380036",
@@ -36620,10 +36604,6 @@
     "ItemName": "ESENCIA DE VAINILLA GOURMET 1X1 LT"
   },
   {
-    "ItemCode": "400008004",
-    "ItemName": "LAVALOZA INDUSTRIAL DEFORT 2X5 LT"
-  },
-  {
     "ItemCode": "403130001",
     "ItemName": "GUANTE DE NITRILO NEGRO TALLA M 1X100 UN"
   },
@@ -41440,10 +41420,6 @@
     "ItemName": "MAYONESA REAL KRAFT 48 OZ 6X1,26 KG"
   },
   {
-    "ItemCode": "203190007",
-    "ItemName": "PULPA PIERNA DE CERDO CONG LOCAL 90VL X KG (20 KG APROX)"
-  },
-  {
     "ItemCode": "200100008",
     "ItemName": "HELADO SAN FCO. PISTACHO (CREMA) 1 X 4,8 LTS"
   },
@@ -43556,10 +43532,6 @@
     "ItemName": "ESPINACA CONGELADA 1X1 KG."
   },
   {
-    "ItemCode": "200500017",
-    "ItemName": "HABAS PELADAS 7X1 KG."
-  },
-  {
     "ItemCode": "204090008",
     "ItemName": "KANIKAMA EL GOLFO 40X200 GR"
   },
@@ -43698,10 +43670,6 @@
   {
     "ItemCode": "200401018",
     "ItemName": "PAN HAMBURGUESA NF BRIOCHE 210X80 GR"
-  },
-  {
-    "ItemCode": "304760447",
-    "ItemName": "POSTA PALETA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
   },
   {
     "ItemCode": "304760449",
@@ -43926,10 +43894,6 @@
   {
     "ItemCode": "203210132",
     "ItemName": "PLATEADA DE VACUNO AL VINO TINTO 2,5 KG (APROX)"
-  },
-  {
-    "ItemCode": "300353001",
-    "ItemName": "CHOCLILLO  AL VACIO BRASIL CAT V LOCAL (CAJA 20 KG APROX.)"
   },
   {
     "ItemCode": "400250005",
@@ -48732,10 +48696,6 @@
     "ItemName": "ARROZ PREGRANEADO 10X1 KG"
   },
   {
-    "ItemCode": "200460028",
-    "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
-  },
-  {
     "ItemCode": "300153001",
     "ItemName": "MANTEQUILLA CALO 40X125"
   },
@@ -49032,15 +48992,55 @@
     "ItemName": "QUESO GAUDA LAMINADO 1X1 KG (ID)"
   },
   {
-    "ItemCode": "204380016",
-    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
-  },
-  {
     "ItemCode": "100802002",
     "ItemName": "MIX TROPICAL FRUTISA 1X80 GR"
   },
   {
     "ItemCode": "204150002",
     "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
+  },
+  {
+    "ItemCode": "304760447",
+    "ItemName": "POSTA PALETA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
+  },
+  {
+    "ItemCode": "204380021",
+    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "204380016",
+    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
+  },
+  {
+    "ItemCode": "204380019",
+    "ItemName": "PULPA DE CHIRIMOYA RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "204380034",
+    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "400008004",
+    "ItemName": "LAVALOZA INDUSTRIAL DEFORT 2X5 LT"
+  },
+  {
+    "ItemCode": "300353001",
+    "ItemName": "CHOCLILLO  AL VACIO BRASIL CAT V LOCAL (CAJA 20 KG APROX.)"
+  },
+  {
+    "ItemCode": "200460028",
+    "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
+  },
+  {
+    "ItemCode": "203190007",
+    "ItemName": "PULPA PIERNA DE CERDO CONG LOCAL 90VL X KG (20 KG APROX)"
+  },
+  {
+    "ItemCode": "100201002",
+    "ItemName": "AZUCAR MINI PORCION BIDFOOD 800X5GR"
+  },
+  {
+    "ItemCode": "200500017",
+    "ItemName": "HABAS PELADAS 7X1 KG."
   }
 ]
