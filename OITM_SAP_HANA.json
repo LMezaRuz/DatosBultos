@@ -27040,10 +27040,6 @@
     "ItemName": "MUFFIN RELLENO DE FRUTOS ROJOS 20X95 GR"
   },
   {
-    "ItemCode": "202730044",
-    "ItemName": "MUFFIN RELLENO DE ARANDANOS 20X95 GR"
-  },
-  {
     "ItemCode": "202910028",
     "ItemName": "PULPA PIERNA DE CERDO DESHUESADA IMP. BRASIL (APROX 20 KG)"
   },
@@ -28374,10 +28370,6 @@
   {
     "ItemCode": "200460026",
     "ItemName": "MEDIA PECHUGA SIN HUESO SIN PIEL CONG. 1X15 KG APROX"
-  },
-  {
-    "ItemCode": "200250041",
-    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
   },
   {
     "ItemCode": "304850046",
@@ -32218,10 +32210,6 @@
   {
     "ItemCode": "104210012",
     "ItemName": "FUSULLI (ESPIRALES) IMP. BERRAK 20 X 400 GR"
-  },
-  {
-    "ItemCode": "103670005",
-    "ItemName": "KETCHUP HEINZ FLEX 12X900 GR"
   },
   {
     "ItemCode": "103530000",
@@ -47204,10 +47192,6 @@
     "ItemName": "ENDULZANTE STEVIA 1X100 UN."
   },
   {
-    "ItemCode": "204180001",
-    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
-  },
-  {
     "ItemCode": "100201016",
     "ItemName": "AZUCAR GRANULADA IMPORTADA 1X25 KG."
   },
@@ -47522,10 +47506,6 @@
   {
     "ItemCode": "100701005",
     "ItemName": "CALDO MAGGI CARNE 30X12X11 GR"
-  },
-  {
-    "ItemCode": "101354019",
-    "ItemName": "MOSTAZA HEINZ 10X 1KG"
   },
   {
     "ItemCode": "101403002",
@@ -48176,10 +48156,6 @@
     "ItemName": "CLAVO DE OLOR ENTERO 1X4 GR."
   },
   {
-    "ItemCode": "100350005",
-    "ItemName": "CAFE KIMBO EN GRANO EXTRA CREAM (60% ROBUSTA - 40% ARABICA) 6X1 KG"
-  },
-  {
     "ItemCode": "404360036",
     "ItemName": "PAÑO AMARILLO MULTIUSO 1X3 UN"
   },
@@ -48328,10 +48304,6 @@
     "ItemName": "BROCOLI IQF 6X1 KG."
   },
   {
-    "ItemCode": "102930015",
-    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
-  },
-  {
     "ItemCode": "100557007",
     "ItemName": "LAUREL EN HOJAS 1X5 GR"
   },
@@ -48470,10 +48442,6 @@
   {
     "ItemCode": "200307003",
     "ItemName": "SALMON FILETE PREMIUM 2/3 CON PIEL TRIM D AL VACIO KG"
-  },
-  {
-    "ItemCode": "200250039",
-    "ItemName": "PAPAS PREFRITAS PREMIUM CRUNCH 10MM FARM FRITES 6X2 KG"
   },
   {
     "ItemCode": "200307010",
@@ -48996,10 +48964,6 @@
     "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
   },
   {
-    "ItemCode": "101353038",
-    "ItemName": "MAYONESA KRAFT DELI 10X 1KG"
-  },
-  {
     "ItemCode": "101353008",
     "ItemName": "MAYONESA AGROSILVA 12X930 GR"
   },
@@ -49042,5 +49006,41 @@
   {
     "ItemCode": "304440016",
     "ItemName": "QUESO GAUDA LAMINADO 1X1 KG (ID)"
+  },
+  {
+    "ItemCode": "200250039",
+    "ItemName": "PAPAS PREFRITAS PREMIUM CRUNCH 10MM FARM FRITES 6X2 KG"
+  },
+  {
+    "ItemCode": "204180001",
+    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
+  },
+  {
+    "ItemCode": "100350005",
+    "ItemName": "CAFE KIMBO EN GRANO EXTRA CREAM (60% ROBUSTA - 40% ARABICA) 6X1 KG"
+  },
+  {
+    "ItemCode": "200250041",
+    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
+  },
+  {
+    "ItemCode": "102930015",
+    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
+  },
+  {
+    "ItemCode": "103670005",
+    "ItemName": "KETCHUP HEINZ FLEX 12X900 GR"
+  },
+  {
+    "ItemCode": "101353038",
+    "ItemName": "MAYONESA KRAFT DELI 10X 1KG"
+  },
+  {
+    "ItemCode": "101354019",
+    "ItemName": "MOSTAZA HEINZ 10X 1KG"
+  },
+  {
+    "ItemCode": "202730044",
+    "ItemName": "MUFFIN RELLENO DE ARANDANOS 20X95 GR"
   }
 ]
