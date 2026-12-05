@@ -24264,10 +24264,6 @@
     "ItemName": "PULPA DE LIMONADA RIO ALTO 5X1 KG"
   },
   {
-    "ItemCode": "100303003",
-    "ItemName": "CONCENTRADO SABOR NARANJA TRAVERSO 1X5 LT"
-  },
-  {
     "ItemCode": "104900009",
     "ItemName": "CONDIMENTO MALAYA BF 1X10 KG"
   },
@@ -35106,10 +35102,6 @@
   {
     "ItemCode": "204870023",
     "ItemName": "MOLLEJAS DE VACUNO CONG. 10X500 GR (MM)"
-  },
-  {
-    "ItemCode": "100300014",
-    "ItemName": "AGUA MINERAL SIN GAS PET PUYEHUE 12X500 CC"
   },
   {
     "ItemCode": "400250002",
@@ -47004,10 +46996,6 @@
     "ItemName": "CIABATTA PARA SANDWICH TRADICIONAL BRIDOR 50X140 GR"
   },
   {
-    "ItemCode": "100201016",
-    "ItemName": "AZUCAR GRANULADA IMPORTADA 1X25 KG."
-  },
-  {
     "ItemCode": "400001001",
     "ItemName": "BOLSA DE BASURA ROLLO 80X110 1X10 UN"
   },
@@ -47522,10 +47510,6 @@
   {
     "ItemCode": "203430009",
     "ItemName": "MIX BERRIES CONGELADO 5X1 KG"
-  },
-  {
-    "ItemCode": "100303004",
-    "ItemName": "CONCENTRADO SABOR MELON TRAVERSO 1X5 LT"
   },
   {
     "ItemCode": "200455003",
@@ -48178,10 +48162,6 @@
   {
     "ItemCode": "100559002",
     "ItemName": "SAL MINI PORCION BIDFOOD 2000X1GR"
-  },
-  {
-    "ItemCode": "100303005",
-    "ItemName": "CONCENTRADO SABOR PIÑA TRAVERSO 1X5 LT"
   },
   {
     "ItemCode": "100152004",
@@ -48928,14 +48908,6 @@
     "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
   },
   {
-    "ItemCode": "100303006",
-    "ItemName": "CONCENTRADO SABOR DURAZNO TRAVERSO 1X5 LT"
-  },
-  {
-    "ItemCode": "100303001",
-    "ItemName": "CONCENTRADO SABOR FRAMBUESA TRAVERSO 1X5 LT"
-  },
-  {
     "ItemCode": "100102012",
     "ItemName": "POROTO NEGRO 10X1 KG."
   },
@@ -49042,5 +49014,33 @@
   {
     "ItemCode": "101355008",
     "ItemName": "SALSA INGLESA 1X1000 CC."
+  },
+  {
+    "ItemCode": "100201016",
+    "ItemName": "AZUCAR GRANULADA IMPORTADA 1X25 KG."
+  },
+  {
+    "ItemCode": "100300014",
+    "ItemName": "AGUA MINERAL SIN GAS PET PUYEHUE 12X500 CC"
+  },
+  {
+    "ItemCode": "100303006",
+    "ItemName": "CONCENTRADO SABOR DURAZNO TRAVERSO 1X5 LT"
+  },
+  {
+    "ItemCode": "100303001",
+    "ItemName": "CONCENTRADO SABOR FRAMBUESA TRAVERSO 1X5 LT"
+  },
+  {
+    "ItemCode": "100303004",
+    "ItemName": "CONCENTRADO SABOR MELON TRAVERSO 1X5 LT"
+  },
+  {
+    "ItemCode": "100303003",
+    "ItemName": "CONCENTRADO SABOR NARANJA TRAVERSO 1X5 LT"
+  },
+  {
+    "ItemCode": "100303005",
+    "ItemName": "CONCENTRADO SABOR PIÑA TRAVERSO 1X5 LT"
   }
 ]
