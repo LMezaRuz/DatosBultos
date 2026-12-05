@@ -29368,10 +29368,6 @@
     "ItemName": "LOCOS COCIDOS CALIBRE 10-12 FRASCO 1X1 KG"
   },
   {
-    "ItemCode": "202910044",
-    "ItemName": "COSTILLAR DE CERDO CON MALAYA CONG. (CAJA 20 KG APROX)"
-  },
-  {
     "ItemCode": "202800001",
     "ItemName": "CALAMAR ANILLO REBOZADO A LA ROMANA 10X400 GR"
   },
@@ -31708,10 +31704,6 @@
     "ItemName": "RACK METALICO EXHIBICION MONIN"
   },
   {
-    "ItemCode": "103650021",
-    "ItemName": "NECTAR NARANJA WATTS 6X200 ML"
-  },
-  {
     "ItemCode": "402460001",
     "ItemName": "SET MEDIDORES CON MANILLA"
   },
@@ -31750,10 +31742,6 @@
   {
     "ItemCode": "403400003",
     "ItemName": "BOLSA POUCH MOLIDA VACUNO DIEZ PUNTOS (250X300) 1X1700 UN"
-  },
-  {
-    "ItemCode": "103650022",
-    "ItemName": "NECTAR MANZANA WATTS 6X200 ML"
   },
   {
     "ItemCode": "404680000",
@@ -39128,10 +39116,6 @@
     "ItemName": "TORK WIPE CENTERFEED TOALLA HS 6 X 300 MTS TO70018"
   },
   {
-    "ItemCode": "203200033",
-    "ItemName": "NUGGET DE POLLO SEARA 4X3 KG"
-  },
-  {
     "ItemCode": "204110000",
     "ItemName": "MOZZARELLA STICKS FARM FRITES (LOCAL) 6X1.5 KG"
   },
@@ -42096,10 +42080,6 @@
     "ItemName": "ASADO CARNICERO AL VACIO CAT-V IMP BRASIL NATURAFRIG 20KG (APROX"
   },
   {
-    "ItemCode": "200300001",
-    "ItemName": "ATUN STEAK IMP AL VACÍO SMART CHOICE 1X5 KG"
-  },
-  {
     "ItemCode": "100151005",
     "ItemName": "NESTUM 5 CEREALES 24X250 GR"
   },
@@ -42558,10 +42538,6 @@
   {
     "ItemCode": "400251007",
     "ItemName": "SERVILLETA XPRESSNAP BLANCA 12X500 UN SE70057"
-  },
-  {
-    "ItemCode": "400252002",
-    "ItemName": "TOALLA JUMBO AUTOCORTE 2X310 MT TO55038"
   },
   {
     "ItemCode": "400251005",
@@ -47432,10 +47408,6 @@
     "ItemName": "FILETE MERLUZA NAT APANADO EL GOLFO 16X500 GR"
   },
   {
-    "ItemCode": "204530039",
-    "ItemName": "SALMON EN TROZOS SIN PIEL B&P 10X500 GR"
-  },
-  {
     "ItemCode": "202820027",
     "ItemName": "CAMARON APANADO MARIPOSA PRECOCIDO C/COLA PELADO DESV 20X500 GR"
   },
@@ -48384,10 +48356,6 @@
     "ItemName": "PAPAS PREFRITAS PREMIUM CRUNCH 10MM FARM FRITES 6X2 KG"
   },
   {
-    "ItemCode": "203200017",
-    "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
-  },
-  {
     "ItemCode": "203210129",
     "ItemName": "CARNE MECHADA CAMPESTRE CONGELADA 8X1 KG"
   },
@@ -48784,10 +48752,6 @@
     "ItemName": "LAVALOZA INDUSTRIAL DEFORT 2X5 LT"
   },
   {
-    "ItemCode": "101050003",
-    "ItemName": "BURRITOS 1X12X28 CM. (810 GR)"
-  },
-  {
     "ItemCode": "101353011",
     "ItemName": "MAYONESA 10X930 GR"
   },
@@ -49042,5 +49006,41 @@
   {
     "ItemCode": "103880017",
     "ItemName": "MAYONESA REAL KRAFT 4X3,78 LT"
+  },
+  {
+    "ItemCode": "203200017",
+    "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
+  },
+  {
+    "ItemCode": "203200033",
+    "ItemName": "NUGGET DE POLLO SEARA 4X3 KG"
+  },
+  {
+    "ItemCode": "103650021",
+    "ItemName": "NECTAR NARANJA WATTS 6X200 ML"
+  },
+  {
+    "ItemCode": "103650022",
+    "ItemName": "NECTAR MANZANA WATTS 6X200 ML"
+  },
+  {
+    "ItemCode": "400252002",
+    "ItemName": "TOALLA JUMBO AUTOCORTE 2X310 MT TO55038"
+  },
+  {
+    "ItemCode": "101050003",
+    "ItemName": "BURRITOS 1X12X28 CM. (810 GR)"
+  },
+  {
+    "ItemCode": "200300001",
+    "ItemName": "ATUN STEAK IMP AL VACÍO SMART CHOICE 1X5 KG"
+  },
+  {
+    "ItemCode": "202910044",
+    "ItemName": "COSTILLAR DE CERDO CON MALAYA CONG. (CAJA 20 KG APROX)"
+  },
+  {
+    "ItemCode": "204530039",
+    "ItemName": "SALMON EN TROZOS SIN PIEL B&P 10X500 GR"
   }
 ]
