@@ -23940,10 +23940,6 @@
     "ItemName": "PATAS DE VACUNO TRADICION (20KGS APROX)"
   },
   {
-    "ItemCode": "204790029",
-    "ItemName": "PASTA DE CHOCLO CONDIMENTADA 10 X 1 KG"
-  },
-  {
     "ItemCode": "204870009",
     "ItemName": "HIGADO DE VACUNO TRADICION 20 KG"
   },
@@ -35524,10 +35520,6 @@
     "ItemName": "KETCHUP CAROZZI 10X1 KG"
   },
   {
-    "ItemCode": "200300003",
-    "ItemName": "ATUN LOMO IMP AL VACÍO SMART CHOICE KG"
-  },
-  {
     "ItemCode": "204300073",
     "ItemName": "FILETILLO DE POLLO IMP. CONG. IQF 12X1 KG."
   },
@@ -43236,10 +43228,6 @@
     "ItemName": "DURAZNO KG."
   },
   {
-    "ItemCode": "200051008",
-    "ItemName": "PULPA DE PIÑA MINUTO VERDE 10 X 1 KG"
-  },
-  {
     "ItemCode": "600002007",
     "ItemName": "BETARRAGAS KG."
   },
@@ -43398,10 +43386,6 @@
   {
     "ItemCode": "101355003",
     "ItemName": "ADEREZO QUESO CHEDDAR HELLMANNS 12X1 LT."
-  },
-  {
-    "ItemCode": "400105005",
-    "ItemName": "FILM ALUMINIO 30X100 MTS."
   },
   {
     "ItemCode": "600002004",
@@ -46496,14 +46480,6 @@
     "ItemName": "JALEA DE PIÑA (REND. 15 LT) TKF 1X1 KG"
   },
   {
-    "ItemCode": "100900006",
-    "ItemName": "CHUÑO 1X500 GR"
-  },
-  {
-    "ItemCode": "400105003",
-    "ItemName": "FILM PLASTICO 45X1400 MTS."
-  },
-  {
     "ItemCode": "600002026",
     "ItemName": "CIBOULETTE"
   },
@@ -47532,10 +47508,6 @@
     "ItemName": "PREPARADO HELADO SOFT CALO BOCADO 12X1 LT."
   },
   {
-    "ItemCode": "103700004",
-    "ItemName": "LECHE CONDENSADA NESTLE BOLSA 3X6 KG"
-  },
-  {
     "ItemCode": "101201011",
     "ItemName": "JALEA DE FRAMBUESA (REND. 15 LT) TKF 1X1 KG"
   },
@@ -47638,10 +47610,6 @@
   {
     "ItemCode": "400011002",
     "ItemName": "ESPONJA DORADA 1X3 UN. (1100338)"
-  },
-  {
-    "ItemCode": "300407004",
-    "ItemName": "QUESO REGGIANITO COLUN PIEZA KG (7 KG APROX)"
   },
   {
     "ItemCode": "400010015",
@@ -48308,10 +48276,6 @@
     "ItemName": "PULPA DE MARACUYA FINA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "200051017",
-    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "200051014",
     "ItemName": "PULPA DE CHIRIMOYA GUALLARAUCO 10X1 KG."
   },
@@ -48420,10 +48384,6 @@
     "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
   },
   {
-    "ItemCode": "100402001",
-    "ItemName": "VINO BLANCO TETRA 12X1 LT. 12°"
-  },
-  {
     "ItemCode": "100251002",
     "ItemName": "CALDO CONCENTRADO DE POLLO TKF 1X1 KG"
   },
@@ -48510,10 +48470,6 @@
   {
     "ItemCode": "302890012",
     "ItemName": "SALAME AHUMADO LAMINADO 1X1,6 KG"
-  },
-  {
-    "ItemCode": "204390003",
-    "ItemName": "PULPO ENTERO DEL NORTE NAC CALIBRE 2UP"
   },
   {
     "ItemCode": "203210129",
@@ -48800,10 +48756,6 @@
     "ItemName": "SALSA TABASCO ORIGINAL 1X60 ML"
   },
   {
-    "ItemCode": "101003002",
-    "ItemName": "CREMA VEGETAL DECOR UP 12X1 LT"
-  },
-  {
     "ItemCode": "302960000",
     "ItemName": "CHOCOLATE SUC. SICAO LECHE 12X800 GR (ILM-A99)"
   },
@@ -49042,5 +48994,53 @@
   {
     "ItemCode": "304760681",
     "ItemName": "FILETE PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
+  },
+  {
+    "ItemCode": "101003002",
+    "ItemName": "CREMA VEGETAL DECOR UP 12X1 LT"
+  },
+  {
+    "ItemCode": "103700004",
+    "ItemName": "LECHE CONDENSADA NESTLE BOLSA 3X6 KG"
+  },
+  {
+    "ItemCode": "200300003",
+    "ItemName": "ATUN LOMO IMP AL VACÍO SMART CHOICE KG"
+  },
+  {
+    "ItemCode": "200051017",
+    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051008",
+    "ItemName": "PULPA DE PIÑA MINUTO VERDE 10 X 1 KG"
+  },
+  {
+    "ItemCode": "100900006",
+    "ItemName": "CHUÑO 1X500 GR"
+  },
+  {
+    "ItemCode": "204390003",
+    "ItemName": "PULPO ENTERO DEL NORTE NAC CALIBRE 2UP"
+  },
+  {
+    "ItemCode": "400105005",
+    "ItemName": "FILM ALUMINIO 30X100 MTS."
+  },
+  {
+    "ItemCode": "400105003",
+    "ItemName": "FILM PLASTICO 45X1400 MTS."
+  },
+  {
+    "ItemCode": "204790029",
+    "ItemName": "PASTA DE CHOCLO CONDIMENTADA 10 X 1 KG"
+  },
+  {
+    "ItemCode": "300407004",
+    "ItemName": "QUESO REGGIANITO COLUN PIEZA KG (7 KG APROX)"
+  },
+  {
+    "ItemCode": "100402001",
+    "ItemName": "VINO BLANCO TETRA 12X1 LT. 12°"
   }
 ]
