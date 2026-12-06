@@ -22580,10 +22580,6 @@
     "ItemName": "GALLETA BISCOFF LOTUS DULCE 10X250 GR"
   },
   {
-    "ItemCode": "104690004",
-    "ItemName": "TOMATE TRITURADO ARCO ORO IMP 3X5 KG"
-  },
-  {
     "ItemCode": "103830012",
     "ItemName": "MANJAR EN BARRA LONCOLECHE DISPLAY 20X35 GR"
   },
@@ -31886,10 +31882,6 @@
   {
     "ItemCode": "103670005",
     "ItemName": "KETCHUP HEINZ FLEX 12X900 GR"
-  },
-  {
-    "ItemCode": "204380023",
-    "ItemName": "PULPA DE MELON TUNA RIO ALTO 5X1 KG."
   },
   {
     "ItemCode": "103260004",
@@ -43516,10 +43508,6 @@
     "ItemName": "CREMELL PIE DE LIMON TKF 1X1 KG"
   },
   {
-    "ItemCode": "200051016",
-    "ItemName": "PULPA DE FRAMBUESA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "300406003",
     "ItemName": "QUESO MOZZARELLA GRANULADO 1X1 KG"
   },
@@ -44194,10 +44182,6 @@
   {
     "ItemCode": "200051020",
     "ItemName": "PULPA DE MARACUYA CON PEPA GUALLARAUCO 10X1 KG."
-  },
-  {
-    "ItemCode": "200051014",
-    "ItemName": "PULPA DE CHIRIMOYA GUALLARAUCO 10X1 KG."
   },
   {
     "ItemCode": "200100003",
@@ -47316,10 +47300,6 @@
     "ItemName": "JUREL NATURAL NAC. EN CONSERVA  24X425 GR"
   },
   {
-    "ItemCode": "100555004",
-    "ItemName": "TOMATE DESHIDRATADO 1X500 GR"
-  },
-  {
     "ItemCode": "100751049",
     "ItemName": "MERMELADA DE FRUTILLA PORCION 192X20 GR."
   },
@@ -48068,10 +48048,6 @@
     "ItemName": "PULPA DE PIÑA MINUTO VERDE 10 X 1 KG"
   },
   {
-    "ItemCode": "200051028",
-    "ItemName": "PULPA DE NARANJA GUALLARAUCO 10X1 KG"
-  },
-  {
     "ItemCode": "200051018",
     "ItemName": "PULPA DE JUGO LIMON GUALLARAUCO 10X1 KG."
   },
@@ -48520,18 +48496,6 @@
     "ItemName": "QUESO AZUL RUEDA SANTA ROSA 2,7 KG (APROX)"
   },
   {
-    "ItemCode": "200051019",
-    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
-  },
-  {
-    "ItemCode": "200051021",
-    "ItemName": "PULPA DE MARACUYA FINA GUALLARAUCO 10X1 KG."
-  },
-  {
-    "ItemCode": "200051023",
-    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "100750005",
     "ItemName": "MANJAR COLUN BOLSA 1X1 KG"
   },
@@ -48968,10 +48932,6 @@
     "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
   },
   {
-    "ItemCode": "200051017",
-    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "200002007",
     "ItemName": "EMPANADITA RAVIOLERA EXTRA QUESO PARA FREIR 1X192 UN"
   },
@@ -49042,5 +49002,45 @@
   {
     "ItemCode": "202910016",
     "ItemName": "LOMO CENTRO DE CERDO CONG. BRASIL X KG (APROX. 20 KG)"
+  },
+  {
+    "ItemCode": "200051014",
+    "ItemName": "PULPA DE CHIRIMOYA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051016",
+    "ItemName": "PULPA DE FRAMBUESA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051017",
+    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051019",
+    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051021",
+    "ItemName": "PULPA DE MARACUYA FINA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "204380023",
+    "ItemName": "PULPA DE MELON TUNA RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "200051028",
+    "ItemName": "PULPA DE NARANJA GUALLARAUCO 10X1 KG"
+  },
+  {
+    "ItemCode": "200051023",
+    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "104690004",
+    "ItemName": "TOMATE TRITURADO ARCO ORO IMP 3X5 KG"
+  },
+  {
+    "ItemCode": "100555004",
+    "ItemName": "TOMATE DESHIDRATADO 1X500 GR"
   }
 ]
