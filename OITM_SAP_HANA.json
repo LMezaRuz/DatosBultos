@@ -27548,10 +27548,6 @@
     "ItemName": "CHOCLILLO PARAGUAY CAT V LOCAL (CAJA DE 20 KG APROX)"
   },
   {
-    "ItemCode": "202730006",
-    "ItemName": "MINI DONUT CHOCOLATE 110X20 GR (25560)"
-  },
-  {
     "ItemCode": "204140005",
     "ItemName": "MINI PAN AMASADO INTEGRAL 125X40 GR"
   },
@@ -34304,10 +34300,6 @@
     "ItemName": "MERLUZA AUSTRAL EN CUBOS 25X200 GR"
   },
   {
-    "ItemCode": "304430000",
-    "ItemName": "QUESO CREMA SMART CHOICE 12X1,36 KG"
-  },
-  {
     "ItemCode": "300353010",
     "ItemName": "ABASTERO AL VACIO CAT V BRASIL (20 KG APROX)"
   },
@@ -35832,10 +35824,6 @@
     "ItemName": "PAN MOLDE INTEGRAL TRADICIONAL 14X14 CM CONGELADO 4X2,6 KG"
   },
   {
-    "ItemCode": "200200010",
-    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
-  },
-  {
     "ItemCode": "104010066",
     "ItemName": "ADEREZO MOSTAZA MIEL 10X48 OZ"
   },
@@ -36078,10 +36066,6 @@
   {
     "ItemCode": "200500062",
     "ItemName": "PURE DE PALTA 8X500 G."
-  },
-  {
-    "ItemCode": "204140007",
-    "ItemName": "PAN MOLDE SANDWICH INTEGRAL 6X800 GR"
   },
   {
     "ItemCode": "101009010",
@@ -39424,10 +39408,6 @@
     "ItemName": "HAMBURGUESA DE VACUNO SMASH 32X113 GR"
   },
   {
-    "ItemCode": "202720040",
-    "ItemName": "MIX GALLETA ARTESANAL 60 UN"
-  },
-  {
     "ItemCode": "101300002",
     "ItemName": "CHOCOLATE DULCE EN POLVO 1X1 KG."
   },
@@ -39774,10 +39754,6 @@
   {
     "ItemCode": "300002002",
     "ItemName": "CHOCOLATE SUC. SICAO AMARGO 10 KG (ILD-009)"
-  },
-  {
-    "ItemCode": "200200032",
-    "ItemName": "PANAL DE MEMBRILLO 72X50 GR"
   },
   {
     "ItemCode": "300151001",
@@ -40138,10 +40114,6 @@
   {
     "ItemCode": "101009030",
     "ItemName": "CAPUCCINO LONCO 12X1"
-  },
-  {
-    "ItemCode": "204140004",
-    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
   },
   {
     "ItemCode": "500001004",
@@ -43224,10 +43196,6 @@
     "ItemName": "GYOZA DE CAMARON DIEZ PUNTOS 5X30 UN"
   },
   {
-    "ItemCode": "303850003",
-    "ItemName": "MANTEQUILLA PORCION TONADITA 300 UN X 10 GRS"
-  },
-  {
     "ItemCode": "204090002",
     "ItemName": "CHORITO COCIDO CONGELADO 20X500 GRS"
   },
@@ -43334,10 +43302,6 @@
   {
     "ItemCode": "202820011",
     "ItemName": "CAMARON IMP CHINO COCIDO PELADO 100/200 10X1 KG"
-  },
-  {
-    "ItemCode": "200200033",
-    "ItemName": "REJILLA PASTELERA X 72 UN"
   },
   {
     "ItemCode": "200250015",
@@ -44342,10 +44306,6 @@
   {
     "ItemCode": "100600003",
     "ItemName": "ATUN LOMITO AGUA GALON 1X1.800 GR."
-  },
-  {
-    "ItemCode": "100754001",
-    "ItemName": "DULCE DE MEMBRILLO 1X1 KG"
   },
   {
     "ItemCode": "101004001",
@@ -47964,10 +47924,6 @@
     "ItemName": "TE LIPTON ROYAL CEYLAN BLACK TB 16X100 BLS"
   },
   {
-    "ItemCode": "204140006",
-    "ItemName": "PAN MOLDE SANDWICH BLANCO 6X800 GR"
-  },
-  {
     "ItemCode": "100557018",
     "ItemName": "AZAFRAN EN HEBRA 1X1 GR"
   },
@@ -48704,10 +48660,6 @@
     "ItemName": "MIEL DE ABEJAS 1X1 KG"
   },
   {
-    "ItemCode": "100750005",
-    "ItemName": "MANJAR COLUN BOLSA 1X1 KG"
-  },
-  {
     "ItemCode": "100559007",
     "ItemName": "SAL FINA 1X1 KG"
   },
@@ -49042,5 +48994,53 @@
   {
     "ItemCode": "100350003",
     "ItemName": "CAFE KIMBO EN GRANO TOP FLAVOUR (100% ARABICA) 6X1 KG"
+  },
+  {
+    "ItemCode": "100750005",
+    "ItemName": "MANJAR COLUN BOLSA 1X1 KG"
+  },
+  {
+    "ItemCode": "100754001",
+    "ItemName": "DULCE DE MEMBRILLO 1X1 KG"
+  },
+  {
+    "ItemCode": "304430000",
+    "ItemName": "QUESO CREMA SMART CHOICE 12X1,36 KG"
+  },
+  {
+    "ItemCode": "303850003",
+    "ItemName": "MANTEQUILLA PORCION TONADITA 300 UN X 10 GRS"
+  },
+  {
+    "ItemCode": "204140007",
+    "ItemName": "PAN MOLDE SANDWICH INTEGRAL 6X800 GR"
+  },
+  {
+    "ItemCode": "204140006",
+    "ItemName": "PAN MOLDE SANDWICH BLANCO 6X800 GR"
+  },
+  {
+    "ItemCode": "204140004",
+    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
+  },
+  {
+    "ItemCode": "200200033",
+    "ItemName": "REJILLA PASTELERA X 72 UN"
+  },
+  {
+    "ItemCode": "200200032",
+    "ItemName": "PANAL DE MEMBRILLO 72X50 GR"
+  },
+  {
+    "ItemCode": "202720040",
+    "ItemName": "MIX GALLETA ARTESANAL 60 UN"
+  },
+  {
+    "ItemCode": "202730006",
+    "ItemName": "MINI DONUT CHOCOLATE 110X20 GR (25560)"
+  },
+  {
+    "ItemCode": "200200010",
+    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
   }
 ]
