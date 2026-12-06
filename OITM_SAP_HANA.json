@@ -35676,10 +35676,6 @@
     "ItemName": "TAPAPECHO AL VACIO CAT V PARAGUAY (66715) (20 KLS APROX)"
   },
   {
-    "ItemCode": "100750004",
-    "ItemName": "MANJAR PORCION COLUN 120X20 GR."
-  },
-  {
     "ItemCode": "100754005",
     "ItemName": "DULCE MEMBRILLO WATTS 12X250G"
   },
@@ -36070,10 +36066,6 @@
   {
     "ItemCode": "202910007",
     "ItemName": "COSTILLAR CRIOLLO CON AJI DIEZ PUNTOS (8 X 1.3 KG APROX.)"
-  },
-  {
-    "ItemCode": "200307010",
-    "ItemName": "SALMON FILETE NAC CON PIEL \"TRIM D\" 2/3 LB"
   },
   {
     "ItemCode": "202910054",
@@ -47652,10 +47644,6 @@
     "ItemName": "LECHE EN POLVO 12% MATERIA GRASA TKF 1X1 KG"
   },
   {
-    "ItemCode": "100200003",
-    "ItemName": "AZUCAR FLOR 10X1 KG"
-  },
-  {
     "ItemCode": "400001003",
     "ItemName": "BOLSA DE BASURA BIO ROLLO 70X90 1X10 UN"
   },
@@ -48400,10 +48388,6 @@
     "ItemName": "SALSA PIZZA POMAROLA 10X1 KG"
   },
   {
-    "ItemCode": "100559007",
-    "ItemName": "SAL FINA 1X1 KG"
-  },
-  {
     "ItemCode": "300153002",
     "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
   },
@@ -48528,10 +48512,6 @@
     "ItemName": "PASAS MORENAS 1X1 KG"
   },
   {
-    "ItemCode": "204530039",
-    "ItemName": "SALMON EN TROZOS SIN PIEL B&P 10X500 GR"
-  },
-  {
     "ItemCode": "203200017",
     "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
   },
@@ -48650,10 +48630,6 @@
   {
     "ItemCode": "100102004",
     "ItemName": "GARBANZOS ENTEROS SIN PIEL 10X1 KG"
-  },
-  {
-    "ItemCode": "101403002",
-    "ItemName": "PALMITO ENTERO SMART CHOICE 12X800 GR"
   },
   {
     "ItemCode": "103700006",
@@ -48844,20 +48820,12 @@
     "ItemName": "BICARBONATO DE SODIO 1X1 KG"
   },
   {
-    "ItemCode": "102660000",
-    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
-  },
-  {
     "ItemCode": "100201012",
     "ItemName": "AZUCAR GRANULADA IANSA 20X1 KG"
   },
   {
     "ItemCode": "100101009",
     "ItemName": "ARROZ G1 MIRAFLORES 10X1 KG"
-  },
-  {
-    "ItemCode": "101402007",
-    "ItemName": "ALCAPARRAS 1X965 Gr"
   },
   {
     "ItemCode": "304760631",
@@ -48902,10 +48870,6 @@
   {
     "ItemCode": "200051023",
     "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
-  },
-  {
-    "ItemCode": "200051019",
-    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
   },
   {
     "ItemCode": "200051014",
@@ -49042,5 +49006,41 @@
   {
     "ItemCode": "403130002",
     "ItemName": "GUANTE DE NITRILO NEGRO TALLA L 1X100 UN"
+  },
+  {
+    "ItemCode": "100750004",
+    "ItemName": "MANJAR PORCION COLUN 120X20 GR."
+  },
+  {
+    "ItemCode": "204530039",
+    "ItemName": "SALMON EN TROZOS SIN PIEL B&P 10X500 GR"
+  },
+  {
+    "ItemCode": "200307010",
+    "ItemName": "SALMON FILETE NAC CON PIEL \"TRIM D\" 2/3 LB"
+  },
+  {
+    "ItemCode": "101403002",
+    "ItemName": "PALMITO ENTERO SMART CHOICE 12X800 GR"
+  },
+  {
+    "ItemCode": "101402007",
+    "ItemName": "ALCAPARRAS 1X965 Gr"
+  },
+  {
+    "ItemCode": "100559007",
+    "ItemName": "SAL FINA 1X1 KG"
+  },
+  {
+    "ItemCode": "100200003",
+    "ItemName": "AZUCAR FLOR 10X1 KG"
+  },
+  {
+    "ItemCode": "102660000",
+    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
+  },
+  {
+    "ItemCode": "200051019",
+    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
   }
 ]
