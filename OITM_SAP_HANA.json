@@ -23048,10 +23048,6 @@
     "ItemName": "MARGARINA VEGETAL SURENA 24X250 GR"
   },
   {
-    "ItemCode": "304760683",
-    "ItemName": "PLATEADA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
-  },
-  {
     "ItemCode": "300405004",
     "ItemName": "QUESO MANTECOSO QUILQUE LAM KG (3 KG APROX.)"
   },
@@ -23362,10 +23358,6 @@
   {
     "ItemCode": "102600001",
     "ItemName": "ARROZ G1 GRANO LARGO Y ANCHO BANQUETE PREMIUM 10X1 KG"
-  },
-  {
-    "ItemCode": "304760623",
-    "ItemName": "POSTA NEGRA AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
   {
     "ItemCode": "300157027",
@@ -23894,10 +23886,6 @@
   {
     "ItemCode": "104640002",
     "ItemName": "SUCEDANEO DE LIMON TRAVERSO SACHET 300 X 8 CC"
-  },
-  {
-    "ItemCode": "304760633",
-    "ItemName": "ENTRAÑA AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
   {
     "ItemCode": "300152006",
@@ -33780,10 +33768,6 @@
     "ItemName": "CRONUTS AZUCARADA 24X80 GR (89331)"
   },
   {
-    "ItemCode": "100355014",
-    "ItemName": "SYRUP VAINILLA MONIN 1X750 ML"
-  },
-  {
     "ItemCode": "500001084",
     "ItemName": "CEPILLO DE GRUPO 1 X 1 UN"
   },
@@ -35962,10 +35946,6 @@
   {
     "ItemCode": "101201056",
     "ItemName": "FLAN CON LECHE FRUTILLA DIET (REND. 3 KG) TKF 1 X 60 GRS"
-  },
-  {
-    "ItemCode": "104660017",
-    "ItemName": "SYRUP PISTACHO MONIN 1X750 ML"
   },
   {
     "ItemCode": "101201038",
@@ -43492,14 +43472,6 @@
     "ItemName": "SYRUP COCO MONIN 1X750 ML"
   },
   {
-    "ItemCode": "100355007",
-    "ItemName": "SYRUP MORA MONIN 1X750 ML"
-  },
-  {
-    "ItemCode": "100355008",
-    "ItemName": "SYRUP FRAMBUESA MONIN 1X750 ML"
-  },
-  {
     "ItemCode": "100355010",
     "ItemName": "SYRUP MANZANA VERDE MONIN 1X750 ML"
   },
@@ -47416,10 +47388,6 @@
     "ItemName": "ARROZ G2 LARGO ANCHO TUCAPEL (AZUL) 5X2 KG."
   },
   {
-    "ItemCode": "304470001",
-    "ItemName": "QUESO PARMESANO EN HEBRAS 10X500 GR"
-  },
-  {
     "ItemCode": "300153011",
     "ItemName": "MANTEQUILLA CON SAL SOPROLE PAN 1X250 GR."
   },
@@ -48708,10 +48676,6 @@
     "ItemName": "AZUCAR GRANULADA GRADO-2 DAMA BLANCA 20X1 KG"
   },
   {
-    "ItemCode": "104010005",
-    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
-  },
-  {
     "ItemCode": "102930015",
     "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
   },
@@ -48908,10 +48872,6 @@
     "ItemName": "PURE DE PAPAS KNORR 1X2 KG."
   },
   {
-    "ItemCode": "101403004",
-    "ItemName": "PALMITO EN RODAJAS SMART CHOICE 12X800 GR"
-  },
-  {
     "ItemCode": "101353020",
     "ItemName": "MAYONESA DELI HELLMANNS 10X970 GR"
   },
@@ -49000,10 +48960,6 @@
     "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   },
   {
-    "ItemCode": "101353038",
-    "ItemName": "MAYONESA KRAFT DELI 10X 1KG"
-  },
-  {
     "ItemCode": "100450003",
     "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
   },
@@ -49042,5 +48998,49 @@
   {
     "ItemCode": "200051017",
     "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "101353038",
+    "ItemName": "MAYONESA KRAFT DELI 10X 1KG"
+  },
+  {
+    "ItemCode": "104010005",
+    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
+  },
+  {
+    "ItemCode": "304760633",
+    "ItemName": "ENTRAÑA AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
+  },
+  {
+    "ItemCode": "304470001",
+    "ItemName": "QUESO PARMESANO EN HEBRAS 10X500 GR"
+  },
+  {
+    "ItemCode": "101403004",
+    "ItemName": "PALMITO EN RODAJAS SMART CHOICE 12X800 GR"
+  },
+  {
+    "ItemCode": "304760683",
+    "ItemName": "PLATEADA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
+  },
+  {
+    "ItemCode": "304760623",
+    "ItemName": "POSTA NEGRA AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
+  },
+  {
+    "ItemCode": "100355008",
+    "ItemName": "SYRUP FRAMBUESA MONIN 1X750 ML"
+  },
+  {
+    "ItemCode": "100355014",
+    "ItemName": "SYRUP VAINILLA MONIN 1X750 ML"
+  },
+  {
+    "ItemCode": "104660017",
+    "ItemName": "SYRUP PISTACHO MONIN 1X750 ML"
+  },
+  {
+    "ItemCode": "100355007",
+    "ItemName": "SYRUP MORA MONIN 1X750 ML"
   }
 ]
