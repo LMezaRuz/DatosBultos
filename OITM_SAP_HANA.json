@@ -22924,10 +22924,6 @@
     "ItemName": "QUESO MANTECOSO LAMINADO DIEZ PUNTOS 20X500 GR"
   },
   {
-    "ItemCode": "200303005",
-    "ItemName": "FILETE MERLUZA APANADA 4X2.5 KG"
-  },
-  {
     "ItemCode": "303850020",
     "ItemName": "MANTEQUILLA CON SAL TONADITA 24X125 GR"
   },
@@ -23782,10 +23778,6 @@
   {
     "ItemCode": "102530007",
     "ItemName": "ACEITE DE SESAMO 10X1,56 LT"
-  },
-  {
-    "ItemCode": "200460045",
-    "ItemName": "MILANESA DE POLLO CRUDO CONG. 4 X 2.5 KG"
   },
   {
     "ItemCode": "100304046",
@@ -46336,10 +46328,6 @@
     "ItemName": "GANSO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
   },
   {
-    "ItemCode": "101353011",
-    "ItemName": "MAYONESA 10X930 GR"
-  },
-  {
     "ItemCode": "101201034",
     "ItemName": "BAVAROIS DE PIÑA 1X1 TKF KG"
   },
@@ -47376,10 +47364,6 @@
     "ItemName": "PULPA DE MARACUYA FINA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "203210129",
-    "ItemName": "CARNE MECHADA CAMPESTRE CONGELADA 8X1 KG"
-  },
-  {
     "ItemCode": "100904003",
     "ItemName": "LEVADURA EN POLVO 20X500 GR."
   },
@@ -48376,10 +48360,6 @@
     "ItemName": "SUCEDANEO DE LIMON TRAVERSO 1X5 LT."
   },
   {
-    "ItemCode": "101351003",
-    "ItemName": "AJI EN CREMA TRAVERSO 10X1 KG"
-  },
-  {
     "ItemCode": "104540004",
     "ItemName": "SALSA BBQ TRAVERSO 10X1 KG"
   },
@@ -48744,10 +48724,6 @@
     "ItemName": "MAYONESA AGROSILVA 12X930 GR"
   },
   {
-    "ItemCode": "101352003",
-    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
-  },
-  {
     "ItemCode": "403130001",
     "ItemName": "GUANTE DE NITRILO NEGRO TALLA M 1X100 UN"
   },
@@ -48782,10 +48758,6 @@
   {
     "ItemCode": "101201020",
     "ItemName": "FLAN CON LECHE LUCUMA TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "101354005",
-    "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
   },
   {
     "ItemCode": "101353038",
@@ -49042,5 +49014,33 @@
   {
     "ItemCode": "100003005",
     "ItemName": "ACEITE PARA FREIR MAXIFRITS 1X10 LT."
+  },
+  {
+    "ItemCode": "101354005",
+    "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "101353011",
+    "ItemName": "MAYONESA 10X930 GR"
+  },
+  {
+    "ItemCode": "101352003",
+    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "101351003",
+    "ItemName": "AJI EN CREMA TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "200460045",
+    "ItemName": "MILANESA DE POLLO CRUDO CONG. 4 X 2.5 KG"
+  },
+  {
+    "ItemCode": "203210129",
+    "ItemName": "CARNE MECHADA CAMPESTRE CONGELADA 8X1 KG"
+  },
+  {
+    "ItemCode": "200303005",
+    "ItemName": "FILETE MERLUZA APANADA 4X2.5 KG"
   }
 ]
