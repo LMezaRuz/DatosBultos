@@ -23048,10 +23048,6 @@
     "ItemName": "CHIPOTLES ADOBO 12X800 GR"
   },
   {
-    "ItemCode": "303090003",
-    "ItemName": "CREMA CHANTILLY TONADITA 12X250 GR"
-  },
-  {
     "ItemCode": "304760686",
     "ItemName": "CHOCLILLO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
   },
@@ -23066,10 +23062,6 @@
   {
     "ItemCode": "304760683",
     "ItemName": "PLATEADA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
-  },
-  {
-    "ItemCode": "304760678",
-    "ItemName": "POLLO GANSO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
   },
   {
     "ItemCode": "300405004",
@@ -29624,10 +29616,6 @@
     "ItemName": "ALMIDON DE MAIZ TKAIZENA TKF 10 X 1 K"
   },
   {
-    "ItemCode": "204380030",
-    "ItemName": "PULPA DE FRUTILLA NACIONAL 10X1 KG."
-  },
-  {
     "ItemCode": "304760539",
     "ItemName": "ABASTERO AL VACIO CAT-V BRASIL FRIGORACA 20 KG (APROX)"
   },
@@ -35536,10 +35524,6 @@
     "ItemName": "MERMELADA FRAMBUESA EN FRASCO WATT’S 10X500 GR"
   },
   {
-    "ItemCode": "202820019",
-    "ItemName": "CAMARON IMP CH COCIDO PELADO DESV 36/40 10X1 KG"
-  },
-  {
     "ItemCode": "104010059",
     "ItemName": "BASE PARA ADEREZO RANCH 36X88,5 GR"
   },
@@ -39702,10 +39686,6 @@
   {
     "ItemCode": "204180028",
     "ItemName": "PAPAS PRE FRITAS 9/18 MM STEAKHOUSE SIMPLOT 7X2 KG."
-  },
-  {
-    "ItemCode": "200051006",
-    "ItemName": "PULPA DE MARACUYA S/PEPA MINUTO VERDE 10 X 1 KG"
   },
   {
     "ItemCode": "400010023",
@@ -47868,10 +47848,6 @@
     "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
   },
   {
-    "ItemCode": "204380015",
-    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "204380019",
     "ItemName": "PULPA DE CHIRIMOYA RIO ALTO 5X1 KG."
   },
@@ -48180,14 +48156,6 @@
     "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SECRETO DEL FRAILE 12X1 LTR"
   },
   {
-    "ItemCode": "100300006",
-    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
-    "ItemCode": "100300007",
-    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
     "ItemCode": "102780010",
     "ItemName": "CAFE KIMBO EN GRANO VENDING AUDACE 4X1 KG"
   },
@@ -48198,10 +48166,6 @@
   {
     "ItemCode": "203210014",
     "ItemName": "HAMBURGUESA DE VACUNO DIEZ PUNTOS 30X120 GRS."
-  },
-  {
-    "ItemCode": "200307005",
-    "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
   },
   {
     "ItemCode": "202620001",
@@ -48290,10 +48254,6 @@
   {
     "ItemCode": "100951004",
     "ItemName": "HUEVOS BLANCO EXTRA 1X180 UN."
-  },
-  {
-    "ItemCode": "102790002",
-    "ItemName": "CAFE NESCAFE TRADICION GRANULADO 12X400 GR"
   },
   {
     "ItemCode": "204790031",
@@ -48390,10 +48350,6 @@
   {
     "ItemCode": "304760679",
     "ItemName": "POSTA NEGRA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
-  },
-  {
-    "ItemCode": "202900000",
-    "ItemName": "TOCINO AHUMADO LAMINADO CONGELADO 1X1 KG"
   },
   {
     "ItemCode": "104690002",
@@ -48498,10 +48454,6 @@
   {
     "ItemCode": "101356002",
     "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
-  },
-  {
-    "ItemCode": "101450006",
-    "ItemName": "SUCEDANEO DE LIMON TRAVERSO 1X5 LT."
   },
   {
     "ItemCode": "101357003",
@@ -49042,5 +48994,53 @@
   {
     "ItemCode": "200002006",
     "ItemName": "EMPANADITA RAVIOLERA QUESO PARA FREIR 1X192 UN"
+  },
+  {
+    "ItemCode": "101450006",
+    "ItemName": "SUCEDANEO DE LIMON TRAVERSO 1X5 LT."
+  },
+  {
+    "ItemCode": "102790002",
+    "ItemName": "CAFE NESCAFE TRADICION GRANULADO 12X400 GR"
+  },
+  {
+    "ItemCode": "303090003",
+    "ItemName": "CREMA CHANTILLY TONADITA 12X250 GR"
+  },
+  {
+    "ItemCode": "202900000",
+    "ItemName": "TOCINO AHUMADO LAMINADO CONGELADO 1X1 KG"
+  },
+  {
+    "ItemCode": "204380030",
+    "ItemName": "PULPA DE FRUTILLA NACIONAL 10X1 KG."
+  },
+  {
+    "ItemCode": "204380015",
+    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "200051006",
+    "ItemName": "PULPA DE MARACUYA S/PEPA MINUTO VERDE 10 X 1 KG"
+  },
+  {
+    "ItemCode": "304760678",
+    "ItemName": "POLLO GANSO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
+  },
+  {
+    "ItemCode": "100300006",
+    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "100300007",
+    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "202820019",
+    "ItemName": "CAMARON IMP CH COCIDO PELADO DESV 36/40 10X1 KG"
+  },
+  {
+    "ItemCode": "200307005",
+    "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
   }
 ]
