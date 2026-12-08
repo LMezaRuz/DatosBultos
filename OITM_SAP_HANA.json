@@ -35252,10 +35252,6 @@
     "ItemName": "POSTRE OIKOS CHEESE CAKE BERRIES 12X132 GR"
   },
   {
-    "ItemCode": "202820017",
-    "ItemName": "CAMARON EC CRUDO PELADO DESVENADO 36/40 10X1KG LOCAL"
-  },
-  {
     "ItemCode": "102630000",
     "ItemName": "ATUN LOMITO AL AGUA 48X140 GR"
   },
@@ -35710,10 +35706,6 @@
   {
     "ItemCode": "100650001",
     "ItemName": "COCKTAIL DE FRUTAS 1X3 KG."
-  },
-  {
-    "ItemCode": "204140018",
-    "ItemName": "PAN MOLDE MIGA BLANCO 16X16 CM CONGELADO 3X2,5 KG"
   },
   {
     "ItemCode": "103920003",
@@ -40920,10 +40912,6 @@
     "ItemName": "HARINA TEMPURA 1X1 KG."
   },
   {
-    "ItemCode": "200250003",
-    "ItemName": "PAPAS PRE FRITAS FF 7MM 5x2.5 kg"
-  },
-  {
     "ItemCode": "300352003",
     "ItemName": "PULPA DE CERDO KG (NV)"
   },
@@ -40980,10 +40968,6 @@
     "ItemName": "MERMELADA DE DURAZNO PORCION 192X20 GR."
   },
   {
-    "ItemCode": "101202002",
-    "ItemName": "PURE DE PAPAS EN ESCAMAS S/LECHE TKF 1X1 KG."
-  },
-  {
     "ItemCode": "101250002",
     "ItemName": "SEMILLA DE QUINOA BANQUETE 1X400 GR"
   },
@@ -41034,10 +41018,6 @@
   {
     "ItemCode": "101353022",
     "ItemName": "MAYONESA FS HELLMANNS 6X1880 GR"
-  },
-  {
-    "ItemCode": "304420004",
-    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
   },
   {
     "ItemCode": "103880015",
@@ -47268,10 +47248,6 @@
     "ItemName": "CAFE MOLIDO 1X1 KG"
   },
   {
-    "ItemCode": "202620004",
-    "ItemName": "ATUN EN TROZO IMP AL VACIO SMART CHOICE 10X500 GR"
-  },
-  {
     "ItemCode": "200304004",
     "ItemName": "JAIBA MARMOLA CARNE NAC ESTANDAR (CANCER EDWARDSII) 1 X 500 GRS"
   },
@@ -47532,10 +47508,6 @@
     "ItemName": "ENDULZANTE LIQUIDO TAGATOSA ALUSWEET 18X270 ML"
   },
   {
-    "ItemCode": "101355006",
-    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
-  },
-  {
     "ItemCode": "100101018",
     "ItemName": "ARROZ IMP. TUCAPEL BLUE BONNET G1 10X1 KG"
   },
@@ -47742,10 +47714,6 @@
   {
     "ItemCode": "304760690",
     "ItemName": "HUACHALOMO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
-  },
-  {
-    "ItemCode": "100904003",
-    "ItemName": "LEVADURA EN POLVO 20X500 GR."
   },
   {
     "ItemCode": "104670067",
@@ -48384,10 +48352,6 @@
     "ItemName": "TOMATE PELADO IMP. COPPOLA 6X2,5 KG"
   },
   {
-    "ItemCode": "104010005",
-    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
-  },
-  {
     "ItemCode": "101353038",
     "ItemName": "MAYONESA KRAFT DELI 10X 1KG"
   },
@@ -48808,10 +48772,6 @@
     "ItemName": "SALSA DE SOYA KIKKOMAN 1X18.9 LT."
   },
   {
-    "ItemCode": "204150002",
-    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
-  },
-  {
     "ItemCode": "101354019",
     "ItemName": "MOSTAZA HEINZ 10X 1KG"
   },
@@ -48940,10 +48900,6 @@
     "ItemName": "QUESO GAUDA CALO PIEZA 2,5 KG (APROX)"
   },
   {
-    "ItemCode": "304420001",
-    "ItemName": "QUESO CHEDDAR FUNDIDO LAMINADO QUILLAYES/SCHREIBER 1X2,27 KG"
-  },
-  {
     "ItemCode": "300153011",
     "ItemName": "MANTEQUILLA CON SAL SOPROLE PAN 1X250 GR."
   },
@@ -49042,5 +48998,49 @@
   {
     "ItemCode": "202820018",
     "ItemName": "CAMARON IMP CH CRUDO PELADO DESVENADO 36/40 10X1 KG"
+  },
+  {
+    "ItemCode": "202820017",
+    "ItemName": "CAMARON EC CRUDO PELADO DESVENADO 36/40 10X1KG LOCAL"
+  },
+  {
+    "ItemCode": "202620004",
+    "ItemName": "ATUN EN TROZO IMP AL VACIO SMART CHOICE 10X500 GR"
+  },
+  {
+    "ItemCode": "204140018",
+    "ItemName": "PAN MOLDE MIGA BLANCO 16X16 CM CONGELADO 3X2,5 KG"
+  },
+  {
+    "ItemCode": "101355006",
+    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
+  },
+  {
+    "ItemCode": "104010005",
+    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
+  },
+  {
+    "ItemCode": "304420004",
+    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
+  },
+  {
+    "ItemCode": "304420001",
+    "ItemName": "QUESO CHEDDAR FUNDIDO LAMINADO QUILLAYES/SCHREIBER 1X2,27 KG"
+  },
+  {
+    "ItemCode": "200250003",
+    "ItemName": "PAPAS PRE FRITAS FF 7MM 5x2.5 kg"
+  },
+  {
+    "ItemCode": "204150002",
+    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
+  },
+  {
+    "ItemCode": "101202002",
+    "ItemName": "PURE DE PAPAS EN ESCAMAS S/LECHE TKF 1X1 KG."
+  },
+  {
+    "ItemCode": "100904003",
+    "ItemName": "LEVADURA EN POLVO 20X500 GR."
   }
 ]
