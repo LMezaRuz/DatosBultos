@@ -42416,10 +42416,6 @@
     "ItemName": "ARVEJITAS ESPECIALES 16X340"
   },
   {
-    "ItemCode": "100004005",
-    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
-  },
-  {
     "ItemCode": "100700004",
     "ItemName": "CREMA DE POLLO (REND. 14 LT) TKF 1X1 KG"
   },
@@ -46548,10 +46544,6 @@
     "ItemName": "POSTA NEGRA PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
   },
   {
-    "ItemCode": "200307003",
-    "ItemName": "SALMON FILETE PREMIUM 2/3 CON PIEL TRIM D AL VACIO KG"
-  },
-  {
     "ItemCode": "200003003",
     "ItemName": "GYOZAS DE POLLO 5X30 UN"
   },
@@ -48148,10 +48140,6 @@
     "ItemName": "PACK PROBIOTICO FRUTILLA UNV 6X90 ML"
   },
   {
-    "ItemCode": "303680000",
-    "ItemName": "PACK PROBIOTICO MULTIFRUTA UNV 6X90 ML"
-  },
-  {
     "ItemCode": "300151004",
     "ItemName": "PACK PROBIOTICO MORA CALAN 6X90ML"
   },
@@ -49042,5 +49030,17 @@
   {
     "ItemCode": "101008003",
     "ItemName": "LECHE COLUN ENTERA 12X1 LT"
+  },
+  {
+    "ItemCode": "100004005",
+    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
+  },
+  {
+    "ItemCode": "200307003",
+    "ItemName": "SALMON FILETE PREMIUM 2/3 CON PIEL TRIM D AL VACIO KG"
+  },
+  {
+    "ItemCode": "303680000",
+    "ItemName": "PACK PROBIOTICO MULTIFRUTA UNV 6X90 ML"
   }
 ]
