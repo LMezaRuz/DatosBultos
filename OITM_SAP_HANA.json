@@ -31324,10 +31324,6 @@
     "ItemName": "TAPAPECHO BRASIL CONG. LOCAL (20KG. APROX)"
   },
   {
-    "ItemCode": "104350013",
-    "ItemName": "HELADO SOFT SABOR VAINILLA 10 X 800 GR"
-  },
-  {
     "ItemCode": "104350014",
     "ItemName": "HELADO SOFT SABOR FRUTILLA 10 X 800 GR"
   },
@@ -35456,10 +35452,6 @@
     "ItemName": "ACEITE PARA FREIR CUKIT MEZCLA 1X5 LT"
   },
   {
-    "ItemCode": "200305008",
-    "ItemName": "PANGASIUS (170/220) 10X1 KG - LOCAL"
-  },
-  {
     "ItemCode": "101304002",
     "ItemName": "MERENGUE EN POLVO TKF 1 X 1 KG"
   },
@@ -39360,10 +39352,6 @@
     "ItemName": "TE TWININGS LIMON Y JENGIBRE 1X10 UN"
   },
   {
-    "ItemCode": "300154010",
-    "ItemName": "HORNITO HOJA 20X1"
-  },
-  {
     "ItemCode": "104670007",
     "ItemName": "TE TWININGS INDIAN CHAI 1X10 UN"
   },
@@ -40562,10 +40550,6 @@
   {
     "ItemCode": "303660005",
     "ItemName": "PULPA DILUIDA DE FRAMBUESA BIDON 1X5 LT"
-  },
-  {
-    "ItemCode": "300200001",
-    "ItemName": "COBERTURA PARA HELADOS SICAO SEMI AMARGO BALDE 10 KG (YYD-K-37)"
   },
   {
     "ItemCode": "200455002",
@@ -48004,10 +47988,6 @@
     "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
   },
   {
-    "ItemCode": "100300007",
-    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
     "ItemCode": "304760453",
     "ItemName": "SOBRECOSTILLA AL VACIO CAT-V IMP BRASIL NATURAFRIG 20KG (APROX)"
   },
@@ -48744,10 +48724,6 @@
     "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
   },
   {
-    "ItemCode": "200500008",
-    "ItemName": "PASTA DE CHOCLO 7X1 KG."
-  },
-  {
     "ItemCode": "200500036",
     "ItemName": "POROTO GRANADO 15X1 KG"
   },
@@ -48960,10 +48936,6 @@
     "ItemName": "CREMA CHANTILLY SOPROLE 1X250 GR."
   },
   {
-    "ItemCode": "100300006",
-    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
     "ItemCode": "102710016",
     "ItemName": "BEBIDA VEGETAL BARISTA ALMENDRA VILAY 12X1 LT"
   },
@@ -49042,5 +49014,33 @@
   {
     "ItemCode": "100201016",
     "ItemName": "AZUCAR GRANULADA IMPORTADA 1X25 KG."
+  },
+  {
+    "ItemCode": "300154010",
+    "ItemName": "HORNITO HOJA 20X1"
+  },
+  {
+    "ItemCode": "200305008",
+    "ItemName": "PANGASIUS (170/220) 10X1 KG - LOCAL"
+  },
+  {
+    "ItemCode": "300200001",
+    "ItemName": "COBERTURA PARA HELADOS SICAO SEMI AMARGO BALDE 10 KG (YYD-K-37)"
+  },
+  {
+    "ItemCode": "104350013",
+    "ItemName": "HELADO SOFT SABOR VAINILLA 10 X 800 GR"
+  },
+  {
+    "ItemCode": "100300006",
+    "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "100300007",
+    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "200500008",
+    "ItemName": "PASTA DE CHOCLO 7X1 KG."
   }
 ]
