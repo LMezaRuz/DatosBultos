@@ -34204,10 +34204,6 @@
     "ItemName": "CONCENTRADO DE MENTA MONIN 1x375 ML"
   },
   {
-    "ItemCode": "104110000",
-    "ItemName": "TOFU 12X307 GRS."
-  },
-  {
     "ItemCode": "203190040",
     "ItemName": "COSTILLAR DE LOMO SULITA (APROX 20 KG)"
   },
@@ -42380,10 +42376,6 @@
     "ItemName": "CAMARON IMP EC CRUDO C/CASCARA SMART CHOICE 26/30 1X1 KG"
   },
   {
-    "ItemCode": "200302015",
-    "ItemName": "CAMARON IMP CH CRUDO C/CASCARA 36/40 CH 10X1 KG"
-  },
-  {
     "ItemCode": "100355001",
     "ItemName": "SYRUP ALMENDRA MONIN 1X750 ML"
   },
@@ -43070,10 +43062,6 @@
   {
     "ItemCode": "103670010",
     "ItemName": "KETCHUP TRAVERSO SACHET 300 X 8 GR"
-  },
-  {
-    "ItemCode": "100450002",
-    "ItemName": "JENGIBRE ENCURTIDO ROSADO 1X1 KG"
   },
   {
     "ItemCode": "101402001",
@@ -46908,10 +46896,6 @@
     "ItemName": "ROLLO DE CANELA GLASEADO 63X114 GR"
   },
   {
-    "ItemCode": "303850024",
-    "ItemName": "MANTEQUILLA SIN SAL PRESIDENT 1X5 KG (2353)"
-  },
-  {
     "ItemCode": "100304010",
     "ItemName": "JUGO DE MANZANA JUMEX 24X335 ML."
   },
@@ -47716,10 +47700,6 @@
     "ItemName": "MARGARINA DONA JUANITA 12X1KG"
   },
   {
-    "ItemCode": "200500032",
-    "ItemName": "AROS DE CEBOLLA FF 10X1.1 KG."
-  },
-  {
     "ItemCode": "101358005",
     "ItemName": "SALSA PARA PIZZA 1X3 KG."
   },
@@ -47816,20 +47796,12 @@
     "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
   },
   {
-    "ItemCode": "101008006",
-    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
-  },
-  {
     "ItemCode": "101358003",
     "ItemName": "TRIPLE CONCENTRADO DE TOMATE 1X3 KG."
   },
   {
     "ItemCode": "200460026",
     "ItemName": "MEDIA PECHUGA SIN HUESO SIN PIEL CONG. 1X15 KG APROX"
-  },
-  {
-    "ItemCode": "200455003",
-    "ItemName": "NUGGET DE POLLO SADIA 2X3 KG"
   },
   {
     "ItemCode": "100803006",
@@ -47874,10 +47846,6 @@
   {
     "ItemCode": "300156001",
     "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
-    "ItemCode": "101002004",
-    "ItemName": "CREMA COLUN UHT 12X1 LT."
   },
   {
     "ItemCode": "203210124",
@@ -48768,10 +48736,6 @@
     "ItemName": "CAMARON IMP CH CRUDO PELADO DESVENADO 36/40 20X500 GR"
   },
   {
-    "ItemCode": "200307005",
-    "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
-  },
-  {
     "ItemCode": "200303024",
     "ItemName": "MERLUZA (MERLUCCIUS PRODUCTUS) 10X1 KG (LOCAL)"
   },
@@ -48820,10 +48784,6 @@
     "ItemName": "GNOCCHI DE PAPA 12X500 GR"
   },
   {
-    "ItemCode": "100200002",
-    "ItemName": "AZUCAR FLOR 20X500 GR"
-  },
-  {
     "ItemCode": "101003001",
     "ItemName": "CREMA DE COCO 1X425 GR"
   },
@@ -48858,10 +48818,6 @@
   {
     "ItemCode": "103110007",
     "ItemName": "CREMA A BASE DE COCO VILAY 18X330 ML"
-  },
-  {
-    "ItemCode": "101351004",
-    "ItemName": "PASTA DE AJÍ AMARILLO 1X205 GR"
   },
   {
     "ItemCode": "102710017",
@@ -49036,10 +48992,6 @@
     "ItemName": "LECHE DESCREMADA S/LACTOSA COLUN 12x1 LT"
   },
   {
-    "ItemCode": "101008003",
-    "ItemName": "LECHE COLUN ENTERA 12X1 LT"
-  },
-  {
     "ItemCode": "100902005",
     "ItemName": "HARINA SIN POLVOS SELECTA 1X5 KG."
   },
@@ -49126,5 +49078,53 @@
   {
     "ItemCode": "100201005",
     "ItemName": "AZUCAR 10 X 1 KG"
+  },
+  {
+    "ItemCode": "100450002",
+    "ItemName": "JENGIBRE ENCURTIDO ROSADO 1X1 KG"
+  },
+  {
+    "ItemCode": "104110000",
+    "ItemName": "TOFU 12X307 GRS."
+  },
+  {
+    "ItemCode": "101351004",
+    "ItemName": "PASTA DE AJÍ AMARILLO 1X205 GR"
+  },
+  {
+    "ItemCode": "200307005",
+    "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
+  },
+  {
+    "ItemCode": "101008006",
+    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
+  },
+  {
+    "ItemCode": "200455003",
+    "ItemName": "NUGGET DE POLLO SADIA 2X3 KG"
+  },
+  {
+    "ItemCode": "200500032",
+    "ItemName": "AROS DE CEBOLLA FF 10X1.1 KG."
+  },
+  {
+    "ItemCode": "303850024",
+    "ItemName": "MANTEQUILLA SIN SAL PRESIDENT 1X5 KG (2353)"
+  },
+  {
+    "ItemCode": "200302015",
+    "ItemName": "CAMARON IMP CH CRUDO C/CASCARA 36/40 CH 10X1 KG"
+  },
+  {
+    "ItemCode": "101002004",
+    "ItemName": "CREMA COLUN UHT 12X1 LT."
+  },
+  {
+    "ItemCode": "101008003",
+    "ItemName": "LECHE COLUN ENTERA 12X1 LT"
+  },
+  {
+    "ItemCode": "100200002",
+    "ItemName": "AZUCAR FLOR 20X500 GR"
   }
 ]
