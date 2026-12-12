@@ -30988,10 +30988,6 @@
     "ItemName": "MOUSSE DE CHOCOLATE TKF 1X1 KG"
   },
   {
-    "ItemCode": "102480001",
-    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN 1X5 LTS"
-  },
-  {
     "ItemCode": "103670004",
     "ItemName": "KETCHUP HEINZ FLEX 24X190 GR"
   },
@@ -35344,10 +35340,6 @@
     "ItemName": "TE LIPTON YELLOW LABEL 12 X 20 BLS"
   },
   {
-    "ItemCode": "300156008",
-    "ItemName": "YOGURT DAMASCO BOLSA  1X1 LT."
-  },
-  {
     "ItemCode": "104810003",
     "ItemName": "VINAGRE BALSAMICO DE MODENA PGI BORGO IMP 6X500 ML"
   },
@@ -39364,10 +39356,6 @@
     "ItemName": "JUGO POLVO NARANJA PLATANO (REND. 25 LT) TKF 1X1 KG"
   },
   {
-    "ItemCode": "101303001",
-    "ItemName": "COCO RALLADO 1X250 GR."
-  },
-  {
     "ItemCode": "100700003",
     "ItemName": "CREMA DE VERDURAS (REND. 14 LT) TKF 1X1 KG"
   },
@@ -41918,10 +41906,6 @@
   {
     "ItemCode": "100701005",
     "ItemName": "CALDO MAGGI CARNE 30X12X11 GR"
-  },
-  {
-    "ItemCode": "100150002",
-    "ItemName": "AVENA INSTANTANEA VIVO 1X800 GR."
   },
   {
     "ItemCode": "102580001",
@@ -46200,14 +46184,6 @@
     "ItemName": "YOGURT VAINILLA BOLSA  1X1 LT."
   },
   {
-    "ItemCode": "300156010",
-    "ItemName": "YOGURT PLATANO BOLSA  1X1 LT."
-  },
-  {
-    "ItemCode": "300156007",
-    "ItemName": "YOGURT FRUTILLA BOLSA  1X1 LT."
-  },
-  {
     "ItemCode": "100356050",
     "ItemName": "TE CEYLAN PREMIUM SUPREMO 1 UN X 100 BLS"
   },
@@ -46762,10 +46738,6 @@
   {
     "ItemCode": "304460007",
     "ItemName": "QUESO MOZZARELLA LAMINADO LA VAQUITA 20X500 GR (6001)"
-  },
-  {
-    "ItemCode": "102930015",
-    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
   },
   {
     "ItemCode": "100951002",
@@ -47636,10 +47608,6 @@
     "ItemName": "TE HIERBAS SURTIDAS 1X20 UN"
   },
   {
-    "ItemCode": "300156001",
-    "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
     "ItemCode": "104670010",
     "ItemName": "TE TWININGS VERDE 1X50 UN"
   },
@@ -47818,10 +47786,6 @@
   {
     "ItemCode": "101201042",
     "ItemName": "JALEA DE FRUTILLA (REND. 15 LT) TKF 1 X 1 KG"
-  },
-  {
-    "ItemCode": "100752001",
-    "ItemName": "MIEL DE ABEJAS 1X1 KG"
   },
   {
     "ItemCode": "400301035",
@@ -48712,10 +48676,6 @@
     "ItemName": "ESPARRAGOS 9X1 KG."
   },
   {
-    "ItemCode": "100001003",
-    "ItemName": "ACEITE DE OLIVA 1X1 LT"
-  },
-  {
     "ItemCode": "204790000",
     "ItemName": "CHOCLO EN GRANO PERUANO MINUTO VERDE 20X400 GR"
   },
@@ -49004,10 +48964,6 @@
     "ItemName": "ACEITUNAS VERDE CON CAROZO 1X1 KG"
   },
   {
-    "ItemCode": "100152003",
-    "ItemName": "SEMILLA DE CHIA 1X1 KG."
-  },
-  {
     "ItemCode": "104660023",
     "ItemName": "SYRUP DRAGON FRUIT MONIN 4X1 LT"
   },
@@ -49126,5 +49082,49 @@
   {
     "ItemCode": "103630016",
     "ItemName": "JARABE CONCENTRADO SABOR A LIMON BOBA ROCKET 1X2.5 LTS"
+  },
+  {
+    "ItemCode": "101303001",
+    "ItemName": "COCO RALLADO 1X250 GR."
+  },
+  {
+    "ItemCode": "100152003",
+    "ItemName": "SEMILLA DE CHIA 1X1 KG."
+  },
+  {
+    "ItemCode": "100150002",
+    "ItemName": "AVENA INSTANTANEA VIVO 1X800 GR."
+  },
+  {
+    "ItemCode": "102930015",
+    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
+  },
+  {
+    "ItemCode": "100752001",
+    "ItemName": "MIEL DE ABEJAS 1X1 KG"
+  },
+  {
+    "ItemCode": "100001003",
+    "ItemName": "ACEITE DE OLIVA 1X1 LT"
+  },
+  {
+    "ItemCode": "102480001",
+    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN 1X5 LTS"
+  },
+  {
+    "ItemCode": "300156010",
+    "ItemName": "YOGURT PLATANO BOLSA  1X1 LT."
+  },
+  {
+    "ItemCode": "300156008",
+    "ItemName": "YOGURT DAMASCO BOLSA  1X1 LT."
+  },
+  {
+    "ItemCode": "300156007",
+    "ItemName": "YOGURT FRUTILLA BOLSA  1X1 LT."
+  },
+  {
+    "ItemCode": "300156001",
+    "ItemName": "YOGURT NATURAL 1X1 LT."
   }
 ]
