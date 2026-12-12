@@ -27728,20 +27728,12 @@
     "ItemName": "BOLSA PLASTICA PARA MICROONDAS 1X2000 UN"
   },
   {
-    "ItemCode": "204610000",
-    "ItemName": "EGGROLL BURRITO SW 80X100 GR"
-  },
-  {
     "ItemCode": "103210006",
     "ItemName": "MECHADA TROZO VERDURA 12X1 KG (VE)"
   },
   {
     "ItemCode": "103830005",
     "ItemName": "MANJAR PASTELERO EN BOLSA NESTLE 3X6 KG"
-  },
-  {
-    "ItemCode": "204010003",
-    "ItemName": "SALSA ALFREDO GARLIC 6 X 2,3 KG"
   },
   {
     "ItemCode": "204790000",
@@ -27842,10 +27834,6 @@
   {
     "ItemCode": "104670012",
     "ItemName": "TE HOJAS SUPREMO ESPECIAL 20X250 GR"
-  },
-  {
-    "ItemCode": "203190026",
-    "ItemName": "COSTILLAS BABY BACK RIBS AGROSUPER 24-28 OZ (12 KG APROX)"
   },
   {
     "ItemCode": "304110001",
@@ -47888,10 +47876,6 @@
     "ItemName": "SALMON FILETE ATLANTICO NAC TRIM D IVP 3/4 LB (KG)"
   },
   {
-    "ItemCode": "204150002",
-    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
-  },
-  {
     "ItemCode": "101401007",
     "ItemName": "GARBANZOS WASIL 16X380GRS."
   },
@@ -48768,10 +48752,6 @@
     "ItemName": "ACEITE DE OLIVA 1X1 LT"
   },
   {
-    "ItemCode": "203210101",
-    "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
-  },
-  {
     "ItemCode": "100201005",
     "ItemName": "AZUCAR 10 X 1 KG"
   },
@@ -49126,5 +49106,25 @@
   {
     "ItemCode": "102680001",
     "ItemName": "PREPARADO HELADO SOFT CALO LUCUMA 12X1 L"
+  },
+  {
+    "ItemCode": "204610000",
+    "ItemName": "EGGROLL BURRITO SW 80X100 GR"
+  },
+  {
+    "ItemCode": "204150002",
+    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
+  },
+  {
+    "ItemCode": "204010003",
+    "ItemName": "SALSA ALFREDO GARLIC 6 X 2,3 KG"
+  },
+  {
+    "ItemCode": "203190026",
+    "ItemName": "COSTILLAS BABY BACK RIBS AGROSUPER 24-28 OZ (12 KG APROX)"
+  },
+  {
+    "ItemCode": "203210101",
+    "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
   }
 ]
