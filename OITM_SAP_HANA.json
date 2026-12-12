@@ -24028,10 +24028,6 @@
     "ItemName": "LECHE LONCOLECHE PROTEIN FULLPRO CAPPUCCINO 18X250"
   },
   {
-    "ItemCode": "100751054",
-    "ItemName": "MERMELADA WATTS GUINDA 6X1 KG"
-  },
-  {
     "ItemCode": "203430016",
     "ItemName": "MANGO IQF RIO ALTO 5X1 KG"
   },
@@ -32142,10 +32138,6 @@
   {
     "ItemCode": "304440024",
     "ItemName": "DESPUNTE DE QUESO GAUDA 5X2 KG (ID)"
-  },
-  {
-    "ItemCode": "100803001",
-    "ItemName": "ALMENDRA NATURAL 1X1 KG"
   },
   {
     "ItemCode": "101150026",
@@ -46408,10 +46400,6 @@
     "ItemName": "ENELDO EN FRASCO 1X10 GR"
   },
   {
-    "ItemCode": "103260004",
-    "ItemName": "ESENCIA DE VAINILLA PET TRAVERSO 6 X 1 LT"
-  },
-  {
     "ItemCode": "400005001",
     "ItemName": "MASCARILLA 3 PLIE C/ELASTICO 1X50 UN."
   },
@@ -47216,10 +47204,6 @@
     "ItemName": "COCA COLA ORIGINAL LATA 6X350 CC."
   },
   {
-    "ItemCode": "100751052",
-    "ItemName": "MERMELADA WATTS FRAMBUESA 6X1 KG"
-  },
-  {
     "ItemCode": "103090001",
     "ItemName": "CREMA PARA BATIR LONCO LECHE 12X500 ML"
   },
@@ -47410,10 +47394,6 @@
   {
     "ItemCode": "100202014",
     "ItemName": "ENDULZANTE IANSA CERO K  SUCRALOSA 1 X 250 ML"
-  },
-  {
-    "ItemCode": "102660000",
-    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
   },
   {
     "ItemCode": "101452004",
@@ -48120,10 +48100,6 @@
     "ItemName": "PULPA DE CHIRIMOYA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "400105003",
-    "ItemName": "FILM PLASTICO 45X1400 MTS."
-  },
-  {
     "ItemCode": "103050004",
     "ItemName": "CAJA PAQUETE ESPECIAL MERCADERIA NAVIDAD"
   },
@@ -48760,10 +48736,6 @@
     "ItemName": "CREMA CHANTILLY QUILLAYES 1X250 GR"
   },
   {
-    "ItemCode": "400105004",
-    "ItemName": "FILM PLASTICO ESTUCHE 30X300 MTS.."
-  },
-  {
     "ItemCode": "200307004",
     "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
   },
@@ -49126,5 +49098,33 @@
   {
     "ItemCode": "100050007",
     "ItemName": "ACEITUNAS NEGRA EN RODAJAS 1X935 GR"
+  },
+  {
+    "ItemCode": "103260004",
+    "ItemName": "ESENCIA DE VAINILLA PET TRAVERSO 6 X 1 LT"
+  },
+  {
+    "ItemCode": "400105004",
+    "ItemName": "FILM PLASTICO ESTUCHE 30X300 MTS.."
+  },
+  {
+    "ItemCode": "400105003",
+    "ItemName": "FILM PLASTICO 45X1400 MTS."
+  },
+  {
+    "ItemCode": "100803001",
+    "ItemName": "ALMENDRA NATURAL 1X1 KG"
+  },
+  {
+    "ItemCode": "102660000",
+    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
+  },
+  {
+    "ItemCode": "100751052",
+    "ItemName": "MERMELADA WATTS FRAMBUESA 6X1 KG"
+  },
+  {
+    "ItemCode": "100751054",
+    "ItemName": "MERMELADA WATTS GUINDA 6X1 KG"
   }
 ]
