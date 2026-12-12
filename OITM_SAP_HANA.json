@@ -27808,10 +27808,6 @@
     "ItemName": "MANTECA ASTRA 40X200 GR"
   },
   {
-    "ItemCode": "101009022",
-    "ItemName": "LECHE MOMENTS CAPUCCINO 12X1 LT"
-  },
-  {
     "ItemCode": "100002013",
     "ItemName": "ACEITE CHEF MARAVILLA 30X500ML"
   },
@@ -34730,10 +34726,6 @@
   {
     "ItemCode": "204300056",
     "ItemName": "TIRITAS DE FILETE DE POLLO COCIDA SADIA 5X2 KG"
-  },
-  {
-    "ItemCode": "304430007",
-    "ItemName": "QUESO CREMA EN BALDE MILKAUT 1X3,6 KG"
   },
   {
     "ItemCode": "204150017",
@@ -42192,10 +42184,6 @@
     "ItemName": "MINI TRENZA DE CHOCOLATE 100X28 GR"
   },
   {
-    "ItemCode": "101009007",
-    "ItemName": "LECHE LONCOLECHE CHOCOLATE 12X1 LT"
-  },
-  {
     "ItemCode": "100552003",
     "ItemName": "CANELA ENTERA GOURMET 1X15 GR"
   },
@@ -47276,10 +47264,6 @@
     "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
   },
   {
-    "ItemCode": "101008006",
-    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
-  },
-  {
     "ItemCode": "200455003",
     "ItemName": "NUGGET DE POLLO SADIA 2X3 KG"
   },
@@ -48452,10 +48436,6 @@
     "ItemName": "LECHE EN POLVO 26% MATERIA GRASA ULA 1X800 GR."
   },
   {
-    "ItemCode": "100201003",
-    "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
-  },
-  {
     "ItemCode": "104660019",
     "ItemName": "SYRUP PEPINO MONIN 4X1 LT"
   },
@@ -48920,10 +48900,6 @@
     "ItemName": "YOGURT FRUTILLA BOLSA  1X1 LT."
   },
   {
-    "ItemCode": "300156001",
-    "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
     "ItemCode": "204090004",
     "ItemName": "CHORITO JUGOSON EN CONCHA 5X1 KG"
   },
@@ -49126,5 +49102,29 @@
   {
     "ItemCode": "304760680",
     "ItemName": "LOMO LISO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
+  },
+  {
+    "ItemCode": "304430007",
+    "ItemName": "QUESO CREMA EN BALDE MILKAUT 1X3,6 KG"
+  },
+  {
+    "ItemCode": "101008006",
+    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
+  },
+  {
+    "ItemCode": "101009007",
+    "ItemName": "LECHE LONCOLECHE CHOCOLATE 12X1 LT"
+  },
+  {
+    "ItemCode": "300156001",
+    "ItemName": "YOGURT NATURAL 1X1 LT."
+  },
+  {
+    "ItemCode": "101009022",
+    "ItemName": "LECHE MOMENTS CAPUCCINO 12X1 LT"
+  },
+  {
+    "ItemCode": "100201003",
+    "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
   }
 ]
