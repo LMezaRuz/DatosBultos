@@ -23508,10 +23508,6 @@
     "ItemName": "CHURRASCO DE POLLO JUAN MAESTRO 40X105 GR"
   },
   {
-    "ItemCode": "100300007",
-    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
     "ItemCode": "300400012",
     "ItemName": "QUESO DE CHANCHO KG"
   },
@@ -35432,10 +35428,6 @@
     "ItemName": "HAMBURGUESA DE VACUNO 100% CARNE T-REX 30X185 GR"
   },
   {
-    "ItemCode": "103480035",
-    "ItemName": "GALLETAS SAVOIARDI BONOMI IMP 15X400 GR"
-  },
-  {
     "ItemCode": "300154028",
     "ItemName": "MARGARINA CALO MIX 12X350 GRS"
   },
@@ -43332,10 +43324,6 @@
     "ItemName": "LEVADURA EN POLVO 20X500 GR."
   },
   {
-    "ItemCode": "101302002",
-    "ItemName": "ESENCIA DE VAINILLA GOURMET 1X1 LT"
-  },
-  {
     "ItemCode": "100751024",
     "ItemName": "MERMELADA DE DAMASCO REGIMEL 1X200 GR"
   },
@@ -47008,10 +46996,6 @@
     "ItemName": "LECHE DESCREMADA COLUN 12X1 LT.UHT"
   },
   {
-    "ItemCode": "101357002",
-    "ItemName": "SALSA DE SOYA GOURMET 1X1 LT"
-  },
-  {
     "ItemCode": "101002003",
     "ItemName": "CREMA UHT SURLAT 12X1 LT"
   },
@@ -49036,10 +49020,6 @@
     "ItemName": "CREMA CHANTILLY QUILLAYES 1X250 GR"
   },
   {
-    "ItemCode": "101305002",
-    "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
-  },
-  {
     "ItemCode": "400105004",
     "ItemName": "FILM PLASTICO ESTUCHE 30X300 MTS.."
   },
@@ -49126,5 +49106,25 @@
   {
     "ItemCode": "100050008",
     "ItemName": "ACEITUNAS NEGRAS SIN CAROZO 1X850 GR"
+  },
+  {
+    "ItemCode": "100300007",
+    "ItemName": "AGUA MINERAL SIN GAS VIDRIO PUYEHUE 12X330 CC."
+  },
+  {
+    "ItemCode": "101357002",
+    "ItemName": "SALSA DE SOYA GOURMET 1X1 LT"
+  },
+  {
+    "ItemCode": "101305002",
+    "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
+  },
+  {
+    "ItemCode": "101302002",
+    "ItemName": "ESENCIA DE VAINILLA GOURMET 1X1 LT"
+  },
+  {
+    "ItemCode": "103480035",
+    "ItemName": "GALLETAS SAVOIARDI BONOMI IMP 15X400 GR"
   }
 ]
