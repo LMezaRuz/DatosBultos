@@ -28008,10 +28008,6 @@
     "ItemName": "AZUCAR FLOR IANSA 20X500 GR"
   },
   {
-    "ItemCode": "103880030",
-    "ItemName": "MAYONESA SUPREME HELLMANNS 6X1,9 KG"
-  },
-  {
     "ItemCode": "104030007",
     "ItemName": "ACEITE SESAMO 12X1 LT"
   },
@@ -39460,10 +39456,6 @@
     "ItemName": "MARGARINA PAMPERITA 12X100 GRS"
   },
   {
-    "ItemCode": "101354010",
-    "ItemName": "MOSTAZA JB 10x1KG"
-  },
-  {
     "ItemCode": "100751042",
     "ItemName": "MERMELADA REGIMEL BERRIES 24X200"
   },
@@ -46724,10 +46716,6 @@
     "ItemName": "FILETE DE MERLUZA CON PIEL GOLFO 16X500 GR"
   },
   {
-    "ItemCode": "103880037",
-    "ItemName": "MAYONESA HELLMANNS VEGANA 6X1.88 KG"
-  },
-  {
     "ItemCode": "104580000",
     "ItemName": "COUS COUS 1X500 GR"
   },
@@ -47214,10 +47202,6 @@
   {
     "ItemCode": "200002009",
     "ItemName": "EMPANADA CAMARON MANDARIN 2X50 UN"
-  },
-  {
-    "ItemCode": "102710015",
-    "ItemName": "BEBIDA VEGETAL SOYA LONCOLECHE 6X1 LT"
   },
   {
     "ItemCode": "100152003",
@@ -48732,14 +48716,6 @@
     "ItemName": "POROTO TORTOLA 10X1 KG."
   },
   {
-    "ItemCode": "100102012",
-    "ItemName": "POROTO NEGRO 10X1 KG."
-  },
-  {
-    "ItemCode": "100102004",
-    "ItemName": "GARBANZOS ENTEROS SIN PIEL 10X1 KG"
-  },
-  {
     "ItemCode": "100356006",
     "ItemName": "TE HIERBAS SURTIDAS SUPREMO  1X100 UN."
   },
@@ -48862,10 +48838,6 @@
   {
     "ItemCode": "302890006",
     "ItemName": "JAMON DE PIERNA LAMINADO 4X500 GR"
-  },
-  {
-    "ItemCode": "101002004",
-    "ItemName": "CREMA COLUN UHT 12X1 LT."
   },
   {
     "ItemCode": "100600001",
@@ -49126,5 +49098,33 @@
   {
     "ItemCode": "304460002",
     "ItemName": "QUESO MOZZARELLA EN BARRA (5 KG APROX.)"
+  },
+  {
+    "ItemCode": "100102004",
+    "ItemName": "GARBANZOS ENTEROS SIN PIEL 10X1 KG"
+  },
+  {
+    "ItemCode": "101354010",
+    "ItemName": "MOSTAZA JB 10x1KG"
+  },
+  {
+    "ItemCode": "103880030",
+    "ItemName": "MAYONESA SUPREME HELLMANNS 6X1,9 KG"
+  },
+  {
+    "ItemCode": "103880037",
+    "ItemName": "MAYONESA HELLMANNS VEGANA 6X1.88 KG"
+  },
+  {
+    "ItemCode": "101002004",
+    "ItemName": "CREMA COLUN UHT 12X1 LT."
+  },
+  {
+    "ItemCode": "102710015",
+    "ItemName": "BEBIDA VEGETAL SOYA LONCOLECHE 6X1 LT"
+  },
+  {
+    "ItemCode": "100102012",
+    "ItemName": "POROTO NEGRO 10X1 KG."
   }
 ]
