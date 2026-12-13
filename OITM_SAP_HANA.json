@@ -28252,10 +28252,6 @@
     "ItemName": "TOMATE SECO EN ACEITE ITALIANO ARCO 6 X 1,7 KG"
   },
   {
-    "ItemCode": "203300000",
-    "ItemName": "PAN HOT DOG 17 CM CONG. 1X80 UN"
-  },
-  {
     "ItemCode": "103070020",
     "ItemName": "SALSA PESTO CON ACEITE DE OLIVA ARCO IMP 6X1 KG"
   },
@@ -31750,10 +31746,6 @@
   {
     "ItemCode": "304760686",
     "ItemName": "CHOCLILLO PARAGUAY CAT.V - LOCAL \"DEL CAMPO\" (20KG APROX)"
-  },
-  {
-    "ItemCode": "203200039",
-    "ItemName": "PECHUGA DE POLLO DESMECHADA CONG. 8X1 KG"
   },
   {
     "ItemCode": "304760691",
@@ -46900,10 +46892,6 @@
     "ItemName": "CHOCLO EN GRANO PERUANO MINUTO VERDE 20X400 GR"
   },
   {
-    "ItemCode": "100559004",
-    "ItemName": "SAL FINA LOBOS 10X1 KG"
-  },
-  {
     "ItemCode": "100905003",
     "ItemName": "NUTRINA CAROZZI 20X500 GR"
   },
@@ -48028,10 +48016,6 @@
     "ItemName": "SPAGUETTI LUCCHETTI 1X5 KG."
   },
   {
-    "ItemCode": "103210008",
-    "ItemName": "MECHADA VACUNO CHIPOTLE TROZO 12X1 KG (VE)"
-  },
-  {
     "ItemCode": "101351003",
     "ItemName": "AJI EN CREMA TRAVERSO 10X1 KG"
   },
@@ -49126,5 +49110,21 @@
   {
     "ItemCode": "200307005",
     "ItemName": "SALMON AHUMADO RECORTE 1X500 GR"
+  },
+  {
+    "ItemCode": "100559004",
+    "ItemName": "SAL FINA LOBOS 10X1 KG"
+  },
+  {
+    "ItemCode": "203300000",
+    "ItemName": "PAN HOT DOG 17 CM CONG. 1X80 UN"
+  },
+  {
+    "ItemCode": "103210008",
+    "ItemName": "MECHADA VACUNO CHIPOTLE TROZO 12X1 KG (VE)"
+  },
+  {
+    "ItemCode": "203200039",
+    "ItemName": "PECHUGA DE POLLO DESMECHADA CONG. 8X1 KG"
   }
 ]
