@@ -24268,10 +24268,6 @@
     "ItemName": "TRUTRO CUARTO DE POLLO BRASIL LOCAL COPACOL 1X10 KG"
   },
   {
-    "ItemCode": "204380032",
-    "ItemName": "PULPA DE PINA RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "103720010",
     "ItemName": "LECHE PROTEIN NATURAL DESCREMADA S/LACTOSA 6X200 ML"
   },
@@ -27906,10 +27902,6 @@
   {
     "ItemCode": "204380040",
     "ItemName": "PULPA DE LIMONADA RIO ALTO 5X1 KG"
-  },
-  {
-    "ItemCode": "204380034",
-    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
   },
   {
     "ItemCode": "104620004",
@@ -32194,10 +32186,6 @@
   {
     "ItemCode": "204380023",
     "ItemName": "PULPA DE MELON TUNA RIO ALTO 5X1 KG."
-  },
-  {
-    "ItemCode": "204380021",
-    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
   },
   {
     "ItemCode": "200250041",
@@ -43508,10 +43496,6 @@
     "ItemName": "SALSA DE CARAMELO 1X1 LT."
   },
   {
-    "ItemCode": "204380016",
-    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
-  },
-  {
     "ItemCode": "101200007",
     "ItemName": "JUGO POLVO MANZANA (REND. 25 LT) TKF 1X1 KG"
   },
@@ -43944,10 +43928,6 @@
     "ItemName": "COCTEL DE FRUTAS WASIL 24X560"
   },
   {
-    "ItemCode": "100653003",
-    "ItemName": "CEREZAS MARRASQUINO ROJAS 1X1.115 GR"
-  },
-  {
     "ItemCode": "200307004",
     "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
   },
@@ -44098,10 +44078,6 @@
   {
     "ItemCode": "204140006",
     "ItemName": "PAN MOLDE SANDWICH BLANCO 6X800 GR"
-  },
-  {
-    "ItemCode": "101302001",
-    "ItemName": "ESENCIA DE VAINILLA 1X1 LT."
   },
   {
     "ItemCode": "204310008",
@@ -47920,10 +47896,6 @@
     "ItemName": "BEBIDA VEGETAL BARISTA AVENA VILAY 12X1 LT"
   },
   {
-    "ItemCode": "100904001",
-    "ItemName": "POLVOS DE HORNEAR 1X500 GR."
-  },
-  {
     "ItemCode": "100903007",
     "ItemName": "HARINA INTEGRAL S/P 1x1 kg."
   },
@@ -48652,10 +48624,6 @@
     "ItemName": "PULPA DE MARACUYA CON PEPA GUALLARAUCO 10X1 KG."
   },
   {
-    "ItemCode": "204380015",
-    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "304760630",
     "ItemName": "ASIENTO AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
@@ -49218,5 +49186,37 @@
   {
     "ItemCode": "103070021",
     "ItemName": "ALCAPARRAS LACRIMELLA EN VINAGRE ITALC IMP 12X720 ML"
+  },
+  {
+    "ItemCode": "204380015",
+    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "204380016",
+    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
+  },
+  {
+    "ItemCode": "204380034",
+    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "204380021",
+    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "204380032",
+    "ItemName": "PULPA DE PINA RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "100904001",
+    "ItemName": "POLVOS DE HORNEAR 1X500 GR."
+  },
+  {
+    "ItemCode": "101302001",
+    "ItemName": "ESENCIA DE VAINILLA 1X1 LT."
+  },
+  {
+    "ItemCode": "100653003",
+    "ItemName": "CEREZAS MARRASQUINO ROJAS 1X1.115 GR"
   }
 ]
