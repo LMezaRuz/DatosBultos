@@ -47484,22 +47484,6 @@
     "ItemName": "YOGURT BATIDO SURTIDOS 1X120 CC."
   },
   {
-    "ItemCode": "100852012",
-    "ItemName": "GALLETA DE CHAMPAÑA 1X140 GR."
-  },
-  {
-    "ItemCode": "100852008",
-    "ItemName": "GALLETA DE VINO 1X160 GR."
-  },
-  {
-    "ItemCode": "200307009",
-    "ItemName": "SALMON PORCION CON PIEL 1X5 KG"
-  },
-  {
-    "ItemCode": "304760450",
-    "ItemName": "PLATEADA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
-  },
-  {
     "ItemCode": "202910034",
     "ItemName": "COSTILLAS BABY BACK RIBS 20-24 (OZ) (10 KG APROX)"
   },
@@ -47686,14 +47670,6 @@
   {
     "ItemCode": "204700003",
     "ItemName": "CARROT CAKE 16 PORCIONES"
-  },
-  {
-    "ItemCode": "204100006",
-    "ItemName": "MERLUZA AUSTRAL PORCIÓN AL VACÍO 1X 5 KG"
-  },
-  {
-    "ItemCode": "204530045",
-    "ItemName": "SALMON FILETE NAC CON PIEL \"TRIM D\" 1/2 LB"
   },
   {
     "ItemCode": "304340001",
@@ -48384,10 +48360,6 @@
     "ItemName": "GYOZAS DE POLLO 5X30 UN"
   },
   {
-    "ItemCode": "200300001",
-    "ItemName": "ATUN STEAK IMP AL VACÍO SMART CHOICE 1X5 KG"
-  },
-  {
     "ItemCode": "304460007",
     "ItemName": "QUESO MOZZARELLA LAMINADO LA VAQUITA 20X500 GR (6001)"
   },
@@ -48714,10 +48686,6 @@
   {
     "ItemCode": "300351005",
     "ItemName": "JAMON SERRANO 1X500 GR"
-  },
-  {
-    "ItemCode": "101354019",
-    "ItemName": "MOSTAZA HEINZ 10X 1KG"
   },
   {
     "ItemCode": "200302029",
@@ -49228,10 +49196,6 @@
     "ItemName": "HARINA PAN DE MAIZ BLANCA 1X1 KG"
   },
   {
-    "ItemCode": "200460028",
-    "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
-  },
-  {
     "ItemCode": "200500035",
     "ItemName": "CHOCLO EN GRANO 16X1 KG"
   },
@@ -49242,5 +49206,41 @@
   {
     "ItemCode": "100901004",
     "ItemName": "HARINA ORO 1 SACO 1X25 KG."
+  },
+  {
+    "ItemCode": "101354019",
+    "ItemName": "MOSTAZA HEINZ 10X 1KG"
+  },
+  {
+    "ItemCode": "204100006",
+    "ItemName": "MERLUZA AUSTRAL PORCIÓN AL VACÍO 1X 5 KG"
+  },
+  {
+    "ItemCode": "204530045",
+    "ItemName": "SALMON FILETE NAC CON PIEL \"TRIM D\" 1/2 LB"
+  },
+  {
+    "ItemCode": "200460028",
+    "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
+  },
+  {
+    "ItemCode": "100852012",
+    "ItemName": "GALLETA DE CHAMPAÑA 1X140 GR."
+  },
+  {
+    "ItemCode": "100852008",
+    "ItemName": "GALLETA DE VINO 1X160 GR."
+  },
+  {
+    "ItemCode": "200307009",
+    "ItemName": "SALMON PORCION CON PIEL 1X5 KG"
+  },
+  {
+    "ItemCode": "200300001",
+    "ItemName": "ATUN STEAK IMP AL VACÍO SMART CHOICE 1X5 KG"
+  },
+  {
+    "ItemCode": "304760450",
+    "ItemName": "PLATEADA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
   }
 ]
