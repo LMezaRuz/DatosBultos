@@ -24192,10 +24192,6 @@
     "ItemName": "CEREAL TRIX 10X800 GR"
   },
   {
-    "ItemCode": "102930006",
-    "ItemName": "CEREAL CHOCAPIC 18X330 GR"
-  },
-  {
     "ItemCode": "104520004",
     "ItemName": "SAL FINA SALERO 1X500 UN"
   },
@@ -32272,10 +32268,6 @@
     "ItemName": "YOGURT GRI OIKOS COLCHON FRT. FRUTOS BOSQUE 48X150 CAJA"
   },
   {
-    "ItemCode": "204140008",
-    "ItemName": "MARRAQUETA HORNEADA CONGELADA 60X95 GR"
-  },
-  {
     "ItemCode": "200460052",
     "ItemName": "TRUTRO ENTERO DE POLLO CONG IMP 6 BL X 2 KG"
   },
@@ -36548,10 +36540,6 @@
     "ItemName": "MUFFIN CON CHIPS DE CHOCOLATE 20X110 GR"
   },
   {
-    "ItemCode": "300157007",
-    "ItemName": "YOGURT NATURAL 1X800 GR"
-  },
-  {
     "ItemCode": "104670097",
     "ItemName": "TE LIPTON YELLOW LABEL 12 X 100 BLS"
   },
@@ -40624,10 +40612,6 @@
     "ItemName": "ENDULZANTE STEVIA LIQUIDO 1X270 ML"
   },
   {
-    "ItemCode": "101353033",
-    "ItemName": "MAYONESA CASERA EN POLVO 10X1 KG."
-  },
-  {
     "ItemCode": "100201014",
     "ItemName": "AZUCAR SACHET IANSA (STICK) 800X5G"
   },
@@ -43784,10 +43768,6 @@
     "ItemName": "LECHE DESCREMADA SURLAT 12X1 LT"
   },
   {
-    "ItemCode": "200307004",
-    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
-  },
-  {
     "ItemCode": "203210131",
     "ItemName": "CHURRASCO DE LOMO VETADO 33 UND X 160 GR (MM)"
   },
@@ -44368,10 +44348,6 @@
     "ItemName": "YOGURT GRIEGO OIKOS C/FRUTILLA 48X110"
   },
   {
-    "ItemCode": "104010005",
-    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
-  },
-  {
     "ItemCode": "200001001",
     "ItemName": "CHURROS ESPAÑOLES CRUDOS 8X25X20 GR"
   },
@@ -44636,10 +44612,6 @@
     "ItemName": "BURRITOS 1X12X25 CM (640 GR)"
   },
   {
-    "ItemCode": "300153002",
-    "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
-  },
-  {
     "ItemCode": "101402007",
     "ItemName": "ALCAPARRAS 1X965 Gr"
   },
@@ -44654,10 +44626,6 @@
   {
     "ItemCode": "204180027",
     "ItemName": "PAPAS NOISETTES / DUQUESAS 4X2,5 KG"
-  },
-  {
-    "ItemCode": "200200010",
-    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
   },
   {
     "ItemCode": "103880023",
@@ -47108,10 +47076,6 @@
     "ItemName": "ENDULZANTE LIQUIDO 1X180 ML."
   },
   {
-    "ItemCode": "100751046",
-    "ItemName": "MERMELADA DE DURAZNO PORCION 192X20 GR."
-  },
-  {
     "ItemCode": "100304011",
     "ItemName": "JUGO DE PIÑA JUMEX 24X335 ML."
   },
@@ -47502,10 +47466,6 @@
   {
     "ItemCode": "100852004",
     "ItemName": "GALLETA OBLEA SABOR BOCADO 1X140 GR."
-  },
-  {
-    "ItemCode": "100900005",
-    "ItemName": "BICARBONATO DE SODIO 1X1 KG"
   },
   {
     "ItemCode": "100355015",
@@ -47992,10 +47952,6 @@
     "ItemName": "SALSA DE TOMATE 24X200 GR"
   },
   {
-    "ItemCode": "100351003",
-    "ItemName": "CAFE NESCAFE DOLCA TARRO 1X400 GR"
-  },
-  {
     "ItemCode": "100202002",
     "ItemName": "ENDULZANTE STEVIA 1X100 UN."
   },
@@ -48234,10 +48190,6 @@
   {
     "ItemCode": "300001002",
     "ItemName": "CHOCOLATE CALLEBAUT SEMI AMARGO 54,5% 6X1 KG (811-U73)"
-  },
-  {
-    "ItemCode": "304760440",
-    "ItemName": "POSTA NEGRA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
   },
   {
     "ItemCode": "304760457",
@@ -49060,10 +49012,6 @@
     "ItemName": "SAL FINA 1X1 KG"
   },
   {
-    "ItemCode": "103700007",
-    "ItemName": "LECHE EVAPORADA IDEAL NESTLE 48X390 GR"
-  },
-  {
     "ItemCode": "103700004",
     "ItemName": "LECHE CONDENSADA NESTLE BOLSA 3X6 KG"
   },
@@ -49154,10 +49102,6 @@
   {
     "ItemCode": "200456031",
     "ItemName": "CARNE MOLIDA VACUNO SOCOSUR 5% 10 X 500 G"
-  },
-  {
-    "ItemCode": "101008003",
-    "ItemName": "LECHE COLUN ENTERA 12X1 LT"
   },
   {
     "ItemCode": "101202001",
@@ -49296,15 +49240,71 @@
     "ItemName": "CHULETA DE CERDO DIEZ PUNTOS 10X800 GR"
   },
   {
-    "ItemCode": "300156001",
-    "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
     "ItemCode": "200051020",
     "ItemName": "PULPA DE MARACUYA CON PEPA GUALLARAUCO 10X1 KG."
   },
   {
     "ItemCode": "304460002",
     "ItemName": "QUESO MOZZARELLA EN BARRA (5 KG APROX.)"
+  },
+  {
+    "ItemCode": "300153002",
+    "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
+  },
+  {
+    "ItemCode": "101008003",
+    "ItemName": "LECHE COLUN ENTERA 12X1 LT"
+  },
+  {
+    "ItemCode": "200307004",
+    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
+  },
+  {
+    "ItemCode": "100900005",
+    "ItemName": "BICARBONATO DE SODIO 1X1 KG"
+  },
+  {
+    "ItemCode": "304760440",
+    "ItemName": "POSTA NEGRA AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20KG (APROX)"
+  },
+  {
+    "ItemCode": "101353033",
+    "ItemName": "MAYONESA CASERA EN POLVO 10X1 KG."
+  },
+  {
+    "ItemCode": "104010005",
+    "ItemName": "KETCHUP POUCH DISPENSADOR HEINZ 6X3 KG"
+  },
+  {
+    "ItemCode": "300157007",
+    "ItemName": "YOGURT NATURAL 1X800 GR"
+  },
+  {
+    "ItemCode": "300156001",
+    "ItemName": "YOGURT NATURAL 1X1 LT."
+  },
+  {
+    "ItemCode": "103700007",
+    "ItemName": "LECHE EVAPORADA IDEAL NESTLE 48X390 GR"
+  },
+  {
+    "ItemCode": "100351003",
+    "ItemName": "CAFE NESCAFE DOLCA TARRO 1X400 GR"
+  },
+  {
+    "ItemCode": "100751046",
+    "ItemName": "MERMELADA DE DURAZNO PORCION 192X20 GR."
+  },
+  {
+    "ItemCode": "102930006",
+    "ItemName": "CEREAL CHOCAPIC 18X330 GR"
+  },
+  {
+    "ItemCode": "200200010",
+    "ItemName": "MEDIALUNA ARGENTINA CLASICA 180X45 GR"
+  },
+  {
+    "ItemCode": "204140008",
+    "ItemName": "MARRAQUETA HORNEADA CONGELADA 60X95 GR"
   }
 ]
