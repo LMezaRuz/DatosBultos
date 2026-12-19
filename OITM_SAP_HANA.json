@@ -31852,10 +31852,6 @@
     "ItemName": "SALMON AHUMADO SLICE 1X250 GR"
   },
   {
-    "ItemCode": "304420004",
-    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
-  },
-  {
     "ItemCode": "103180002",
     "ItemName": "DURAZNOS EN TROCITOS SMART CHOICE 6X2.84 KG"
   },
@@ -32236,10 +32232,6 @@
     "ItemName": "MIEL DE ABEJAS 1X500 GR"
   },
   {
-    "ItemCode": "204180001",
-    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
-  },
-  {
     "ItemCode": "203510018",
     "ItemName": "HAMBURGUESA DE VACUNO 100% CARNE T-REX 30X185 GR"
   },
@@ -32406,10 +32398,6 @@
   {
     "ItemCode": "203210133",
     "ItemName": "MILANESA DE VACUNO 160 GR (9 BOLSAS X 800 GR)"
-  },
-  {
-    "ItemCode": "200452004",
-    "ItemName": "TOCINO LAMINADO AMERICANO SUGARDALE 1X6.82 KG - IMPORTADO"
   },
   {
     "ItemCode": "100003006",
@@ -40254,10 +40242,6 @@
   {
     "ItemCode": "101352009",
     "ItemName": "KETCHUP HELLMANNS FS 10X1 KG"
-  },
-  {
-    "ItemCode": "101150020",
-    "ItemName": "GOTAS DE MERENGUE 2X2,5 KG"
   },
   {
     "ItemCode": "400301070",
@@ -48160,10 +48144,6 @@
     "ItemName": "MOLIDA CONGELADA 8% GRASA 6X1 KG (MM)"
   },
   {
-    "ItemCode": "200500032",
-    "ItemName": "AROS DE CEBOLLA FF 10X1.1 KG."
-  },
-  {
     "ItemCode": "404680001",
     "ItemName": "TOALLA D.HOJA 8 X 2 X 24 MT  TO55046"
   },
@@ -49306,5 +49286,25 @@
   {
     "ItemCode": "200304004",
     "ItemName": "JAIBA MARMOLA CARNE NAC ESTANDAR (CANCER EDWARDSII) 1 X 500 GRS"
+  },
+  {
+    "ItemCode": "204180001",
+    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
+  },
+  {
+    "ItemCode": "200452004",
+    "ItemName": "TOCINO LAMINADO AMERICANO SUGARDALE 1X6.82 KG - IMPORTADO"
+  },
+  {
+    "ItemCode": "304420004",
+    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
+  },
+  {
+    "ItemCode": "200500032",
+    "ItemName": "AROS DE CEBOLLA FF 10X1.1 KG."
+  },
+  {
+    "ItemCode": "101150020",
+    "ItemName": "GOTAS DE MERENGUE 2X2,5 KG"
   }
 ]
