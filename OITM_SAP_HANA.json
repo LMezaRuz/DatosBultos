@@ -28504,10 +28504,6 @@
     "ItemName": "TAPAPECHO AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
   },
   {
-    "ItemCode": "200250041",
-    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
-  },
-  {
     "ItemCode": "100052002",
     "ItemName": "PEPINILLO DILL ENTERO 1X1 KG"
   },
@@ -40648,10 +40644,6 @@
     "ItemName": "MARGARINA SURENA 12X125 GRS"
   },
   {
-    "ItemCode": "200500007",
-    "ItemName": "CHAMPIÑON LAM. CONGELADO 10X1 KG"
-  },
-  {
     "ItemCode": "101009016",
     "ItemName": "LECHE LONCOLECHE CHOCOLATE 6X200 CC"
   },
@@ -44012,10 +44004,6 @@
     "ItemName": "PINA CUBITOS 24X560 WASIL"
   },
   {
-    "ItemCode": "100654005",
-    "ItemName": "PINA RODAJAS SUD. WASIL 24X560"
-  },
-  {
     "ItemCode": "101201026",
     "ItemName": "MOUSSE DE LUCUMA TKF 1X1 KG"
   },
@@ -44362,10 +44350,6 @@
   {
     "ItemCode": "200201010",
     "ItemName": "MINI ROLL DE CANELA BRIDOR 260X35 GR"
-  },
-  {
-    "ItemCode": "101008006",
-    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   },
   {
     "ItemCode": "101002003",
@@ -47528,14 +47512,6 @@
     "ItemName": "PULPA DE FRUTILLA NACIONAL 10X1 KG."
   },
   {
-    "ItemCode": "101008001",
-    "ItemName": "LECHE SOPROLE ENTERA 12X1 LT"
-  },
-  {
-    "ItemCode": "101002005",
-    "ItemName": "CREMA SOPROLE UHT 12X1 KG"
-  },
-  {
     "ItemCode": "100251004",
     "ItemName": "CALDO CONCENTRADO DE AVE 1X1 KG"
   },
@@ -48732,10 +48708,6 @@
     "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA  6X2 KG"
   },
   {
-    "ItemCode": "200250008",
-    "ItemName": "PAPAS PRE FRITAS NOISETTES / DUQUESAS 4x2.5 kg."
-  },
-  {
     "ItemCode": "200500079",
     "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
   },
@@ -49220,10 +49192,6 @@
     "ItemName": "AZUCAR FLOR 10X1 KG"
   },
   {
-    "ItemCode": "100201005",
-    "ItemName": "AZUCAR 10 X 1 KG"
-  },
-  {
     "ItemCode": "203190043",
     "ItemName": "PULLED PORK 8X1 KG"
   },
@@ -49306,5 +49274,37 @@
   {
     "ItemCode": "100003005",
     "ItemName": "ACEITE PARA FREIR MAXIFRITS 1X10 LT."
+  },
+  {
+    "ItemCode": "101002005",
+    "ItemName": "CREMA SOPROLE UHT 12X1 KG"
+  },
+  {
+    "ItemCode": "101008001",
+    "ItemName": "LECHE SOPROLE ENTERA 12X1 LT"
+  },
+  {
+    "ItemCode": "200500007",
+    "ItemName": "CHAMPIÑON LAM. CONGELADO 10X1 KG"
+  },
+  {
+    "ItemCode": "101008006",
+    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
+  },
+  {
+    "ItemCode": "200250008",
+    "ItemName": "PAPAS PRE FRITAS NOISETTES / DUQUESAS 4x2.5 kg."
+  },
+  {
+    "ItemCode": "200250041",
+    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
+  },
+  {
+    "ItemCode": "100654005",
+    "ItemName": "PINA RODAJAS SUD. WASIL 24X560"
+  },
+  {
+    "ItemCode": "100201005",
+    "ItemName": "AZUCAR 10 X 1 KG"
   }
 ]
