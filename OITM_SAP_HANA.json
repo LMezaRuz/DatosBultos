@@ -35920,10 +35920,6 @@
     "ItemName": "CHOCOLATE REAL SICAO BLANCO 35% 10X1 KG (CHW-A99)"
   },
   {
-    "ItemCode": "202820027",
-    "ItemName": "CAMARON APANADO MARIPOSA PRECOCIDO C/COLA PELADO DESV 20X500 GR"
-  },
-  {
     "ItemCode": "202730073",
     "ItemName": "MIX MINI DONUTS CLASICO 108X22 GR (56883)"
   },
@@ -35938,10 +35934,6 @@
   {
     "ItemCode": "204150016",
     "ItemName": "PAN MOLDE BLANCO SIN GLUTEN 4X400 GR"
-  },
-  {
-    "ItemCode": "102840019",
-    "ItemName": "CAFE ADESSO CLASICO EN CAPSULA COMPATIBLE (ESPRESSO POINT) 100 UN"
   },
   {
     "ItemCode": "204310023",
@@ -35986,10 +35978,6 @@
   {
     "ItemCode": "403250026",
     "ItemName": "ESTUCHE PAPA MEDIANA BARRIO CHICKEN 1X1000 UN"
-  },
-  {
-    "ItemCode": "204050012",
-    "ItemName": "SNACK DE QUESO CAMEMBERT REBOSADO FARM FRITES 6X1,5 KG"
   },
   {
     "ItemCode": "304440025",
@@ -43264,10 +43252,6 @@
     "ItemName": "SPAGUETTI 1X5 KG"
   },
   {
-    "ItemCode": "200302009",
-    "ItemName": "CAMARON IMP EC CRUDO C/CASCARA SMART CHOICE 36/40 1X1 KG"
-  },
-  {
     "ItemCode": "101401003",
     "ItemName": "ARVEJITAS ESPECIALES 16X340"
   },
@@ -43488,10 +43472,6 @@
     "ItemName": "POSTA NEGRA PARAGUAY KG LOCAL (20 KG APROX.)"
   },
   {
-    "ItemCode": "100701015",
-    "ItemName": "SOPA DE CARNE CON FIDEOS (REND 16 LT) TKF 1X1 KG"
-  },
-  {
     "ItemCode": "101300002",
     "ItemName": "CHOCOLATE DULCE EN POLVO 1X1 KG."
   },
@@ -43558,10 +43538,6 @@
   {
     "ItemCode": "100854010",
     "ItemName": "PAPAS FRITAS KRYZPO ORIGINAL 8 DISPLAY x 6 UN 37 GRS"
-  },
-  {
-    "ItemCode": "101402006",
-    "ItemName": "ALCAPARRAS 1X110 GR"
   },
   {
     "ItemCode": "101200026",
@@ -48012,10 +47988,6 @@
     "ItemName": "PASTA DE AJÍ AMARILLO 1X205 GR"
   },
   {
-    "ItemCode": "100102012",
-    "ItemName": "POROTO NEGRO 10X1 KG."
-  },
-  {
     "ItemCode": "204180026",
     "ItemName": "PAPAS PREFRITAS STAR FRITES 12MM 5X2 KG"
   },
@@ -49036,10 +49008,6 @@
     "ItemName": "LECHE COLUN ENTERA 12X1 LT"
   },
   {
-    "ItemCode": "200307004",
-    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
-  },
-  {
     "ItemCode": "100900005",
     "ItemName": "BICARBONATO DE SODIO 1X1 KG"
   },
@@ -49126,10 +49094,6 @@
   {
     "ItemCode": "102840013",
     "ItemName": "CAFE AMALFI EN CAPSULAS COMPATIBLE CON DOLCE GUSTO 1X16 UN"
-  },
-  {
-    "ItemCode": "100004006",
-    "ItemName": "ACEITE VEGETAL 12X900 CC"
   },
   {
     "ItemCode": "100101006",
@@ -49264,10 +49228,6 @@
     "ItemName": "CHURRASCO TRADICIONAL 45X120 GR"
   },
   {
-    "ItemCode": "200456031",
-    "ItemName": "CARNE MOLIDA VACUNO SOCOSUR 5% 10 X 500 G"
-  },
-  {
     "ItemCode": "200004004",
     "ItemName": "SOPAIPILLA 9 CM 120UN X 40 GRS.APROX"
   },
@@ -49306,5 +49266,45 @@
   {
     "ItemCode": "100201005",
     "ItemName": "AZUCAR 10 X 1 KG"
+  },
+  {
+    "ItemCode": "204050012",
+    "ItemName": "SNACK DE QUESO CAMEMBERT REBOSADO FARM FRITES 6X1,5 KG"
+  },
+  {
+    "ItemCode": "202820027",
+    "ItemName": "CAMARON APANADO MARIPOSA PRECOCIDO C/COLA PELADO DESV 20X500 GR"
+  },
+  {
+    "ItemCode": "200307004",
+    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
+  },
+  {
+    "ItemCode": "200302009",
+    "ItemName": "CAMARON IMP EC CRUDO C/CASCARA SMART CHOICE 36/40 1X1 KG"
+  },
+  {
+    "ItemCode": "100004006",
+    "ItemName": "ACEITE VEGETAL 12X900 CC"
+  },
+  {
+    "ItemCode": "100701015",
+    "ItemName": "SOPA DE CARNE CON FIDEOS (REND 16 LT) TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "100102012",
+    "ItemName": "POROTO NEGRO 10X1 KG."
+  },
+  {
+    "ItemCode": "200456031",
+    "ItemName": "CARNE MOLIDA VACUNO SOCOSUR 5% 10 X 500 G"
+  },
+  {
+    "ItemCode": "102840019",
+    "ItemName": "CAFE ADESSO CLASICO EN CAPSULA COMPATIBLE (ESPRESSO POINT) 100 UN"
+  },
+  {
+    "ItemCode": "101402006",
+    "ItemName": "ALCAPARRAS 1X110 GR"
   }
 ]
