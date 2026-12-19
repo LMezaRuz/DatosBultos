@@ -28316,10 +28316,6 @@
     "ItemName": "POLLO GANSO X KG (P&H)"
   },
   {
-    "ItemCode": "200201032",
-    "ItemName": "MACARONS SURTIDOS BRIDOR 48X12 GR"
-  },
-  {
     "ItemCode": "200460045",
     "ItemName": "MILANESA DE POLLO CRUDO CONG. 4 X 2.5 KG"
   },
@@ -31708,10 +31704,6 @@
     "ItemName": "SALSA DE FRAMBUESA GOURMET 1X1 KG."
   },
   {
-    "ItemCode": "202720006",
-    "ItemName": "ROLLO DE CANELA GLASEADO 63X114 GR"
-  },
-  {
     "ItemCode": "102780006",
     "ItemName": "CAFE KIMBO EN GRANO BARISTA INTENSO (80% ROBUSTA - 20% ARABICA) 6X1 KG"
   },
@@ -32146,10 +32138,6 @@
   {
     "ItemCode": "100801001",
     "ItemName": "PASAS MORENAS 1X1 KG"
-  },
-  {
-    "ItemCode": "202730044",
-    "ItemName": "MUFFIN RELLENO DE ARANDANOS 20X95 GR"
   },
   {
     "ItemCode": "400005016",
@@ -35508,10 +35496,6 @@
     "ItemName": "HAMBURGUESA DE VACUNO SMASH 32X113 GR"
   },
   {
-    "ItemCode": "202720042",
-    "ItemName": "MUFFIN ARANDANOS SIN AZUCAR 24X95 GR"
-  },
-  {
     "ItemCode": "203200045",
     "ItemName": "FILETITO TEMPURA DE POLLO ALEGRA 4X1,5 KG"
   },
@@ -36176,10 +36160,6 @@
     "ItemName": "BIFE DE LOMO LISO MARINADO 15% 250 GR (6 BOLSAS X 4 UN)"
   },
   {
-    "ItemCode": "202720030",
-    "ItemName": "MUFFIN DE LIMON CON GLASEADO DE AZUCAR 20X110 GR"
-  },
-  {
     "ItemCode": "202720040",
     "ItemName": "MIX GALLETA ARTESANAL 60 UN"
   },
@@ -36194,10 +36174,6 @@
   {
     "ItemCode": "203480000",
     "ItemName": "GALLETA AMERICANA RED VELVET CON CHIPS CHOCOLATE BLANCO 36X80 GR"
-  },
-  {
-    "ItemCode": "202720029",
-    "ItemName": "MUFFIN CON CHIPS DE CHOCOLATE 20X110 GR"
   },
   {
     "ItemCode": "104670097",
@@ -46596,28 +46572,12 @@
     "ItemName": "SPAGUETTI IMP. BERRAK 2X5 KG"
   },
   {
-    "ItemCode": "202730081",
-    "ItemName": "DONUT DUBAI RELLENA PISTACHO 36X75GR (67925)"
-  },
-  {
-    "ItemCode": "202730072",
-    "ItemName": "DONUT RELLENA DE CHOCO Y AVELLANAS 36X69 GR (47165)"
-  },
-  {
     "ItemCode": "204700006",
     "ItemName": "RED VELVET 10 PORCIONES"
   },
   {
-    "ItemCode": "204700028",
-    "ItemName": "CHEESECAKE DE PISTACHO 14 PORCIONES"
-  },
-  {
     "ItemCode": "102630001",
     "ItemName": "ATUN LOMITO EN ACEITE 48X140 GR"
-  },
-  {
-    "ItemCode": "204700003",
-    "ItemName": "CARROT CAKE 16 PORCIONES"
   },
   {
     "ItemCode": "204390008",
@@ -48656,10 +48616,6 @@
     "ItemName": "PEPINILLO DILL LAMINADO MAIFRE 10 UN X 1 KG"
   },
   {
-    "ItemCode": "204700007",
-    "ItemName": "CHEESECAKE DE OREO 14 PORCIONES"
-  },
-  {
     "ItemCode": "402760000",
     "ItemName": "BOMBILLAS COMPOSTABLES CON PAPEL 6X400 UN"
   },
@@ -49306,5 +49262,49 @@
   {
     "ItemCode": "203210101",
     "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
+  },
+  {
+    "ItemCode": "204700003",
+    "ItemName": "CARROT CAKE 16 PORCIONES"
+  },
+  {
+    "ItemCode": "204700007",
+    "ItemName": "CHEESECAKE DE OREO 14 PORCIONES"
+  },
+  {
+    "ItemCode": "204700028",
+    "ItemName": "CHEESECAKE DE PISTACHO 14 PORCIONES"
+  },
+  {
+    "ItemCode": "202730081",
+    "ItemName": "DONUT DUBAI RELLENA PISTACHO 36X75GR (67925)"
+  },
+  {
+    "ItemCode": "202730072",
+    "ItemName": "DONUT RELLENA DE CHOCO Y AVELLANAS 36X69 GR (47165)"
+  },
+  {
+    "ItemCode": "200201032",
+    "ItemName": "MACARONS SURTIDOS BRIDOR 48X12 GR"
+  },
+  {
+    "ItemCode": "202720042",
+    "ItemName": "MUFFIN ARANDANOS SIN AZUCAR 24X95 GR"
+  },
+  {
+    "ItemCode": "202720029",
+    "ItemName": "MUFFIN CON CHIPS DE CHOCOLATE 20X110 GR"
+  },
+  {
+    "ItemCode": "202720030",
+    "ItemName": "MUFFIN DE LIMON CON GLASEADO DE AZUCAR 20X110 GR"
+  },
+  {
+    "ItemCode": "202730044",
+    "ItemName": "MUFFIN RELLENO DE ARANDANOS 20X95 GR"
+  },
+  {
+    "ItemCode": "202720006",
+    "ItemName": "ROLLO DE CANELA GLASEADO 63X114 GR"
   }
 ]
