@@ -27860,10 +27860,6 @@
     "ItemName": "MOSTAZA HEINZ THUNDERBIRD 16X361 GR NACIONAL"
   },
   {
-    "ItemCode": "203200003",
-    "ItemName": "NUGGET POLLO SEARA 26X400 GR"
-  },
-  {
     "ItemCode": "304760071",
     "ItemName": "TAPABARRIGA CATEGORIA V NACIONAL (CAJA 18 KG APROX)"
   },
@@ -31778,10 +31774,6 @@
   {
     "ItemCode": "204380031",
     "ItemName": "PULPA DE FRAMBUESA SMART CHOICE (NACIONAL) 10X1 KG."
-  },
-  {
-    "ItemCode": "203210042",
-    "ItemName": "CHURRASCO DE VACUNO DIEZ PUNTOS 25X120 GR (UN)"
   },
   {
     "ItemCode": "202800000",
@@ -43048,10 +43040,6 @@
     "ItemName": "GALLETA OREO MOLIDA (CRUMBS SMALL) 2  X 4 KG."
   },
   {
-    "ItemCode": "200250011",
-    "ItemName": "PAPAS PREFRITAS SKINONWEDGES FARM FRITES 5X2,5 KG"
-  },
-  {
     "ItemCode": "300001011",
     "ItemName": "CHOCOLATE CALLEBAUT AMARGO 70% 8X2,5 KG (70-U76)"
   },
@@ -46876,10 +46864,6 @@
     "ItemName": "PAPAS PREFRITAS 10MM FARM FRITES 6X2 KG (NAC)"
   },
   {
-    "ItemCode": "203210014",
-    "ItemName": "HAMBURGUESA DE VACUNO DIEZ PUNTOS 30X120 GRS."
-  },
-  {
     "ItemCode": "200453019",
     "ItemName": "PULPA PIERNA DE CERDO KG ( BRASIL) (25 KG APROX.)"
   },
@@ -47038,10 +47022,6 @@
   {
     "ItemCode": "101201056",
     "ItemName": "FLAN CON LECHE FRUTILLA DIET (REND. 3 KG) TKF 1 X 60 GRS"
-  },
-  {
-    "ItemCode": "101003002",
-    "ItemName": "CREMA VEGETAL DECOR UP 12X1 LT"
   },
   {
     "ItemCode": "101301001",
@@ -47256,10 +47236,6 @@
     "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
   },
   {
-    "ItemCode": "204790037",
-    "ItemName": "PALTA NATURAL MOLIDA Y CON TROZOS SMART CHOICE 4X1 KG"
-  },
-  {
     "ItemCode": "102610001",
     "ItemName": "ARROZ LOS CHINOS G2 10X1 KG"
   },
@@ -47454,10 +47430,6 @@
   {
     "ItemCode": "101201035",
     "ItemName": "BAVAROIS DE NARANJA TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "101003004",
-    "ItemName": "CREMA VEGETAL BRAVO CREM 12X1 LT."
   },
   {
     "ItemCode": "101401004",
@@ -48772,10 +48744,6 @@
     "ItemName": "BEBIDA VEGETAL BARISTA ALMENDRA VILAY 12X1 LT"
   },
   {
-    "ItemCode": "101400001",
-    "ItemName": "CHAMPIÑON LAMINADO SMART CHOICE 6X2.840 GR."
-  },
-  {
     "ItemCode": "102680000",
     "ItemName": "PREPARADO HELADO SOFT CALO FRUTILLA 12X1 L"
   },
@@ -49306,5 +49274,37 @@
   {
     "ItemCode": "100003005",
     "ItemName": "ACEITE PARA FREIR MAXIFRITS 1X10 LT."
+  },
+  {
+    "ItemCode": "200250011",
+    "ItemName": "PAPAS PREFRITAS SKINONWEDGES FARM FRITES 5X2,5 KG"
+  },
+  {
+    "ItemCode": "203210042",
+    "ItemName": "CHURRASCO DE VACUNO DIEZ PUNTOS 25X120 GR (UN)"
+  },
+  {
+    "ItemCode": "203200003",
+    "ItemName": "NUGGET POLLO SEARA 26X400 GR"
+  },
+  {
+    "ItemCode": "203210014",
+    "ItemName": "HAMBURGUESA DE VACUNO DIEZ PUNTOS 30X120 GRS."
+  },
+  {
+    "ItemCode": "101003004",
+    "ItemName": "CREMA VEGETAL BRAVO CREM 12X1 LT."
+  },
+  {
+    "ItemCode": "101003002",
+    "ItemName": "CREMA VEGETAL DECOR UP 12X1 LT"
+  },
+  {
+    "ItemCode": "101400001",
+    "ItemName": "CHAMPIÑON LAMINADO SMART CHOICE 6X2.840 GR."
+  },
+  {
+    "ItemCode": "204790037",
+    "ItemName": "PALTA NATURAL MOLIDA Y CON TROZOS SMART CHOICE 4X1 KG"
   }
 ]
