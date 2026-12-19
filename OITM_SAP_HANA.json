@@ -24088,10 +24088,6 @@
     "ItemName": "FILETE SALMON ATLANTICO SIN PIEL CAJA 15 KG APROX (CAMANCHACA)"
   },
   {
-    "ItemCode": "204950015",
-    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 12X475 CC"
-  },
-  {
     "ItemCode": "304760617",
     "ItemName": "LOMO VETADO AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
@@ -31122,10 +31118,6 @@
   {
     "ItemCode": "104570018",
     "ItemName": "SALSA COLA DE MONO 6X1KG"
-  },
-  {
-    "ItemCode": "104600000",
-    "ItemName": "SERVILLETA TECNOPAPEL LUNCH UNIVERSAL 20 X 500 UN"
   },
   {
     "ItemCode": "104770001",
@@ -43988,10 +43980,6 @@
     "ItemName": "ALMENDRA NATURAL 1X1 KG"
   },
   {
-    "ItemCode": "204180027",
-    "ItemName": "PAPAS NOISETTES / DUQUESAS 4X2,5 KG"
-  },
-  {
     "ItemCode": "103880023",
     "ItemName": "MAYONESA REAL KRAFT 30 OZ 12X789 GR"
   },
@@ -47636,10 +47624,6 @@
     "ItemName": "PULPA PIERNA DE CERDO DESH. 95 VL BRASIL PAMPLONA (20 KG APROX.)"
   },
   {
-    "ItemCode": "200308001",
-    "ItemName": "SURTIDO DE MARISCOS NACIONAL 1X1 KG"
-  },
-  {
     "ItemCode": "204300022",
     "ItemName": "TRUTRO ENTERO LOCAL 1X15 KG"
   },
@@ -48174,10 +48158,6 @@
   {
     "ItemCode": "204790043",
     "ItemName": "POROTO VERDE CORTE FRANCES DIEZ PUNTOS 20X500 GR"
-  },
-  {
-    "ItemCode": "204790054",
-    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
   },
   {
     "ItemCode": "100003003",
@@ -49260,28 +49240,8 @@
     "ItemName": "TE LIPTON YELLOW LABEL 10 X 50 BLS"
   },
   {
-    "ItemCode": "204950009",
-    "ItemName": "COCTEL MOJITO LA PIZKA 12X350 CC"
-  },
-  {
-    "ItemCode": "204950018",
-    "ItemName": "PIÑA COLADA LA PIZKA 12X350 CC"
-  },
-  {
     "ItemCode": "104210013",
     "ItemName": "LINGUINE (TALLARINES) IMP. BERRAK 20 X 400 GR"
-  },
-  {
-    "ItemCode": "204950007",
-    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 6X1 LT"
-  },
-  {
-    "ItemCode": "204950005",
-    "ItemName": "SOUR LIMON SUTIL LA PIZKA 6X1 LT"
-  },
-  {
-    "ItemCode": "204950008",
-    "ItemName": "SOUR LIMON SUTIL SIN AZUCAR LA PIZKA 6X1 LT"
   },
   {
     "ItemCode": "204950006",
@@ -49296,6 +49256,42 @@
     "ItemName": "ESPRESSO MARTINI LA PIZKA 12X350 CC"
   },
   {
+    "ItemCode": "204180027",
+    "ItemName": "PAPAS NOISETTES / DUQUESAS 4X2,5 KG"
+  },
+  {
+    "ItemCode": "200308001",
+    "ItemName": "SURTIDO DE MARISCOS NACIONAL 1X1 KG"
+  },
+  {
+    "ItemCode": "204790054",
+    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
+  },
+  {
+    "ItemCode": "204950009",
+    "ItemName": "COCTEL MOJITO LA PIZKA 12X350 CC"
+  },
+  {
+    "ItemCode": "204950018",
+    "ItemName": "PIÑA COLADA LA PIZKA 12X350 CC"
+  },
+  {
+    "ItemCode": "204950015",
+    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 12X475 CC"
+  },
+  {
+    "ItemCode": "204950007",
+    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204950005",
+    "ItemName": "SOUR LIMON SUTIL LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204950008",
+    "ItemName": "SOUR LIMON SUTIL SIN AZUCAR LA PIZKA 6X1 LT"
+  },
+  {
     "ItemCode": "204380015",
     "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
   },
@@ -49306,5 +49302,9 @@
   {
     "ItemCode": "204380017",
     "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "104600000",
+    "ItemName": "SERVILLETA TECNOPAPEL LUNCH UNIVERSAL 20 X 500 UN"
   }
 ]
