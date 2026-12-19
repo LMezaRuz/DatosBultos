@@ -35176,10 +35176,6 @@
     "ItemName": "TORTA DE PROFITEROLES 12 PORCIONES"
   },
   {
-    "ItemCode": "104070008",
-    "ItemName": "PEPINILLO DILL LAMINADO MAIFRE 10 UN X 1 KG"
-  },
-  {
     "ItemCode": "202820017",
     "ItemName": "CAMARON EC CRUDO PELADO DESVENADO 36/40 10X1KG LOCAL"
   },
@@ -39718,10 +39714,6 @@
   {
     "ItemCode": "400011005",
     "ItemName": "ESPONJA DE ACERO 1X1 UN"
-  },
-  {
-    "ItemCode": "100050003",
-    "ItemName": "ACEITUNAS VERDES SIN CAROZO 1X1 KG"
   },
   {
     "ItemCode": "300156002",
@@ -46192,10 +46184,6 @@
     "ItemName": "POROTO TORTOLA 10X1 KG."
   },
   {
-    "ItemCode": "303660007",
-    "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
-  },
-  {
     "ItemCode": "304760400",
     "ItemName": "LOMO LISO AL VACIO CAT-V BRASIL SWIFT 20 KG (APROX) LOCAL"
   },
@@ -47324,10 +47312,6 @@
     "ItemName": "CHOCOLATE AMARGO EN POLVO 1X1 KG."
   },
   {
-    "ItemCode": "100050005",
-    "ItemName": "ACEITUNA HUASCO 1X1 KG"
-  },
-  {
     "ItemCode": "101050003",
     "ItemName": "BURRITOS 1X12X28 CM. (810 GR)"
   },
@@ -47660,10 +47644,6 @@
     "ItemName": "CHOCLO EN GRANO 16X1 KG"
   },
   {
-    "ItemCode": "200307004",
-    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
-  },
-  {
     "ItemCode": "200304004",
     "ItemName": "JAIBA MARMOLA CARNE NAC ESTANDAR (CANCER EDWARDSII) 1 X 500 GRS"
   },
@@ -47818,10 +47798,6 @@
   {
     "ItemCode": "100304046",
     "ItemName": "NECTAR PERA JUMEX 24X335 ML."
-  },
-  {
-    "ItemCode": "104040041",
-    "ItemName": "CEBOLLA FRITA 35X300 GR"
   },
   {
     "ItemCode": "104500010",
@@ -49000,10 +48976,6 @@
     "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
   },
   {
-    "ItemCode": "101354019",
-    "ItemName": "MOSTAZA HEINZ 10X 1KG"
-  },
-  {
     "ItemCode": "101008006",
     "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   },
@@ -49044,60 +49016,12 @@
     "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
   },
   {
-    "ItemCode": "204950018",
-    "ItemName": "PIÑA COLADA LA PIZKA 12X350 CC"
-  },
-  {
-    "ItemCode": "204950015",
-    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 12X475 CC"
-  },
-  {
-    "ItemCode": "204950009",
-    "ItemName": "COCTEL MOJITO LA PIZKA 12X350 CC"
-  },
-  {
-    "ItemCode": "204950006",
-    "ItemName": "SOUR MENTA JENGIBRE LA PIZKA 6X1 LT"
-  },
-  {
-    "ItemCode": "204950017",
-    "ItemName": "ESPRESSO MARTINI LA PIZKA 12X350 CC"
-  },
-  {
-    "ItemCode": "204950007",
-    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 6X1 LT"
-  },
-  {
-    "ItemCode": "204950010",
-    "ItemName": "SOUR LIMON SUTIL LA PIZKA 12X475 CC"
-  },
-  {
-    "ItemCode": "204950005",
-    "ItemName": "SOUR LIMON SUTIL LA PIZKA 6X1 LT"
-  },
-  {
-    "ItemCode": "204950008",
-    "ItemName": "SOUR LIMON SUTIL SIN AZUCAR LA PIZKA 6X1 LT"
-  },
-  {
     "ItemCode": "204950013",
     "ItemName": "SOUR MARACUYA LA PIZKA 12X475 CC"
   },
   {
     "ItemCode": "204950011",
     "ItemName": "SOUR MENTA JENGIBRE LA PIZKA 12X475 CC"
-  },
-  {
-    "ItemCode": "204380015",
-    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
-  },
-  {
-    "ItemCode": "204380016",
-    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
-  },
-  {
-    "ItemCode": "204380017",
-    "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
   },
   {
     "ItemCode": "202730095",
@@ -49306,5 +49230,81 @@
   {
     "ItemCode": "100350003",
     "ItemName": "CAFE KIMBO EN GRANO TOP FLAVOUR (100% ARABICA) 6X1 KG"
+  },
+  {
+    "ItemCode": "204950017",
+    "ItemName": "ESPRESSO MARTINI LA PIZKA 12X350 CC"
+  },
+  {
+    "ItemCode": "204950006",
+    "ItemName": "SOUR MENTA JENGIBRE LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204950010",
+    "ItemName": "SOUR LIMON SUTIL LA PIZKA 12X475 CC"
+  },
+  {
+    "ItemCode": "303660007",
+    "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
+  },
+  {
+    "ItemCode": "101354019",
+    "ItemName": "MOSTAZA HEINZ 10X 1KG"
+  },
+  {
+    "ItemCode": "100050005",
+    "ItemName": "ACEITUNA HUASCO 1X1 KG"
+  },
+  {
+    "ItemCode": "100050003",
+    "ItemName": "ACEITUNAS VERDES SIN CAROZO 1X1 KG"
+  },
+  {
+    "ItemCode": "204950009",
+    "ItemName": "COCTEL MOJITO LA PIZKA 12X350 CC"
+  },
+  {
+    "ItemCode": "204950018",
+    "ItemName": "PIÑA COLADA LA PIZKA 12X350 CC"
+  },
+  {
+    "ItemCode": "204950015",
+    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 12X475 CC"
+  },
+  {
+    "ItemCode": "204950007",
+    "ItemName": "SOUR CALAFATE BERRIES LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204950005",
+    "ItemName": "SOUR LIMON SUTIL LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204950008",
+    "ItemName": "SOUR LIMON SUTIL SIN AZUCAR LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204380015",
+    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "204380016",
+    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
+  },
+  {
+    "ItemCode": "204380017",
+    "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "200307004",
+    "ItemName": "SALMON AHUMADO SLICE 1X500 GR"
+  },
+  {
+    "ItemCode": "104070008",
+    "ItemName": "PEPINILLO DILL LAMINADO MAIFRE 10 UN X 1 KG"
+  },
+  {
+    "ItemCode": "104040041",
+    "ItemName": "CEBOLLA FRITA 35X300 GR"
   }
 ]
