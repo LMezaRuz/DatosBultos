@@ -27300,10 +27300,6 @@
     "ItemName": "HELADO SOFT SABOR VAINILLA 10X800 GR"
   },
   {
-    "ItemCode": "103480001",
-    "ItemName": "GALLETA MINI COCADITAS 30X35 GR"
-  },
-  {
     "ItemCode": "400104014",
     "ItemName": "BANDEJA HOTDOG 16CM JUAN MAESTRO 1X100 U."
   },
@@ -28034,10 +28030,6 @@
   {
     "ItemCode": "103480004",
     "ItemName": "GALLETA MINI PALMERITAS 30X35 GR"
-  },
-  {
-    "ItemCode": "103480000",
-    "ItemName": "GALLETA MINI CHIPS CHOC 30X35 GR"
   },
   {
     "ItemCode": "100600007",
@@ -35686,10 +35678,6 @@
   {
     "ItemCode": "404600007",
     "ItemName": "SERVILLETA NEGRA DINNER 12X150 UN SE70059"
-  },
-  {
-    "ItemCode": "102930012",
-    "ItemName": "CEREALBAR FRUTOS ROJOS+YOGHURT 6X20X21 GR"
   },
   {
     "ItemCode": "304840007",
@@ -43652,14 +43640,6 @@
     "ItemName": "TOMILLO EN HOJAS FRASCO 1X7 GR"
   },
   {
-    "ItemCode": "300157052",
-    "ItemName": "YOGURT FRUTILLA CALAN 48X110 GR"
-  },
-  {
-    "ItemCode": "300157050",
-    "ItemName": "YOGURT CHIRIMOYA CALAN 48X110 GR"
-  },
-  {
     "ItemCode": "400301008",
     "ItemName": "PAPEL TERMICO JUAN MAESTRO ROLLO 1X60 UN"
   },
@@ -47424,10 +47404,6 @@
     "ItemName": "MANZANA KG."
   },
   {
-    "ItemCode": "101305006",
-    "ItemName": "SALSA DE MANJAR GOURMET 1X1 KG."
-  },
-  {
     "ItemCode": "100355001",
     "ItemName": "SYRUP ALMENDRA MONIN 1X750 ML"
   },
@@ -48668,10 +48644,6 @@
     "ItemName": "NUEZ MOSCADA MOLIDA 1X100 GR."
   },
   {
-    "ItemCode": "204790054",
-    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
-  },
-  {
     "ItemCode": "200500003",
     "ItemName": "CHOCLO EN TROZO 12X1 KG."
   },
@@ -49236,10 +49208,6 @@
     "ItemName": "TE TWININGS MENTA 1X10 UN"
   },
   {
-    "ItemCode": "104670004",
-    "ItemName": "TE TWININGS ENGLISH BREAKFAST TEA 100 GR 1X50 UN"
-  },
-  {
     "ItemCode": "104670005",
     "ItemName": "TE TWININGS EARL GREY TEA 100 GR 1X50 UN"
   },
@@ -49306,5 +49274,37 @@
   {
     "ItemCode": "100102005",
     "ItemName": "ARVEJAS VERDES PARTIDAS 10X1 KG."
+  },
+  {
+    "ItemCode": "204790054",
+    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
+  },
+  {
+    "ItemCode": "102930012",
+    "ItemName": "CEREALBAR FRUTOS ROJOS+YOGHURT 6X20X21 GR"
+  },
+  {
+    "ItemCode": "104670004",
+    "ItemName": "TE TWININGS ENGLISH BREAKFAST TEA 100 GR 1X50 UN"
+  },
+  {
+    "ItemCode": "101305006",
+    "ItemName": "SALSA DE MANJAR GOURMET 1X1 KG."
+  },
+  {
+    "ItemCode": "103480001",
+    "ItemName": "GALLETA MINI COCADITAS 30X35 GR"
+  },
+  {
+    "ItemCode": "103480000",
+    "ItemName": "GALLETA MINI CHIPS CHOC 30X35 GR"
+  },
+  {
+    "ItemCode": "300157052",
+    "ItemName": "YOGURT FRUTILLA CALAN 48X110 GR"
+  },
+  {
+    "ItemCode": "300157050",
+    "ItemName": "YOGURT CHIRIMOYA CALAN 48X110 GR"
   }
 ]
