@@ -22296,10 +22296,6 @@
     "ItemName": "HELADO SOFT AGUA SABOR MARACUYA 10X800 GR"
   },
   {
-    "ItemCode": "102680027",
-    "ItemName": "PREPARADO HELADO SOFT BRESLER SABOR FRUTILLA 12X1LT"
-  },
-  {
     "ItemCode": "203190038",
     "ItemName": "LOMITO DE CERDO JUAN MAESTRO 50X105 GR"
   },
@@ -23466,10 +23462,6 @@
   {
     "ItemCode": "202720048",
     "ItemName": "MUFFIN CHOCOLATE RELLENO DE CREMA DE AVELLANAS FLOWPACK 20X110 GR"
-  },
-  {
-    "ItemCode": "102680028",
-    "ItemName": "PREPARADO HELADO SOFT BRESLER SABOR VAINILLA 12X1LT"
   },
   {
     "ItemCode": "104670092",
@@ -27738,10 +27730,6 @@
   {
     "ItemCode": "101150077",
     "ItemName": "CONDIMENTO CEBOLLA PIMENTON TOMMY BEANS 5 UN X 1 KG"
-  },
-  {
-    "ItemCode": "204100001",
-    "ItemName": "REINETA FILETE S/PIEL (BRAMA AUSTRALIS) 2X 5 KG"
   },
   {
     "ItemCode": "304760028",
@@ -40272,10 +40260,6 @@
     "ItemName": "PULPA DILUIDA DE NARANJA BIDON 1X5 LT"
   },
   {
-    "ItemCode": "204180001",
-    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
-  },
-  {
     "ItemCode": "101100039",
     "ItemName": "GNOCCHI DE PAPA 12X500 GR"
   },
@@ -40682,10 +40666,6 @@
   {
     "ItemCode": "101002008",
     "ItemName": "CREMA LISTA 6X200 CC"
-  },
-  {
-    "ItemCode": "200002011",
-    "ItemName": "EMPANADA CAMARON QUESO 40 GR 2X50 UN"
   },
   {
     "ItemCode": "100201012",
@@ -47136,10 +47116,6 @@
     "ItemName": "MANTENEDOR DE PISO BAMBU DEFORT 2X5 LT"
   },
   {
-    "ItemCode": "200002010",
-    "ItemName": "EMPANADA POLLO MANDARIN Y MERKEN 2X50 UN"
-  },
-  {
     "ItemCode": "100356018",
     "ItemName": "TE VERDE PREMIUM 1X50 UN"
   },
@@ -47422,10 +47398,6 @@
   {
     "ItemCode": "101353022",
     "ItemName": "MAYONESA FS HELLMANNS 6X1880 GR"
-  },
-  {
-    "ItemCode": "200002012",
-    "ItemName": "EMPANADA CARNE MONGOLIANA 40 GR 2X50 UN"
   },
   {
     "ItemCode": "100202013",
@@ -48492,10 +48464,6 @@
     "ItemName": "GYOZA DE POLLO DIEZ PUNTOS 5X30 UN"
   },
   {
-    "ItemCode": "200003001",
-    "ItemName": "GYOZAS DE CERDO 5X30 UN"
-  },
-  {
     "ItemCode": "300153002",
     "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
   },
@@ -49072,10 +49040,6 @@
     "ItemName": "JAIBA MARMOLA CARNE NAC ESTANDAR (CANCER EDWARDSII) 1 X 500 GRS"
   },
   {
-    "ItemCode": "200002009",
-    "ItemName": "EMPANADA CAMARON MANDARIN 2X50 UN"
-  },
-  {
     "ItemCode": "200003006",
     "ItemName": "ARROLLADO DE PRIMAVERA 1X100 UN"
   },
@@ -49306,5 +49270,41 @@
   {
     "ItemCode": "204390006",
     "ItemName": "PULPO DE JUAN FERNANDEZ 850 - 2500 GR (APROX)"
+  },
+  {
+    "ItemCode": "102680027",
+    "ItemName": "PREPARADO HELADO SOFT BRESLER SABOR FRUTILLA 12X1LT"
+  },
+  {
+    "ItemCode": "102680028",
+    "ItemName": "PREPARADO HELADO SOFT BRESLER SABOR VAINILLA 12X1LT"
+  },
+  {
+    "ItemCode": "200002009",
+    "ItemName": "EMPANADA CAMARON MANDARIN 2X50 UN"
+  },
+  {
+    "ItemCode": "200002011",
+    "ItemName": "EMPANADA CAMARON QUESO 40 GR 2X50 UN"
+  },
+  {
+    "ItemCode": "200002012",
+    "ItemName": "EMPANADA CARNE MONGOLIANA 40 GR 2X50 UN"
+  },
+  {
+    "ItemCode": "200002010",
+    "ItemName": "EMPANADA POLLO MANDARIN Y MERKEN 2X50 UN"
+  },
+  {
+    "ItemCode": "200003001",
+    "ItemName": "GYOZAS DE CERDO 5X30 UN"
+  },
+  {
+    "ItemCode": "204180001",
+    "ItemName": "PAPA PREFRITAS CAMOTE CRUNCH 9MM FARM FRITES 5X2 KG"
+  },
+  {
+    "ItemCode": "204100001",
+    "ItemName": "REINETA FILETE S/PIEL (BRAMA AUSTRALIS) 2X 5 KG"
   }
 ]
