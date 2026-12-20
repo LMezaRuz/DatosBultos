@@ -31892,10 +31892,6 @@
     "ItemName": "ACEITE PARA FREIR CUKIT 100% MARAVILLA 1X5 LT"
   },
   {
-    "ItemCode": "400011012",
-    "ItemName": "PAÑO MULTIUSO RICK 1X3 UN. (1201414)"
-  },
-  {
     "ItemCode": "104020000",
     "ItemName": "PIMIENTO MORRON ROJO ENTERO 6X2,5 KG"
   },
@@ -32050,10 +32046,6 @@
   {
     "ItemCode": "203200035",
     "ItemName": "FILETILLO DE POLLO SABORIZADO 5X1 KG"
-  },
-  {
-    "ItemCode": "400010009",
-    "ItemName": "CLORO GEL IGENIX 1X900 ML"
   },
   {
     "ItemCode": "200460052",
@@ -35794,10 +35786,6 @@
   {
     "ItemCode": "303870012",
     "ItemName": "MARGARINA VEGETAL SURENA 24X250 GR"
-  },
-  {
-    "ItemCode": "400011003",
-    "ItemName": "ESPONJA ANATOMICA 1X3 UN. (C500414)"
   },
   {
     "ItemCode": "203200044",
@@ -46316,10 +46304,6 @@
     "ItemName": "COMINO MOLIDO GOURMET 1X15 GR"
   },
   {
-    "ItemCode": "400011002",
-    "ItemName": "ESPONJA DORADA 1X3 UN. (1100338)"
-  },
-  {
     "ItemCode": "101007014",
     "ItemName": "LECHE ENTERA POLVO COLUN 1x900 GRS."
   },
@@ -46546,10 +46530,6 @@
   {
     "ItemCode": "100202013",
     "ItemName": "ENDULZANTE POLVO STEVIA 400X0.5 GR."
-  },
-  {
-    "ItemCode": "400003001",
-    "ItemName": "DESINFECTANTE IGENIX AEROSOL 1X360 CC"
   },
   {
     "ItemCode": "101358010",
@@ -47768,14 +47748,6 @@
     "ItemName": "ENELDO EN FRASCO 1X10 GR"
   },
   {
-    "ItemCode": "400252001",
-    "ItemName": "TOALLA D.HOJA 2X24 MT (CLAS-TO55046)"
-  },
-  {
-    "ItemCode": "400250006",
-    "ItemName": "PAPEL HIGIENICO D.HOJA 20 MT 2X24 UN  HI70009"
-  },
-  {
     "ItemCode": "400001001",
     "ItemName": "BOLSA DE BASURA ROLLO 80X110 1X10 UN"
   },
@@ -48530,10 +48502,6 @@
   {
     "ItemCode": "400011010",
     "ItemName": "PAÑO ESPONJA ULTRA ABSORBENTE CLASICA 1X3 UN (C200505)"
-  },
-  {
-    "ItemCode": "400001003",
-    "ItemName": "BOLSA DE BASURA BIO ROLLO 70X90 1X10 UN"
   },
   {
     "ItemCode": "400001002",
@@ -49306,5 +49274,37 @@
   {
     "ItemCode": "204300048",
     "ItemName": "MEDIA PECHUGA DE POLLO IMP. CONG. MARINADA S/HUESO S/PIEL 6X2 KG"
+  },
+  {
+    "ItemCode": "400001003",
+    "ItemName": "BOLSA DE BASURA BIO ROLLO 70X90 1X10 UN"
+  },
+  {
+    "ItemCode": "400003001",
+    "ItemName": "DESINFECTANTE IGENIX AEROSOL 1X360 CC"
+  },
+  {
+    "ItemCode": "400011003",
+    "ItemName": "ESPONJA ANATOMICA 1X3 UN. (C500414)"
+  },
+  {
+    "ItemCode": "400252001",
+    "ItemName": "TOALLA D.HOJA 2X24 MT (CLAS-TO55046)"
+  },
+  {
+    "ItemCode": "400250006",
+    "ItemName": "PAPEL HIGIENICO D.HOJA 20 MT 2X24 UN  HI70009"
+  },
+  {
+    "ItemCode": "400011012",
+    "ItemName": "PAÑO MULTIUSO RICK 1X3 UN. (1201414)"
+  },
+  {
+    "ItemCode": "400011002",
+    "ItemName": "ESPONJA DORADA 1X3 UN. (1100338)"
+  },
+  {
+    "ItemCode": "400010009",
+    "ItemName": "CLORO GEL IGENIX 1X900 ML"
   }
 ]
