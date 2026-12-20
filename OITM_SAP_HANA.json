@@ -27564,10 +27564,6 @@
     "ItemName": "CABELLO DE ANGEL CORTO LUCCHETTI 1X5 KG"
   },
   {
-    "ItemCode": "204790023",
-    "ItemName": "COLIFLOR SMART CHOICE 10X1 KG"
-  },
-  {
     "ItemCode": "204750015",
     "ItemName": "POSTA ROSADA AL VACIO CAT U BRASIL CONG. LOCAL (20 KG APROX)"
   },
@@ -27724,20 +27720,12 @@
     "ItemName": "OSTION MEDIA CONCHA (ARGOPECTEN PURPURATUS) 8 X 1 KG"
   },
   {
-    "ItemCode": "204790019",
-    "ItemName": "BROCOLI SMART CHOICE 10X1 KG"
-  },
-  {
     "ItemCode": "100200002",
     "ItemName": "AZUCAR FLOR 20X500 GR"
   },
   {
     "ItemCode": "103210006",
     "ItemName": "MECHADA TROZO VERDURA 12X1 KG (VE)"
-  },
-  {
-    "ItemCode": "200455003",
-    "ItemName": "NUGGET DE POLLO SADIA 2X3 KG"
   },
   {
     "ItemCode": "304300000",
@@ -28586,10 +28574,6 @@
   {
     "ItemCode": "200307002",
     "ItemName": "SALMON FILETE TRIM D CALIBRE 4-5 KG"
-  },
-  {
-    "ItemCode": "400005001",
-    "ItemName": "MASCARILLA 3 PLIE C/ELASTICO 1X50 UN."
   },
   {
     "ItemCode": "102610000",
@@ -31538,10 +31522,6 @@
   {
     "ItemCode": "102840016",
     "ItemName": "CAFE CAPRI EN PODS 1X50 UU."
-  },
-  {
-    "ItemCode": "101358003",
-    "ItemName": "TRIPLE CONCENTRADO DE TOMATE 1X3 KG."
   },
   {
     "ItemCode": "204090001",
@@ -46792,10 +46772,6 @@
     "ItemName": "MASCARILLAS KN95 1X10 UN"
   },
   {
-    "ItemCode": "204790020",
-    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
-  },
-  {
     "ItemCode": "400012007",
     "ItemName": "MOPA ALGODON CON MANGO 1X1 UN. (1201495)"
   },
@@ -47976,10 +47952,6 @@
     "ItemName": "SOPA POLLO ARROZ 20X70 GR"
   },
   {
-    "ItemCode": "101450007",
-    "ItemName": "SUCEDANEO DE LIMON TRAVERSO 12X500 CC."
-  },
-  {
     "ItemCode": "600001003",
     "ItemName": "NARANJA KG."
   },
@@ -48478,10 +48450,6 @@
   {
     "ItemCode": "200500022",
     "ItemName": "BROCOLI IQF 6X1 KG."
-  },
-  {
-    "ItemCode": "200500079",
-    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
   },
   {
     "ItemCode": "400011010",
@@ -48996,16 +48964,8 @@
     "ItemName": "AJINOMOTO 1X1 KG"
   },
   {
-    "ItemCode": "200500003",
-    "ItemName": "CHOCLO EN TROZO 12X1 KG."
-  },
-  {
     "ItemCode": "303870004",
     "ItemName": "MARGARINA VEGETAL PAMPERITA 10X900 GR"
-  },
-  {
-    "ItemCode": "100557019",
-    "ItemName": "NUEZ MOSCADA MOLIDA 1X100 GR."
   },
   {
     "ItemCode": "100551002",
@@ -49212,10 +49172,6 @@
     "ItemName": "QUESO GAUDA LAMINADO 1X1 KG (ID)"
   },
   {
-    "ItemCode": "204790054",
-    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
-  },
-  {
     "ItemCode": "204140009",
     "ItemName": "HALLULLA PRECOCIDA CONGELADA 94X85 GR"
   },
@@ -49242,10 +49198,6 @@
   {
     "ItemCode": "101002004",
     "ItemName": "CREMA COLUN UHT 12X1 LT."
-  },
-  {
-    "ItemCode": "100050007",
-    "ItemName": "ACEITUNAS NEGRA EN RODAJAS 1X935 GR"
   },
   {
     "ItemCode": "100556001",
@@ -49306,5 +49258,53 @@
   {
     "ItemCode": "302960003",
     "ItemName": "CHOCOLATE SUC. SICAO BLANCO 12X800 GR (ILW-A99)"
+  },
+  {
+    "ItemCode": "101450007",
+    "ItemName": "SUCEDANEO DE LIMON TRAVERSO 12X500 CC."
+  },
+  {
+    "ItemCode": "400005001",
+    "ItemName": "MASCARILLA 3 PLIE C/ELASTICO 1X50 UN."
+  },
+  {
+    "ItemCode": "204790020",
+    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
+  },
+  {
+    "ItemCode": "200455003",
+    "ItemName": "NUGGET DE POLLO SADIA 2X3 KG"
+  },
+  {
+    "ItemCode": "101358003",
+    "ItemName": "TRIPLE CONCENTRADO DE TOMATE 1X3 KG."
+  },
+  {
+    "ItemCode": "100557019",
+    "ItemName": "NUEZ MOSCADA MOLIDA 1X100 GR."
+  },
+  {
+    "ItemCode": "100050007",
+    "ItemName": "ACEITUNAS NEGRA EN RODAJAS 1X935 GR"
+  },
+  {
+    "ItemCode": "204790054",
+    "ItemName": "CHOCLO GRANO CONG. GREEN FARMS 10X1 KG"
+  },
+  {
+    "ItemCode": "200500003",
+    "ItemName": "CHOCLO EN TROZO 12X1 KG."
+  },
+  {
+    "ItemCode": "200500079",
+    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
+  },
+  {
+    "ItemCode": "204790023",
+    "ItemName": "COLIFLOR SMART CHOICE 10X1 KG"
+  },
+  {
+    "ItemCode": "204790019",
+    "ItemName": "BROCOLI SMART CHOICE 10X1 KG"
   }
 ]
