@@ -27352,10 +27352,6 @@
     "ItemName": "SAL SACHET BIOSAL LIGHT 2000X1 GR"
   },
   {
-    "ItemCode": "100050005",
-    "ItemName": "ACEITUNA HUASCO 1X1 KG"
-  },
-  {
     "ItemCode": "102680005",
     "ItemName": "HELADO SOFT SABOR MORA 1 UN X 800 GR"
   },
@@ -32504,10 +32500,6 @@
     "ItemName": "MACARONS SURTIDOS BRIDOR 48X12 GR"
   },
   {
-    "ItemCode": "303850000",
-    "ItemName": "MANTEQUILLA MINI POTE 144X10 GR"
-  },
-  {
     "ItemCode": "200100010",
     "ItemName": "HELADO SAN FCO. VAINILLA FRANCESA (CREMA) 1 X 4,8 LTS"
   },
@@ -32602,10 +32594,6 @@
   {
     "ItemCode": "203210101",
     "ItemName": "MOLIDA DE VACUNO CONGELADA 5% GRASA 6X1 KG (MM)"
-  },
-  {
-    "ItemCode": "204140004",
-    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
   },
   {
     "ItemCode": "304760675",
@@ -35372,10 +35360,6 @@
     "ItemName": "SALSA MANGO MARACUYA 6X1 KG"
   },
   {
-    "ItemCode": "104560004",
-    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
-  },
-  {
     "ItemCode": "304760629",
     "ItemName": "PUNTA PICANA AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
   },
@@ -35984,10 +35968,6 @@
     "ItemName": "ATOMIZADOR 1X1000 CC."
   },
   {
-    "ItemCode": "400010014",
-    "ItemName": "LIMPIADOR MULTIUSO DEFORT 2X5 LT"
-  },
-  {
     "ItemCode": "102930015",
     "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
   },
@@ -36214,10 +36194,6 @@
   {
     "ItemCode": "103740002",
     "ItemName": "LECHE LONCOLECHE PROTEIN EXTRA PROTEINA 12X1 LT"
-  },
-  {
-    "ItemCode": "103810005",
-    "ItemName": "CLORO GEL DEFORT 2X5 LT"
   },
   {
     "ItemCode": "202910055",
@@ -40612,10 +40588,6 @@
     "ItemName": "YOGURT FRAMBUESA 1X1 LT"
   },
   {
-    "ItemCode": "101100018",
-    "ItemName": "TALLARIN 87 CAROZZI 1X400 GR"
-  },
-  {
     "ItemCode": "101100014",
     "ItemName": "MOSTACCIOLI CAROZZI 1X400 GR"
   },
@@ -43886,10 +43858,6 @@
   {
     "ItemCode": "100905002",
     "ItemName": "SEMOLA 1x500 g."
-  },
-  {
-    "ItemCode": "404600005",
-    "ItemName": "SERVILLETA COCKTAIL BLANCA 24X200 UN  SE70055"
   },
   {
     "ItemCode": "100355016",
@@ -48728,10 +48696,6 @@
     "ItemName": "SUPER 8 4X24 UN"
   },
   {
-    "ItemCode": "400100005",
-    "ItemName": "BOLSA PREPICADA (20X30) ROLLO 1X1 UN."
-  },
-  {
     "ItemCode": "400100003",
     "ItemName": "BOLSA PREPICADA (40X60) ROLLO 1X4.8 KG."
   },
@@ -49232,10 +49196,6 @@
     "ItemName": "GALLETA OREO MOLIDA (CRUMBS SMALL) 2  X 4 KG."
   },
   {
-    "ItemCode": "300351005",
-    "ItemName": "JAMON SERRANO 1X500 GR"
-  },
-  {
     "ItemCode": "200051014",
     "ItemName": "PULPA DE CHIRIMOYA GUALLARAUCO 10X1 KG."
   },
@@ -49306,5 +49266,45 @@
   {
     "ItemCode": "204100001",
     "ItemName": "REINETA FILETE S/PIEL (BRAMA AUSTRALIS) 2X 5 KG"
+  },
+  {
+    "ItemCode": "400100005",
+    "ItemName": "BOLSA PREPICADA (20X30) ROLLO 1X1 UN."
+  },
+  {
+    "ItemCode": "404600005",
+    "ItemName": "SERVILLETA COCKTAIL BLANCA 24X200 UN  SE70055"
+  },
+  {
+    "ItemCode": "103810005",
+    "ItemName": "CLORO GEL DEFORT 2X5 LT"
+  },
+  {
+    "ItemCode": "400010014",
+    "ItemName": "LIMPIADOR MULTIUSO DEFORT 2X5 LT"
+  },
+  {
+    "ItemCode": "100050005",
+    "ItemName": "ACEITUNA HUASCO 1X1 KG"
+  },
+  {
+    "ItemCode": "300351005",
+    "ItemName": "JAMON SERRANO 1X500 GR"
+  },
+  {
+    "ItemCode": "104560004",
+    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
+  },
+  {
+    "ItemCode": "101100018",
+    "ItemName": "TALLARIN 87 CAROZZI 1X400 GR"
+  },
+  {
+    "ItemCode": "204140004",
+    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
+  },
+  {
+    "ItemCode": "303850000",
+    "ItemName": "MANTEQUILLA MINI POTE 144X10 GR"
   }
 ]
