@@ -35492,10 +35492,6 @@
     "ItemName": "VINAGRE BALSAMICO GLASEADO BORGO IMP 6X500 ML"
   },
   {
-    "ItemCode": "202720037",
-    "ItemName": "MEDIALUNA DULCE HORNEADA 108X40 GR"
-  },
-  {
     "ItemCode": "204140009",
     "ItemName": "HALLULLA PRECOCIDA CONGELADA 94X85 GR"
   },
@@ -43244,10 +43240,6 @@
     "ItemName": "CHIPS TIKA NATIVAS SAL DE MAR 1X150 GR"
   },
   {
-    "ItemCode": "200201018",
-    "ItemName": "MINI CROISSANT BRIDOR 225X25 GR (28296)"
-  },
-  {
     "ItemCode": "400010023",
     "ItemName": "RINZA 1X1 UN"
   },
@@ -43878,10 +43870,6 @@
   {
     "ItemCode": "100751004",
     "ItemName": "MERMELADA DE MORA 1X250 GR"
-  },
-  {
-    "ItemCode": "200201001",
-    "ItemName": "CROISSANT RECTO BRIDOR 70X60 GR"
   },
   {
     "ItemCode": "300351024",
@@ -47088,10 +47076,6 @@
     "ItemName": "MERMELADA MORA LOS LAGOS SACHET 24X225"
   },
   {
-    "ItemCode": "103940026",
-    "ItemName": "MOSTAZA GRANO A LA ANTIGUA CLOVIS 12X200 GR"
-  },
-  {
     "ItemCode": "101009032",
     "ItemName": "YOGU YOGU PIÑA 6X200 CC"
   },
@@ -49176,10 +49160,6 @@
     "ItemName": "CALDO CONCENTRADO DE VERDURAS TKF 10X1 KG"
   },
   {
-    "ItemCode": "100450003",
-    "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
-  },
-  {
     "ItemCode": "101357006",
     "ItemName": "SALSA DE SOYA TRAVERSO 1X5 LT"
   },
@@ -49412,7 +49392,27 @@
     "ItemName": "SEMILLA DE AMAPOLA AZUL 1X1 KG"
   },
   {
+    "ItemCode": "100450003",
+    "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
+  },
+  {
+    "ItemCode": "200201001",
+    "ItemName": "CROISSANT RECTO BRIDOR 70X60 GR"
+  },
+  {
     "ItemCode": "101305007",
     "ItemName": "SALSA DE CHOCOLATE FOOD SERVICE 1X1 LT."
+  },
+  {
+    "ItemCode": "103940026",
+    "ItemName": "MOSTAZA GRANO A LA ANTIGUA CLOVIS 12X200 GR"
+  },
+  {
+    "ItemCode": "200201018",
+    "ItemName": "MINI CROISSANT BRIDOR 225X25 GR (28296)"
+  },
+  {
+    "ItemCode": "202720037",
+    "ItemName": "MEDIALUNA DULCE HORNEADA 108X40 GR"
   }
 ]
