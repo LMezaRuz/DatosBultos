@@ -28000,10 +28000,6 @@
     "ItemName": "PULPA DILUIDA DE FRAMBUESA BIDON 1X5 LT"
   },
   {
-    "ItemCode": "202900008",
-    "ItemName": "TOCINO AHUMADO LAMINADO SWIFT 6,8 KG"
-  },
-  {
     "ItemCode": "102480005",
     "ItemName": "ACEITE DE OLIVA DIDO OLIVA 1X5 LT"
   },
@@ -32108,10 +32104,6 @@
     "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
   },
   {
-    "ItemCode": "204700005",
-    "ItemName": "TORTA DE CHOCOLATE 16 PORCIONES"
-  },
-  {
     "ItemCode": "100302029",
     "ItemName": "FANTA ZERO LATA 6X350 CC."
   },
@@ -32538,10 +32530,6 @@
   {
     "ItemCode": "400001007",
     "ItemName": "BOLSA DE BASURA BIO ROLLO 110X120  1X5 UN"
-  },
-  {
-    "ItemCode": "204380017",
-    "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
   },
   {
     "ItemCode": "100201012",
@@ -47836,10 +47824,6 @@
     "ItemName": "BRISKET ASADO EN CUBOS 5X2 KG (GC)"
   },
   {
-    "ItemCode": "204710001",
-    "ItemName": "TORTILLA DE TRIGO 12'' (30 CM) SYSCO 8X12 UN"
-  },
-  {
     "ItemCode": "101150079",
     "ItemName": "SALSA DE CHOCOLATE SEMI AMARGO GYN 10 X 1 KG"
   },
@@ -48864,10 +48848,6 @@
     "ItemName": "KETCHUP HELLMANNS FS 10X1 KG"
   },
   {
-    "ItemCode": "203210109",
-    "ItemName": "LOMO LISO PORCIONADO SWIFT 250 GR (6 BOLSAS X 4 UN) (MM)"
-  },
-  {
     "ItemCode": "203210141",
     "ItemName": "LOMO VETADO PORCIONADO S/MARINAR 350 GR (5 BOLSAS X 3 UN)"
   },
@@ -49300,14 +49280,6 @@
     "ItemName": "PULPA DE JUGO DE LIMON VITAFRUTTA LEMON FROST 10X1 KG"
   },
   {
-    "ItemCode": "100851003",
-    "ItemName": "GALLETA SODA FAMILIAR COSTA 1X160 GR"
-  },
-  {
-    "ItemCode": "103910027",
-    "ItemName": "MERMELADA MORA WATTS 12X360 GR"
-  },
-  {
     "ItemCode": "203190056",
     "ItemName": "LOMITO DE CERDO 30X140 GR (MM)"
   },
@@ -49414,5 +49386,33 @@
   {
     "ItemCode": "100450003",
     "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
+  },
+  {
+    "ItemCode": "204710001",
+    "ItemName": "TORTILLA DE TRIGO 12'' (30 CM) SYSCO 8X12 UN"
+  },
+  {
+    "ItemCode": "203210109",
+    "ItemName": "LOMO LISO PORCIONADO SWIFT 250 GR (6 BOLSAS X 4 UN) (MM)"
+  },
+  {
+    "ItemCode": "202900008",
+    "ItemName": "TOCINO AHUMADO LAMINADO SWIFT 6,8 KG"
+  },
+  {
+    "ItemCode": "204700005",
+    "ItemName": "TORTA DE CHOCOLATE 16 PORCIONES"
+  },
+  {
+    "ItemCode": "204380017",
+    "ItemName": "PULPA DE LIMON RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "100851003",
+    "ItemName": "GALLETA SODA FAMILIAR COSTA 1X160 GR"
+  },
+  {
+    "ItemCode": "103910027",
+    "ItemName": "MERMELADA MORA WATTS 12X360 GR"
   }
 ]
