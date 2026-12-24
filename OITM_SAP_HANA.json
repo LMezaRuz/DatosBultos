@@ -23536,16 +23536,8 @@
     "ItemName": "FILETE SALMON ATLAN. SIN PIEL INDUS. 15 KG (APROX)(CAMANCHACA)"
   },
   {
-    "ItemCode": "204530010",
-    "ItemName": "SALMON COHO CON PIEL 5 KG APROX (CAMANCHACA)"
-  },
-  {
     "ItemCode": "204530014",
     "ItemName": "SALMON ATLAN. TROZADO S/PIEL STAN. 6 KG (APROX)(CAMANCHACA)"
-  },
-  {
-    "ItemCode": "204530015",
-    "ItemName": "FILETE SALMON ATLANTICO SIN PIEL CAJA 15 KG APROX (CAMANCHACA)"
   },
   {
     "ItemCode": "204530017",
@@ -46392,10 +46384,6 @@
     "ItemName": "QUESO GAUDA LAMINADO BOLSON 4X2 KG"
   },
   {
-    "ItemCode": "204150002",
-    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
-  },
-  {
     "ItemCode": "101401006",
     "ItemName": "LENTEJAS WASIL 16X380GRS."
   },
@@ -47756,10 +47744,6 @@
     "ItemName": "PECHUGA DE POLLO DESMECHADA CONG. 8X1 KG"
   },
   {
-    "ItemCode": "200051018",
-    "ItemName": "PULPA DE JUGO LIMON GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "200051008",
     "ItemName": "PULPA DE PIÑA MINUTO VERDE 10 X 1 KG"
   },
@@ -48800,10 +48784,6 @@
     "ItemName": "MOSTAZA GRANO A LA ANTIGUA CLOVIS 12X200 GR"
   },
   {
-    "ItemCode": "204090004",
-    "ItemName": "CHORITO JUGOSON EN CONCHA 5X1 KG"
-  },
-  {
     "ItemCode": "200203008",
     "ItemName": "CIABATTA PARA SANDWICH TRADICIONAL BRIDOR 50X140 GR"
   },
@@ -49328,10 +49308,6 @@
     "ItemName": "COMINO MOLIDO 1X250 GR"
   },
   {
-    "ItemCode": "100551002",
-    "ItemName": "AJO EN POLVO 1X1 KG"
-  },
-  {
     "ItemCode": "101351004",
     "ItemName": "PASTA DE AJÍ AMARILLO 1X205 GR"
   },
@@ -49414,5 +49390,29 @@
   {
     "ItemCode": "204950006",
     "ItemName": "SOUR MENTA JENGIBRE LA PIZKA 6X1 LT"
+  },
+  {
+    "ItemCode": "204150002",
+    "ItemName": "PAN DE HAMBURGUESA BRIOCHE 12 CM 140X100 GR"
+  },
+  {
+    "ItemCode": "204530010",
+    "ItemName": "SALMON COHO CON PIEL 5 KG APROX (CAMANCHACA)"
+  },
+  {
+    "ItemCode": "100551002",
+    "ItemName": "AJO EN POLVO 1X1 KG"
+  },
+  {
+    "ItemCode": "200051018",
+    "ItemName": "PULPA DE JUGO LIMON GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "204090004",
+    "ItemName": "CHORITO JUGOSON EN CONCHA 5X1 KG"
+  },
+  {
+    "ItemCode": "204530015",
+    "ItemName": "FILETE SALMON ATLANTICO SIN PIEL CAJA 15 KG APROX (CAMANCHACA)"
   }
 ]
