@@ -28132,10 +28132,6 @@
     "ItemName": "PLATEADA BRASIL CONG. LOCAL (20KG. APROX)"
   },
   {
-    "ItemCode": "303630000",
-    "ItemName": "PULPA DILUIDA DE FRUTILLA BIDON 1X5 LT"
-  },
-  {
     "ItemCode": "102520002",
     "ItemName": "ACEITUNA VERDE RELLENA C/PIMENTON MAIFRE 10X1 KG"
   },
@@ -31508,10 +31504,6 @@
     "ItemName": "CRUJIENTE DE CHOCOLATE 6X700 GR"
   },
   {
-    "ItemCode": "204310008",
-    "ItemName": "MINI WAFFLE BELGA 110X35 GR"
-  },
-  {
     "ItemCode": "204310012",
     "ItemName": "DACQUOISE DE FRUTOS ROJOS 14 X 75 GR"
   },
@@ -32026,10 +32018,6 @@
   {
     "ItemCode": "204700005",
     "ItemName": "TORTA DE CHOCOLATE 16 PORCIONES"
-  },
-  {
-    "ItemCode": "103600002",
-    "ItemName": "CHOCOLATE EN POLVO PARA VENDING 10 X 1 KG"
   },
   {
     "ItemCode": "103600003",
@@ -48540,10 +48528,6 @@
     "ItemName": "PULPA DE MARACUYA S/PEPA MINUTO VERDE 10 X 1 KG"
   },
   {
-    "ItemCode": "303660007",
-    "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
-  },
-  {
     "ItemCode": "400011015",
     "ItemName": "TRAPERO SIMPLE CON OJAL 1X1 UN (1100749)"
   },
@@ -48590,10 +48574,6 @@
   {
     "ItemCode": "202730088",
     "ItemName": "MINI BERLINA DE CHOCOLATE RELLENA C/CHOCOLATE BLANCO 175X25 GR"
-  },
-  {
-    "ItemCode": "200201018",
-    "ItemName": "MINI CROISSANT BRIDOR 225X25 GR (28296)"
   },
   {
     "ItemCode": "104670097",
@@ -49284,10 +49264,6 @@
     "ItemName": "MINI MUFFIN RELLENO DE ARANDANOS 42X26 GR"
   },
   {
-    "ItemCode": "202730073",
-    "ItemName": "MIX MINI DONUTS CLASICO 108X22 GR (56883)"
-  },
-  {
     "ItemCode": "102530001",
     "ItemName": "ACETO BALSAMICO SANTIAGO 1X5 LT"
   },
@@ -49414,5 +49390,29 @@
   {
     "ItemCode": "200455011",
     "ItemName": "ALITAS REBOZADAS SADIA (CHICKEN WINGS) 3X2 KG"
+  },
+  {
+    "ItemCode": "303630000",
+    "ItemName": "PULPA DILUIDA DE FRUTILLA BIDON 1X5 LT"
+  },
+  {
+    "ItemCode": "303660007",
+    "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
+  },
+  {
+    "ItemCode": "202730073",
+    "ItemName": "MIX MINI DONUTS CLASICO 108X22 GR (56883)"
+  },
+  {
+    "ItemCode": "103600002",
+    "ItemName": "CHOCOLATE EN POLVO PARA VENDING 10 X 1 KG"
+  },
+  {
+    "ItemCode": "204310008",
+    "ItemName": "MINI WAFFLE BELGA 110X35 GR"
+  },
+  {
+    "ItemCode": "200201018",
+    "ItemName": "MINI CROISSANT BRIDOR 225X25 GR (28296)"
   }
 ]
