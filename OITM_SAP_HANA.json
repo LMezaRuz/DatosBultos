@@ -32592,10 +32592,6 @@
     "ItemName": "BOLSA DE BASURA NEGRA (100X120) 1X1 UN."
   },
   {
-    "ItemCode": "101355001",
-    "ItemName": "SALSA AMERICANA TRAVERSO 6X1 KG"
-  },
-  {
     "ItemCode": "100754003",
     "ItemName": "DULCE MEMBRILLO PAN WATTS 12X500"
   },
@@ -36440,10 +36436,6 @@
     "ItemName": "SYRUP DRAGON FRUIT MONIN 4X1 LT"
   },
   {
-    "ItemCode": "200500079",
-    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
-  },
-  {
     "ItemCode": "400011009",
     "ItemName": "PAÑO DE COCINA 1X12 UN."
   },
@@ -36638,10 +36630,6 @@
   {
     "ItemCode": "204530031",
     "ItemName": "SALMON AHUMADO (PERFECT SLICE) 1 KG"
-  },
-  {
-    "ItemCode": "400005009",
-    "ItemName": "GUANTE DE VINILO TALLA M 1X100 UN."
   },
   {
     "ItemCode": "101358012",
@@ -40744,10 +40732,6 @@
     "ItemName": "ENDULZANTE STEVIA LIQUIDO 1X270 ML"
   },
   {
-    "ItemCode": "101356002",
-    "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
-  },
-  {
     "ItemCode": "101250003",
     "ItemName": "COUS COUS 1X1 KG"
   },
@@ -44512,10 +44496,6 @@
     "ItemName": "PESTO 1X190 GR"
   },
   {
-    "ItemCode": "101352003",
-    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
-  },
-  {
     "ItemCode": "202820009",
     "ItemName": "CAMARON IMP CHINO COCIDO PELADO DESV 36-40 10 X 1 KG"
   },
@@ -44558,10 +44538,6 @@
   {
     "ItemCode": "304760637",
     "ItemName": "ASIENTO AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
-  },
-  {
-    "ItemCode": "101355006",
-    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
   },
   {
     "ItemCode": "400100004",
@@ -48884,10 +48860,6 @@
     "ItemName": "CAMARON APANADO MARIPOSA PRECOCIDO C/COLA PELADO DESV 20X500 GR"
   },
   {
-    "ItemCode": "304420001",
-    "ItemName": "QUESO CHEDDAR FUNDIDO LAMINADO QUILLAYES/SCHREIBER 1X2,27 KG"
-  },
-  {
     "ItemCode": "300153002",
     "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
   },
@@ -49414,5 +49386,33 @@
   {
     "ItemCode": "202720040",
     "ItemName": "MIX GALLETA ARTESANAL 60 UN"
+  },
+  {
+    "ItemCode": "101356002",
+    "ItemName": "SALSA BBQ 10X1 KG CAROZZI"
+  },
+  {
+    "ItemCode": "200500079",
+    "ItemName": "POROTO VERDE CORTE FRANCES CONG. IMP. 10X1 KG."
+  },
+  {
+    "ItemCode": "101352003",
+    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "101355001",
+    "ItemName": "SALSA AMERICANA TRAVERSO 6X1 KG"
+  },
+  {
+    "ItemCode": "101355006",
+    "ItemName": "CHUCRUT TRAVERSO 6X1 KG"
+  },
+  {
+    "ItemCode": "304420001",
+    "ItemName": "QUESO CHEDDAR FUNDIDO LAMINADO QUILLAYES/SCHREIBER 1X2,27 KG"
+  },
+  {
+    "ItemCode": "400005009",
+    "ItemName": "GUANTE DE VINILO TALLA M 1X100 UN."
   }
 ]
