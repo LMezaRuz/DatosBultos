@@ -23808,10 +23808,6 @@
     "ItemName": "MANTEQUILLA LA MOTTE PRESIDENT 12X250 GR (8887)"
   },
   {
-    "ItemCode": "204270016",
-    "ItemName": "PIZZA OLIVE (MESA TROPERA) 10X580 GR (30 CM)"
-  },
-  {
     "ItemCode": "303870009",
     "ItemName": "MARGARINA CON SAL QUALY 24X250 GR"
   },
@@ -24350,22 +24346,6 @@
   {
     "ItemCode": "204870007",
     "ItemName": "GUATA CALLO AL VACIO TRADICION (20KGS APROX)"
-  },
-  {
-    "ItemCode": "204270011",
-    "ItemName": "PIZZA DEL CAMPO (MESA TROPERA) 10X625 GR (30 CM)"
-  },
-  {
-    "ItemCode": "204270012",
-    "ItemName": "PIZZA PEPPERONI (MESA TROPERA) 10X570 GR (30 CM)"
-  },
-  {
-    "ItemCode": "204270013",
-    "ItemName": "PIZZA CUATRO QUESOS (MESA TROPERA) 10X590 GR (30 CM)"
-  },
-  {
-    "ItemCode": "204270014",
-    "ItemName": "PIZZA JAMON QUESO (MESA TROPERA) 10X620 GR (30 CM)"
   },
   {
     "ItemCode": "204270015",
@@ -35994,10 +35974,6 @@
   {
     "ItemCode": "303850023",
     "ItemName": "MANTEQUILLA SIN SAL RULO PRESIDENT 10X1 KG (8826)"
-  },
-  {
-    "ItemCode": "100903003",
-    "ItemName": "HARINA TEMPURA 1X1 KG."
   },
   {
     "ItemCode": "203210097",
@@ -48580,10 +48556,6 @@
     "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
   },
   {
-    "ItemCode": "100050008",
-    "ItemName": "ACEITUNAS NEGRAS SIN CAROZO 1X850 GR"
-  },
-  {
     "ItemCode": "202910066",
     "ItemName": "PULPA PIERNA DE CERDO DESH. 95 VL BRASIL PAMPLONA (20 KG APROX.)"
   },
@@ -49092,10 +49064,6 @@
     "ItemName": "QUESO MOZZARELLA EN BARRA (5 KG APROX.)"
   },
   {
-    "ItemCode": "100101002",
-    "ItemName": "ARROZ PARA SUSHI TUCAPEL 5X2 KG"
-  },
-  {
     "ItemCode": "304760109",
     "ItemName": "LOMO VETADO AL VACIO CAT-V BRASIL SWIFT 20 KG (APROX)"
   },
@@ -49320,10 +49288,6 @@
     "ItemName": "QUESO CREMA RENY PICOT 1 X 1,36 KG"
   },
   {
-    "ItemCode": "100450003",
-    "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
-  },
-  {
     "ItemCode": "101305006",
     "ItemName": "SALSA DE MANJAR GOURMET 1X1 KG."
   },
@@ -49358,10 +49322,6 @@
   {
     "ItemCode": "101450006",
     "ItemName": "SUCEDANEO DE LIMON TRAVERSO 1X5 LT."
-  },
-  {
-    "ItemCode": "101403002",
-    "ItemName": "PALMITO ENTERO SMART CHOICE 12X800 GR"
   },
   {
     "ItemCode": "101356003",
@@ -49414,5 +49374,45 @@
   {
     "ItemCode": "101201022",
     "ItemName": "ARROZ CON LECHE TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "100050008",
+    "ItemName": "ACEITUNAS NEGRAS SIN CAROZO 1X850 GR"
+  },
+  {
+    "ItemCode": "100101002",
+    "ItemName": "ARROZ PARA SUSHI TUCAPEL 5X2 KG"
+  },
+  {
+    "ItemCode": "100903003",
+    "ItemName": "HARINA TEMPURA 1X1 KG."
+  },
+  {
+    "ItemCode": "101403002",
+    "ItemName": "PALMITO ENTERO SMART CHOICE 12X800 GR"
+  },
+  {
+    "ItemCode": "100450003",
+    "ItemName": "PAN RALLADO JAPONES PANKO BLANCO 1X1 KG"
+  },
+  {
+    "ItemCode": "204270012",
+    "ItemName": "PIZZA PEPPERONI (MESA TROPERA) 10X570 GR (30 CM)"
+  },
+  {
+    "ItemCode": "204270016",
+    "ItemName": "PIZZA OLIVE (MESA TROPERA) 10X580 GR (30 CM)"
+  },
+  {
+    "ItemCode": "204270014",
+    "ItemName": "PIZZA JAMON QUESO (MESA TROPERA) 10X620 GR (30 CM)"
+  },
+  {
+    "ItemCode": "204270011",
+    "ItemName": "PIZZA DEL CAMPO (MESA TROPERA) 10X625 GR (30 CM)"
+  },
+  {
+    "ItemCode": "204270013",
+    "ItemName": "PIZZA CUATRO QUESOS (MESA TROPERA) 10X590 GR (30 CM)"
   }
 ]
