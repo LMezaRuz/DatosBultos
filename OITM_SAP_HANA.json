@@ -27184,10 +27184,6 @@
     "ItemName": "PULPA PIERNA DE CERDO DESHUESADA 95 VL BRASIL KG (20 KG APROX.)"
   },
   {
-    "ItemCode": "100654006",
-    "ItemName": "PINA CUBITOS 24X560 WASIL"
-  },
-  {
     "ItemCode": "100654005",
     "ItemName": "PINA RODAJAS SUD. WASIL 24X560"
   },
@@ -30374,10 +30370,6 @@
   {
     "ItemCode": "101355022",
     "ItemName": "SALSA RUSTY 10X1 KG"
-  },
-  {
-    "ItemCode": "100651011",
-    "ItemName": "DURAZNOS TROCITOS WASIL 24X590"
   },
   {
     "ItemCode": "101358015",
@@ -48280,10 +48272,6 @@
     "ItemName": "PALMITOS RODAJAS WASIL 24X400"
   },
   {
-    "ItemCode": "101400004",
-    "ItemName": "CHAMPINON ENTERO WASIL 24X400"
-  },
-  {
     "ItemCode": "101400005",
     "ItemName": "CHAMPINON LAMINADO WASIL 24X400"
   },
@@ -48692,10 +48680,6 @@
     "ItemName": "YOGURT PROTEIN NATURAL CON GRANOLA EN POTE LONCOLECHE 12X142 GR"
   },
   {
-    "ItemCode": "304850025",
-    "ItemName": "YOGURT GRIEGO MIX CHOCO CRUNCH OIKOS 12X142GR"
-  },
-  {
     "ItemCode": "304850032",
     "ItemName": "YOGURT GRIEGO NUTS CARAMEL CRUNCH OIKOS 12X142 GR"
   },
@@ -48730,10 +48714,6 @@
   {
     "ItemCode": "202730072",
     "ItemName": "DONUT RELLENA DE CHOCO Y AVELLANAS 36X69 GR (47165)"
-  },
-  {
-    "ItemCode": "304110019",
-    "ItemName": "QUESO CHANCO LAS PARCELAS LAMINADO 12X233 GR"
   },
   {
     "ItemCode": "403130001",
@@ -49414,5 +49394,25 @@
   {
     "ItemCode": "101201016",
     "ItemName": "SEMOLA CON LECHE TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "100654006",
+    "ItemName": "PINA CUBITOS 24X560 WASIL"
+  },
+  {
+    "ItemCode": "101400004",
+    "ItemName": "CHAMPINON ENTERO WASIL 24X400"
+  },
+  {
+    "ItemCode": "100651011",
+    "ItemName": "DURAZNOS TROCITOS WASIL 24X590"
+  },
+  {
+    "ItemCode": "304110019",
+    "ItemName": "QUESO CHANCO LAS PARCELAS LAMINADO 12X233 GR"
+  },
+  {
+    "ItemCode": "304850025",
+    "ItemName": "YOGURT GRIEGO MIX CHOCO CRUNCH OIKOS 12X142GR"
   }
 ]
