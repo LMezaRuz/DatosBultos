@@ -27864,10 +27864,6 @@
     "ItemName": "POLLO GANSO X KG (NV)"
   },
   {
-    "ItemCode": "101201028",
-    "ItemName": "LECHE ASADA TKF 1X1 KG"
-  },
-  {
     "ItemCode": "302960002",
     "ItemName": "CHOCOLATE SUC. SICAO SEMI AMARGO GANACHE 12X800 GR (ISD-A99)"
   },
@@ -48384,10 +48380,6 @@
     "ItemName": "SALMON EN PORCION CON PIEL EL GOLFO 20X500 GR"
   },
   {
-    "ItemCode": "101201022",
-    "ItemName": "ARROZ CON LECHE TKF 1X1 KG"
-  },
-  {
     "ItemCode": "101201036",
     "ItemName": "BAVAROIS DE LIMON TKF 1X1 KG"
   },
@@ -48410,18 +48402,6 @@
   {
     "ItemCode": "101201031",
     "ItemName": "CREMELL PIE DE LIMON TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "101201029",
-    "ItemName": "CREMELL SUSPIRO LIMEÑO TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "101201032",
-    "ItemName": "CREMELL TIRAMISU TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "101201030",
-    "ItemName": "CREMELL TRES LECHES TKF 1X1 KG"
   },
   {
     "ItemCode": "101201040",
@@ -49414,5 +49394,25 @@
   {
     "ItemCode": "203210110",
     "ItemName": "LOMO VETADO PORCIONADO SWIFT 300 GR (6 BOLSAS X 3 UN)"
+  },
+  {
+    "ItemCode": "101201028",
+    "ItemName": "LECHE ASADA TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "101201030",
+    "ItemName": "CREMELL TRES LECHES TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "101201032",
+    "ItemName": "CREMELL TIRAMISU TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "101201029",
+    "ItemName": "CREMELL SUSPIRO LIMEÑO TKF 1X1 KG"
+  },
+  {
+    "ItemCode": "101201022",
+    "ItemName": "ARROZ CON LECHE TKF 1X1 KG"
   }
 ]
