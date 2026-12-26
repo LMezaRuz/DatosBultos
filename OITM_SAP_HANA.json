@@ -34952,10 +34952,6 @@
     "ItemName": "MUFFIN CHIPS CHOCOLATE VAINILLA 36X110 GR"
   },
   {
-    "ItemCode": "103440004",
-    "ItemName": "FRUTILLAS ENTERAS WASIL 16X500 GR"
-  },
-  {
     "ItemCode": "103910046",
     "ItemName": "MERMELADA DURAZNO LOS LAGOS 24X225"
   },
@@ -35954,10 +35950,6 @@
   {
     "ItemCode": "100005003",
     "ItemName": "ACEITE CHEF PEPITA UVA 30x500  GR"
-  },
-  {
-    "ItemCode": "100002011",
-    "ItemName": "ACEITE CHEF EXTRAVIRGEN 12X250 GR"
   },
   {
     "ItemCode": "103650038",
@@ -39014,10 +39006,6 @@
   {
     "ItemCode": "100004003",
     "ItemName": "*** NO USAR *** ACEITE BELMONT VEGETAL CON CANOLA 12X900"
-  },
-  {
-    "ItemCode": "104020003",
-    "ItemName": "ARVEJAS WASIL 48X300 GR"
   },
   {
     "ItemCode": "100151015",
@@ -43220,10 +43208,6 @@
     "ItemName": "SUPER 8 4X24 UN"
   },
   {
-    "ItemCode": "203210117",
-    "ItemName": "BIFE DE LOMO LISO MARINADO 15% 250 GR (6 BOLSAS X 4 UN)"
-  },
-  {
     "ItemCode": "400105005",
     "ItemName": "FILM ALUMINIO 30X100 MTS."
   },
@@ -43698,10 +43682,6 @@
   {
     "ItemCode": "100852019",
     "ItemName": "GALLETA DE CHIPS CHOCOLATE 28 X125 GR"
-  },
-  {
-    "ItemCode": "204090004",
-    "ItemName": "CHORITO JUGOSON EN CONCHA 5X1 KG"
   },
   {
     "ItemCode": "101303004",
@@ -46628,10 +46608,6 @@
     "ItemName": "QUESO CREMA BALDE 3,6 KG"
   },
   {
-    "ItemCode": "203210108",
-    "ItemName": "LOMO LISO PORCIONADO S/MARINAR 300 GR (6 BOLSAS X 3 UN)"
-  },
-  {
     "ItemCode": "300403007",
     "ItemName": "QUESO CREMA 1X226 GR"
   },
@@ -48012,10 +47988,6 @@
     "ItemName": "HARINA SUPER FINA GYN 1 X 25 KG"
   },
   {
-    "ItemCode": "100004005",
-    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
-  },
-  {
     "ItemCode": "204530007",
     "ItemName": "SALMON EN PORCION CON PIEL EL GOLFO 20X500 GR"
   },
@@ -49208,10 +49180,6 @@
     "ItemName": "ACEITE MARAVILLA CHEF 12X1 LT"
   },
   {
-    "ItemCode": "100002007",
-    "ItemName": "ACEITE BELMONT 12X1 LTS"
-  },
-  {
     "ItemCode": "200250008",
     "ItemName": "PAPAS PRE FRITAS NOISETTES / DUQUESAS 4x2.5 kg."
   },
@@ -49414,5 +49382,37 @@
   {
     "ItemCode": "100559007",
     "ItemName": "SAL FINA 1X1 KG"
+  },
+  {
+    "ItemCode": "100002007",
+    "ItemName": "ACEITE BELMONT 12X1 LTS"
+  },
+  {
+    "ItemCode": "100004005",
+    "ItemName": "ACEITE CRISTAL VEGETAL 12X900 CC"
+  },
+  {
+    "ItemCode": "100002011",
+    "ItemName": "ACEITE CHEF EXTRAVIRGEN 12X250 GR"
+  },
+  {
+    "ItemCode": "104020003",
+    "ItemName": "ARVEJAS WASIL 48X300 GR"
+  },
+  {
+    "ItemCode": "103440004",
+    "ItemName": "FRUTILLAS ENTERAS WASIL 16X500 GR"
+  },
+  {
+    "ItemCode": "203210117",
+    "ItemName": "BIFE DE LOMO LISO MARINADO 15% 250 GR (6 BOLSAS X 4 UN)"
+  },
+  {
+    "ItemCode": "204090004",
+    "ItemName": "CHORITO JUGOSON EN CONCHA 5X1 KG"
+  },
+  {
+    "ItemCode": "203210108",
+    "ItemName": "LOMO LISO PORCIONADO S/MARINAR 300 GR (6 BOLSAS X 3 UN)"
   }
 ]
