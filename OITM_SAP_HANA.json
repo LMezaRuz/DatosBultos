@@ -39524,10 +39524,6 @@
     "ItemName": "CAFE SAP VERGNANO EN CAPSULA (ESPRESSO POINT) 1X100 UN"
   },
   {
-    "ItemCode": "100904001",
-    "ItemName": "POLVOS DE HORNEAR 1X500 GR."
-  },
-  {
     "ItemCode": "100353001",
     "ItemName": "INFUSION MENTA DILMAH x 100"
   },
@@ -40390,10 +40386,6 @@
   {
     "ItemCode": "300156001",
     "ItemName": "YOGURT NATURAL 1X1 LT."
-  },
-  {
-    "ItemCode": "202720040",
-    "ItemName": "MIX GALLETA ARTESANAL 60 UN"
   },
   {
     "ItemCode": "100052005",
@@ -49414,5 +49406,13 @@
   {
     "ItemCode": "101305002",
     "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
+  },
+  {
+    "ItemCode": "100904001",
+    "ItemName": "POLVOS DE HORNEAR 1X500 GR."
+  },
+  {
+    "ItemCode": "202720040",
+    "ItemName": "MIX GALLETA ARTESANAL 60 UN"
   }
 ]
