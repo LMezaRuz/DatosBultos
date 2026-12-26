@@ -24092,10 +24092,6 @@
     "ItemName": "SPAGUETTI LUCCHETTI 1X5 KG."
   },
   {
-    "ItemCode": "100003006",
-    "ItemName": "ACEITE DE PALMA PARA FREIR 1X20 LT."
-  },
-  {
     "ItemCode": "304760457",
     "ItemName": "FILETE AL VACIO CAT-V IMP. BRASIL NATURAFRIG 20 KG (APROX)"
   },
@@ -24418,10 +24414,6 @@
   {
     "ItemCode": "303090003",
     "ItemName": "CREMA CHANTILLY TONADITA 12X250 GR"
-  },
-  {
-    "ItemCode": "200300003",
-    "ItemName": "ATUN LOMO IMP AL VACÍO SMART CHOICE KG"
   },
   {
     "ItemCode": "304760048",
@@ -27574,10 +27566,6 @@
   {
     "ItemCode": "204000007",
     "ItemName": "CHUNCHULES VACUNO CONG. KG (20 KG APROX.)"
-  },
-  {
-    "ItemCode": "102480002",
-    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SANTIAGO 1X4,85 LT"
   },
   {
     "ItemCode": "204050005",
@@ -31262,10 +31250,6 @@
   {
     "ItemCode": "202820010",
     "ItemName": "CAMARON IMP CHINO COCIDO PELADO 100/200 20X500 GRS"
-  },
-  {
-    "ItemCode": "202820028",
-    "ItemName": "CAMARON EC CRUDO C/CASCARA16/20 10X1 KG"
   },
   {
     "ItemCode": "600002020",
@@ -35870,10 +35854,6 @@
   {
     "ItemCode": "200500022",
     "ItemName": "BROCOLI IQF 6X1 KG."
-  },
-  {
-    "ItemCode": "101001003",
-    "ItemName": "LECHE DE COCO 1X400 GR"
   },
   {
     "ItemCode": "300351019",
@@ -48452,10 +48432,6 @@
     "ItemName": "CEBOLLA FRITA 35X300 GR"
   },
   {
-    "ItemCode": "304460002",
-    "ItemName": "QUESO MOZZARELLA EN BARRA (5 KG APROX.)"
-  },
-  {
     "ItemCode": "304760109",
     "ItemName": "LOMO VETADO AL VACIO CAT-V BRASIL SWIFT 20 KG (APROX)"
   },
@@ -48640,10 +48616,6 @@
     "ItemName": "NUEZ CUARTILLO 1X1 KG"
   },
   {
-    "ItemCode": "100201005",
-    "ItemName": "AZUCAR 10 X 1 KG"
-  },
-  {
     "ItemCode": "101356003",
     "ItemName": "SALSA BBQ HELLMANNS 8X1 KG"
   },
@@ -48726,10 +48698,6 @@
   {
     "ItemCode": "300152008",
     "ItemName": "MANTECA CRUCINA PANADERA VEGETAL 10X1"
-  },
-  {
-    "ItemCode": "101003001",
-    "ItemName": "CREMA DE COCO 1X425 GR"
   },
   {
     "ItemCode": "100803006",
@@ -49414,5 +49382,37 @@
   {
     "ItemCode": "304430000",
     "ItemName": "QUESO CREMA SMART CHOICE 12X1,36 KG"
+  },
+  {
+    "ItemCode": "102480002",
+    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SANTIAGO 1X4,85 LT"
+  },
+  {
+    "ItemCode": "100003006",
+    "ItemName": "ACEITE DE PALMA PARA FREIR 1X20 LT."
+  },
+  {
+    "ItemCode": "200300003",
+    "ItemName": "ATUN LOMO IMP AL VACÍO SMART CHOICE KG"
+  },
+  {
+    "ItemCode": "100201005",
+    "ItemName": "AZUCAR 10 X 1 KG"
+  },
+  {
+    "ItemCode": "202820028",
+    "ItemName": "CAMARON EC CRUDO C/CASCARA16/20 10X1 KG"
+  },
+  {
+    "ItemCode": "101003001",
+    "ItemName": "CREMA DE COCO 1X425 GR"
+  },
+  {
+    "ItemCode": "101001003",
+    "ItemName": "LECHE DE COCO 1X400 GR"
+  },
+  {
+    "ItemCode": "304460002",
+    "ItemName": "QUESO MOZZARELLA EN BARRA (5 KG APROX.)"
   }
 ]
