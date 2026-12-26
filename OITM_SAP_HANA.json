@@ -32404,10 +32404,6 @@
     "ItemName": "CHULETA CENTRO DE CERDO PORCIONADA 5 KG (APROX)"
   },
   {
-    "ItemCode": "102930015",
-    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
-  },
-  {
     "ItemCode": "104190001",
     "ItemName": "PAPEL HIGIENICO D.HOJA TECNOPAPEL 22 MT 2X24 UN"
   },
@@ -40564,10 +40560,6 @@
     "ItemName": "ACELGA 1X1 UN"
   },
   {
-    "ItemCode": "300157003",
-    "ItemName": "YOGURT LIGHT SURTIDOS 1X120 CC"
-  },
-  {
     "ItemCode": "400010005",
     "ItemName": "ANTIGRASA GATILLO 1x500 ML."
   },
@@ -44430,10 +44422,6 @@
   {
     "ItemCode": "200001002",
     "ItemName": "CHURROS ESPAÑOLES PREFRITOS 6X25X19 GR"
-  },
-  {
-    "ItemCode": "101010002",
-    "ItemName": "LECHE DESCREMADA S/LACTOSA COLUN 12x1 LT"
   },
   {
     "ItemCode": "200307003",
@@ -48608,18 +48596,6 @@
     "ItemName": "ESPONJA ANATOMICA 1X3 UN. (C500414)"
   },
   {
-    "ItemCode": "101351003",
-    "ItemName": "AJI EN CREMA TRAVERSO 10X1 KG"
-  },
-  {
-    "ItemCode": "101352003",
-    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
-  },
-  {
-    "ItemCode": "101354005",
-    "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
-  },
-  {
     "ItemCode": "100201003",
     "ItemName": "AZUCAR GRANULADA IANSA 1X5 KG"
   },
@@ -48630,10 +48606,6 @@
   {
     "ItemCode": "100850015",
     "ItemName": "SUPER 8 4X24 UN"
-  },
-  {
-    "ItemCode": "100350004",
-    "ItemName": "CAFE KIMBO MOLIDO LIGHT ROAST 6X1 KG"
   },
   {
     "ItemCode": "100201012",
@@ -49414,5 +49386,33 @@
   {
     "ItemCode": "202910066",
     "ItemName": "PULPA PIERNA DE CERDO DESH. 95 VL BRASIL PAMPLONA (20 KG APROX.)"
+  },
+  {
+    "ItemCode": "100350004",
+    "ItemName": "CAFE KIMBO MOLIDO LIGHT ROAST 6X1 KG"
+  },
+  {
+    "ItemCode": "101010002",
+    "ItemName": "LECHE DESCREMADA S/LACTOSA COLUN 12x1 LT"
+  },
+  {
+    "ItemCode": "101351003",
+    "ItemName": "AJI EN CREMA TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "101354005",
+    "ItemName": "MOSTAZA TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "101352003",
+    "ItemName": "KETCHUP TRAVERSO 10X1 KG"
+  },
+  {
+    "ItemCode": "102930015",
+    "ItemName": "CEREAL VIVO GRANOLA MIEL & ALMENDRAS 12X330 GR"
+  },
+  {
+    "ItemCode": "300157003",
+    "ItemName": "YOGURT LIGHT SURTIDOS 1X120 CC"
   }
 ]
