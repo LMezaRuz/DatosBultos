@@ -24284,10 +24284,6 @@
     "ItemName": "SUCEDANEO DE LIMON TRAVERSO SACHET 300 X 8 CC"
   },
   {
-    "ItemCode": "304420010",
-    "ItemName": "QUESO CHEDDAR FUNDIDO AMERICANO LAMINADO KRAFT 4X2,27 KG (8941)"
-  },
-  {
     "ItemCode": "303090003",
     "ItemName": "CREMA CHANTILLY TONADITA 12X250 GR"
   },
@@ -28404,10 +28400,6 @@
     "ItemName": "TE TWININGS PRINCE OF WALES 20 GR 1X10 UN"
   },
   {
-    "ItemCode": "202900000",
-    "ItemName": "TOCINO AHUMADO LAMINADO CONGELADO 1 KG"
-  },
-  {
     "ItemCode": "204140015",
     "ItemName": "PAN DE PAPA 12 CM 80X80 GR"
   },
@@ -32516,10 +32508,6 @@
     "ItemName": "AJI JALAPEÑO LAMINADO 1 X 1 KG"
   },
   {
-    "ItemCode": "203200032",
-    "ItemName": "POP CORN PECHUGA DE POLLO REBOZADA 4X2,5 KG"
-  },
-  {
     "ItemCode": "202910059",
     "ItemName": "PALETA DE CERDO C/HUESO BRASIL AURORA 25 KG (APROX)"
   },
@@ -36334,10 +36322,6 @@
   {
     "ItemCode": "104600004",
     "ItemName": "SERVILLETA COCKTAIL BLANCAS H/S TECNOPAPEL 15X200 UN"
-  },
-  {
-    "ItemCode": "204790037",
-    "ItemName": "PALTA NATURAL MOLIDA Y CON TROZOS SMART CHOICE 4X1 KG"
   },
   {
     "ItemCode": "204390008",
@@ -43396,10 +43380,6 @@
     "ItemName": "CHAMPIÑONES EN TIRAS CONGELADO 10X1 KG"
   },
   {
-    "ItemCode": "400251007",
-    "ItemName": "SERVILLETA XPRESSNAP BLANCA 12X500 UN SE70057"
-  },
-  {
     "ItemCode": "100700004",
     "ItemName": "CREMA DE POLLO (REND. 14 LT) TKF 1X1 KG"
   },
@@ -44406,14 +44386,6 @@
   {
     "ItemCode": "200500026",
     "ItemName": "PURE DE PALTA 1X1 KG."
-  },
-  {
-    "ItemCode": "200051019",
-    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
-  },
-  {
-    "ItemCode": "200051017",
-    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
   },
   {
     "ItemCode": "100302028",
@@ -47588,10 +47560,6 @@
     "ItemName": "LAVALOZAS QUIX 750ML"
   },
   {
-    "ItemCode": "100001007",
-    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SANTIAGO 12X500 CC"
-  },
-  {
     "ItemCode": "100701004",
     "ItemName": "SOPA POLLO ARROZ 20X70 GR"
   },
@@ -47818,10 +47786,6 @@
   {
     "ItemCode": "300351022",
     "ItemName": "PATE DE CERDO 16x125 GRS"
-  },
-  {
-    "ItemCode": "400250006",
-    "ItemName": "PAPEL HIGIENICO D.HOJA 20 MT 2X24 UN  HI70009"
   },
   {
     "ItemCode": "400011010",
@@ -48304,10 +48268,6 @@
     "ItemName": "VINO TINTO TETRA 12X1 LT. 12°"
   },
   {
-    "ItemCode": "100050007",
-    "ItemName": "ACEITUNAS NEGRA EN RODAJAS 1X935 GR"
-  },
-  {
     "ItemCode": "101003002",
     "ItemName": "CREMA VEGETAL DECOR UP 12X1 LT"
   },
@@ -48706,10 +48666,6 @@
   {
     "ItemCode": "200051006",
     "ItemName": "PULPA DE MARACUYA S/PEPA MINUTO VERDE 10 X 1 KG"
-  },
-  {
-    "ItemCode": "200051023",
-    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
   },
   {
     "ItemCode": "303660007",
@@ -49414,5 +49370,49 @@
   {
     "ItemCode": "304430000",
     "ItemName": "QUESO CREMA SMART CHOICE 12X1,36 KG"
+  },
+  {
+    "ItemCode": "100050007",
+    "ItemName": "ACEITUNAS NEGRA EN RODAJAS 1X935 GR"
+  },
+  {
+    "ItemCode": "204790037",
+    "ItemName": "PALTA NATURAL MOLIDA Y CON TROZOS SMART CHOICE 4X1 KG"
+  },
+  {
+    "ItemCode": "202900000",
+    "ItemName": "TOCINO AHUMADO LAMINADO CONGELADO 1 KG"
+  },
+  {
+    "ItemCode": "203200032",
+    "ItemName": "POP CORN PECHUGA DE POLLO REBOZADA 4X2,5 KG"
+  },
+  {
+    "ItemCode": "400251007",
+    "ItemName": "SERVILLETA XPRESSNAP BLANCA 12X500 UN SE70057"
+  },
+  {
+    "ItemCode": "400250006",
+    "ItemName": "PAPEL HIGIENICO D.HOJA 20 MT 2X24 UN  HI70009"
+  },
+  {
+    "ItemCode": "200051023",
+    "ItemName": "PULPA DE PIÑA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051019",
+    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051017",
+    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "100001007",
+    "ItemName": "ACEITE DE OLIVA EXTRA VIRGEN SANTIAGO 12X500 CC"
+  },
+  {
+    "ItemCode": "304420010",
+    "ItemName": "QUESO CHEDDAR FUNDIDO AMERICANO LAMINADO KRAFT 4X2,27 KG (8941)"
   }
 ]
