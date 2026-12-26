@@ -18432,10 +18432,6 @@
     "ItemName": "TARIFA SERVICIOS $1650"
   },
   {
-    "ItemCode": "MAQ001400",
-    "ItemName": "TARIFA SERVICIOS $1400"
-  },
-  {
     "ItemCode": "304760500",
     "ItemName": "PALANCA AL VACIO CAT-V BRASIL MATABOI 20 KG (APROX) LOCAL"
   },
@@ -44016,10 +44012,6 @@
     "ItemName": "SEMILLA DE SESAMO BLANCO 1X1 KG."
   },
   {
-    "ItemCode": "304430007",
-    "ItemName": "QUESO CREMA EN BALDE MILKAUT 1X3,6 KG"
-  },
-  {
     "ItemCode": "104090001",
     "ItemName": "LOCOS COCIDOS NACIONAL FRASCO 1X1 KG"
   },
@@ -47832,10 +47824,6 @@
     "ItemName": "DULCE MEMBRILLO WATTS 12X250G"
   },
   {
-    "ItemCode": "103700004",
-    "ItemName": "LECHE CONDENSADA NESTLE BOLSA 3X6 KG"
-  },
-  {
     "ItemCode": "100002007",
     "ItemName": "ACEITE BELMONT 12X1 LTS"
   },
@@ -49414,5 +49402,17 @@
   {
     "ItemCode": "MAQ001200",
     "ItemName": "TARIFA SERVICIOS $1200"
+  },
+  {
+    "ItemCode": "MAQ001400",
+    "ItemName": "TARIFA SERVICIOS $1400"
+  },
+  {
+    "ItemCode": "304430007",
+    "ItemName": "QUESO CREMA EN BALDE MILKAUT 1X3,6 KG"
+  },
+  {
+    "ItemCode": "103700004",
+    "ItemName": "LECHE CONDENSADA NESTLE BOLSA 3X6 KG"
   }
 ]
