@@ -18352,10 +18352,6 @@
     "ItemName": "[LOG] TE LIPTON YELLOW LABEL 48X20 BLS"
   },
   {
-    "ItemCode": "MAQ001355",
-    "ItemName": "TARIFA SERVICIOS $1355"
-  },
-  {
     "ItemCode": "MAQ001600",
     "ItemName": "TARIFA SERVICIOS $1600"
   },
@@ -18662,18 +18658,6 @@
   {
     "ItemCode": "204650003",
     "ItemName": "SURTIDO DE MARISCOS IMPORTADO SMART CHOICE 20X500 GR"
-  },
-  {
-    "ItemCode": "MAQ001395",
-    "ItemName": "TARIFA SERVICIOS $1395"
-  },
-  {
-    "ItemCode": "MAQ001350",
-    "ItemName": "TARIFA SERVICIOS $1350"
-  },
-  {
-    "ItemCode": "MAQ001200",
-    "ItemName": "TARIFA SERVICIOS $1200"
   },
   {
     "ItemCode": "MAQ001519",
@@ -49414,5 +49398,21 @@
   {
     "ItemCode": "200250015",
     "ItemName": "PAPAS PREFRITAS CRINKLE FARM FRITES 5X2,5 KG"
+  },
+  {
+    "ItemCode": "MAQ001350",
+    "ItemName": "TARIFA SERVICIOS $1350"
+  },
+  {
+    "ItemCode": "MAQ001355",
+    "ItemName": "TARIFA SERVICIOS $1355"
+  },
+  {
+    "ItemCode": "MAQ001395",
+    "ItemName": "TARIFA SERVICIOS $1395"
+  },
+  {
+    "ItemCode": "MAQ001200",
+    "ItemName": "TARIFA SERVICIOS $1200"
   }
 ]
