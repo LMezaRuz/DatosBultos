@@ -28160,10 +28160,6 @@
     "ItemName": "TE HOJAS SUPREMO ESPECIAL 20X250 GR"
   },
   {
-    "ItemCode": "304760047",
-    "ItemName": "FILETE AL VACIO CAT V BRASIL - LOCAL X KG (20 KG APROX)"
-  },
-  {
     "ItemCode": "100356006",
     "ItemName": "TE HIERBAS SURTIDAS SUPREMO  1X100 UN."
   },
@@ -31862,10 +31858,6 @@
   {
     "ItemCode": "404600009",
     "ItemName": "SERVILLETA MESA NEGRA PREMIUM 50 UN 14X1UN (SE70065)"
-  },
-  {
-    "ItemCode": "104110000",
-    "ItemName": "TOFU 12X307 GRS."
   },
   {
     "ItemCode": "104040000",
@@ -46652,10 +46644,6 @@
     "ItemName": "QUESO CAMEMBERT 1X100 GR."
   },
   {
-    "ItemCode": "300400008",
-    "ItemName": "QUESO RICOTTA 1X1 KG."
-  },
-  {
     "ItemCode": "104580000",
     "ItemName": "COUS COUS 1X500 GR"
   },
@@ -46850,10 +46838,6 @@
   {
     "ItemCode": "104560006",
     "ItemName": "SALSA DE TOMATE POMAROLA ITALIANA 10X1 KG"
-  },
-  {
-    "ItemCode": "300406003",
-    "ItemName": "QUESO MOZZARELLA GRANULADO 1X1 KG"
   },
   {
     "ItemCode": "400010017",
@@ -47344,10 +47328,6 @@
     "ItemName": "NECTAR DE NARANJA LIGHT PET 1X1.5 LT."
   },
   {
-    "ItemCode": "100402002",
-    "ItemName": "VINO TINTO TETRA 12X1 LT. 12°"
-  },
-  {
     "ItemCode": "100302003",
     "ItemName": "COCA COLA ORIGINAL 6X1,5 LT"
   },
@@ -47414,10 +47394,6 @@
   {
     "ItemCode": "101007020",
     "ItemName": "LECHE EN POLVO 12% MATERIA GRASA TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "102660000",
-    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
   },
   {
     "ItemCode": "100101012",
@@ -48192,10 +48168,6 @@
     "ItemName": "MOSTAZA HEINZ 10X 1KG"
   },
   {
-    "ItemCode": "304490000",
-    "ItemName": "QUESILLO COLUN 18X320 GR"
-  },
-  {
     "ItemCode": "300157010",
     "ItemName": "YOGURT AFLANADO NATURAL SOPROLE 1X155 GR."
   },
@@ -48508,10 +48480,6 @@
     "ItemName": "FRAMBUESAS C/CHOCOLATE Y YOGURT LIVE MORE 20X70 GR"
   },
   {
-    "ItemCode": "204140004",
-    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
-  },
-  {
     "ItemCode": "200456050",
     "ItemName": "CHURRASCO DE ASIENTO (MUSCULO) AL VACIO 6X1 KG (MM)"
   },
@@ -48710,10 +48678,6 @@
   {
     "ItemCode": "204140009",
     "ItemName": "HALLULLA PRECOCIDA CONGELADA 94X85 GR"
-  },
-  {
-    "ItemCode": "103940024",
-    "ItemName": "MOSTAZA DIJON CLOVIS 6X830 GR"
   },
   {
     "ItemCode": "200455004",
@@ -48990,10 +48954,6 @@
   {
     "ItemCode": "204710001",
     "ItemName": "TORTILLA DE TRIGO 12'' (30 CM) SYSCO 8X12 UN"
-  },
-  {
-    "ItemCode": "100402001",
-    "ItemName": "VINO BLANCO TETRA 12X1 LT. 12°"
   },
   {
     "ItemCode": "100003006",
@@ -49300,10 +49260,6 @@
     "ItemName": "KETCHUP CAROZZI 10X1 KG"
   },
   {
-    "ItemCode": "100200003",
-    "ItemName": "AZUCAR FLOR 10X1 KG"
-  },
-  {
     "ItemCode": "100201005",
     "ItemName": "AZUCAR 10 X 1 KG"
   },
@@ -49346,10 +49302,6 @@
   {
     "ItemCode": "101305001",
     "ItemName": "SALSA DE FRAMBUESA GOURMET 1X1 KG."
-  },
-  {
-    "ItemCode": "101305002",
-    "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
   },
   {
     "ItemCode": "101305005",
@@ -49412,7 +49364,55 @@
     "ItemName": "MOUSSE DE FRAMBUESA TKF 1X1 KG"
   },
   {
+    "ItemCode": "300406003",
+    "ItemName": "QUESO MOZZARELLA GRANULADO 1X1 KG"
+  },
+  {
+    "ItemCode": "304490000",
+    "ItemName": "QUESILLO COLUN 18X320 GR"
+  },
+  {
+    "ItemCode": "300400008",
+    "ItemName": "QUESO RICOTTA 1X1 KG."
+  },
+  {
+    "ItemCode": "101305002",
+    "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
+  },
+  {
+    "ItemCode": "102660000",
+    "ItemName": "AZUCAR RUBIA IANSA 18X500 GR"
+  },
+  {
+    "ItemCode": "100200003",
+    "ItemName": "AZUCAR FLOR 10X1 KG"
+  },
+  {
+    "ItemCode": "100402001",
+    "ItemName": "VINO BLANCO TETRA 12X1 LT. 12°"
+  },
+  {
     "ItemCode": "101353038",
     "ItemName": "MAYONESA KRAFT DELI 10X1KG"
+  },
+  {
+    "ItemCode": "204140004",
+    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
+  },
+  {
+    "ItemCode": "104110000",
+    "ItemName": "TOFU 12X307 GRS."
+  },
+  {
+    "ItemCode": "103940024",
+    "ItemName": "MOSTAZA DIJON CLOVIS 6X830 GR"
+  },
+  {
+    "ItemCode": "100402002",
+    "ItemName": "VINO TINTO TETRA 12X1 LT. 12°"
+  },
+  {
+    "ItemCode": "304760047",
+    "ItemName": "FILETE AL VACIO CAT V BRASIL - LOCAL X KG (20 KG APROX)"
   }
 ]
