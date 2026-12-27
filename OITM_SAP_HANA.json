@@ -24204,10 +24204,6 @@
     "ItemName": "HAMBURGUESA DE VACUNO PREMIUM PAMPA VERDE 36X100 GR"
   },
   {
-    "ItemCode": "204090022",
-    "ItemName": "OSTION CON CORAL IQF C 20% 10X1 KG"
-  },
-  {
     "ItemCode": "204090023",
     "ItemName": "OSTION CON CORAL IQF C 30% 10X1 KG"
   },
@@ -34716,10 +34712,6 @@
     "ItemName": "MEDIA PECHUGA DE POLLO S/HUESO S/PIEL CAJA (APROX 15 KG)"
   },
   {
-    "ItemCode": "200302019",
-    "ItemName": "CAMARON IMP CH CRUDO PELADO DESV 36/40 1X1 KG"
-  },
-  {
     "ItemCode": "202720038",
     "ItemName": "MUFFIN CHIPS CHOCOLATE VAINILLA 36X110 GR"
   },
@@ -35528,10 +35520,6 @@
     "ItemName": "GALLETA OREO EN TROZOS MEDIANOS 2X4 KG."
   },
   {
-    "ItemCode": "304470001",
-    "ItemName": "QUESO PARMESANO EN HEBRAS 10X500 GR"
-  },
-  {
     "ItemCode": "104670064",
     "ItemName": "TE LIPTON YELLOW LABEL 10 X 50 BLS"
   },
@@ -35736,10 +35724,6 @@
     "ItemName": "DULCE MEMBRILLO WATTS 12X1 KG"
   },
   {
-    "ItemCode": "300401005",
-    "ItemName": "QUESO AZUL/ROQUEFORT KG (PIEZA 2.2 KG APROX)"
-  },
-  {
     "ItemCode": "202720030",
     "ItemName": "MUFFIN DE LIMON CON GLASEADO DE AZUCAR 20X110 GR"
   },
@@ -35866,10 +35850,6 @@
   {
     "ItemCode": "204010002",
     "ItemName": "SALSA CHILIS CON CARNE 3X2 KG (MP)"
-  },
-  {
-    "ItemCode": "204090006",
-    "ItemName": "BANDEJA DE MACHAS (MEDIA CONCHA) 25X20 UN"
   },
   {
     "ItemCode": "203510015",
@@ -43684,10 +43664,6 @@
     "ItemName": "QUESO MOZZARELLA GRANULADO 1X1 KG"
   },
   {
-    "ItemCode": "300400008",
-    "ItemName": "QUESO RICOTTA 1X1 KG."
-  },
-  {
     "ItemCode": "101201035",
     "ItemName": "BAVAROIS DE NARANJA TKF 1X1 KG"
   },
@@ -48888,10 +48864,6 @@
     "ItemName": "MAYONESA KRAFT DELI 10X1KG"
   },
   {
-    "ItemCode": "202820009",
-    "ItemName": "CAMARON IMP CHINO COCIDO PELADO DESV 36-40 10 X 1 KG"
-  },
-  {
     "ItemCode": "400010020",
     "ItemName": "LIMPIADOR BAÑOS C/AMONIO CUATERNARIO DEFORT 2X5 LT"
   },
@@ -49008,10 +48980,6 @@
     "ItemName": "GNOCCHI DE PAPA 12X500 GR"
   },
   {
-    "ItemCode": "203200030",
-    "ItemName": "MILANESA DE POLLO REBOZADA SADIA 3 X 3 KG"
-  },
-  {
     "ItemCode": "204790037",
     "ItemName": "PALTA NATURAL MOLIDA Y CON TROZOS SMART CHOICE 4X1 KG"
   },
@@ -49042,10 +49010,6 @@
   {
     "ItemCode": "200455011",
     "ItemName": "ALITAS REBOZADAS SADIA (CHICKEN WINGS) 3X2 KG"
-  },
-  {
-    "ItemCode": "203210129",
-    "ItemName": "CARNE MECHADA CAMPESTRE CONGELADA 8X1 KG"
   },
   {
     "ItemCode": "100904003",
@@ -49082,10 +49046,6 @@
   {
     "ItemCode": "101305002",
     "ItemName": "SALSA DE CHOCOLATE GOURMET 1X1 KG."
-  },
-  {
-    "ItemCode": "300351005",
-    "ItemName": "JAMON SERRANO 1X500 GR"
   },
   {
     "ItemCode": "100202001",
@@ -49384,10 +49344,6 @@
     "ItemName": "MANTEQUILLA CON SAL 1X250 GR."
   },
   {
-    "ItemCode": "104020000",
-    "ItemName": "PIMIENTO MORRON ROJO ENTERO 6X2,5 KG"
-  },
-  {
     "ItemCode": "101403002",
     "ItemName": "PALMITO ENTERO SMART CHOICE 12X800 GR"
   },
@@ -49414,5 +49370,49 @@
   {
     "ItemCode": "200051019",
     "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "304470001",
+    "ItemName": "QUESO PARMESANO EN HEBRAS 10X500 GR"
+  },
+  {
+    "ItemCode": "204090006",
+    "ItemName": "BANDEJA DE MACHAS (MEDIA CONCHA) 25X20 UN"
+  },
+  {
+    "ItemCode": "200302019",
+    "ItemName": "CAMARON IMP CH CRUDO PELADO DESV 36/40 1X1 KG"
+  },
+  {
+    "ItemCode": "202820009",
+    "ItemName": "CAMARON IMP CHINO COCIDO PELADO DESV 36-40 10 X 1 KG"
+  },
+  {
+    "ItemCode": "204090022",
+    "ItemName": "OSTION CON CORAL IQF C 20% 10X1 KG"
+  },
+  {
+    "ItemCode": "203200030",
+    "ItemName": "MILANESA DE POLLO REBOZADA SADIA 3 X 3 KG"
+  },
+  {
+    "ItemCode": "300400008",
+    "ItemName": "QUESO RICOTTA 1X1 KG."
+  },
+  {
+    "ItemCode": "300401005",
+    "ItemName": "QUESO AZUL/ROQUEFORT KG (PIEZA 2.2 KG APROX)"
+  },
+  {
+    "ItemCode": "203210129",
+    "ItemName": "CARNE MECHADA CAMPESTRE CONGELADA 8X1 KG"
+  },
+  {
+    "ItemCode": "104020000",
+    "ItemName": "PIMIENTO MORRON ROJO ENTERO 6X2,5 KG"
+  },
+  {
+    "ItemCode": "300351005",
+    "ItemName": "JAMON SERRANO 1X500 GR"
   }
 ]
