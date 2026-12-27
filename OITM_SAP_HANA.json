@@ -39620,10 +39620,6 @@
     "ItemName": "PURE DE PAPAS MAGGI 8X751 GR"
   },
   {
-    "ItemCode": "101300004",
-    "ItemName": "CHOCOLATE POLVO (AMARGO) 25X150 GRS"
-  },
-  {
     "ItemCode": "101300005",
     "ItemName": "CHOCOLATE POLVO (DULCE) 25X200 GRS"
   },
@@ -40074,10 +40070,6 @@
   {
     "ItemCode": "300351028",
     "ItemName": "JAMON SANDWICH  1x500 g."
-  },
-  {
-    "ItemCode": "100950002",
-    "ItemName": "CLARA DE HUEVO (ALBUMINA) 1X1 KG"
   },
   {
     "ItemCode": "300001008",
@@ -44392,10 +44384,6 @@
     "ItemName": "HARINA ESPECIALIDAD PIZZA YANINE 1X25 KG"
   },
   {
-    "ItemCode": "101300002",
-    "ItemName": "CHOCOLATE DULCE EN POLVO 1X1 KG."
-  },
-  {
     "ItemCode": "102580001",
     "ItemName": "ALMIDON DE MAIZ TKAIZENA TKF 10 X 1 K"
   },
@@ -46308,10 +46296,6 @@
     "ItemName": "AZUCAR GRANULADA IANSA SACHET 1X60X5 GRS."
   },
   {
-    "ItemCode": "100202013",
-    "ItemName": "ENDULZANTE POLVO STEVIA 400X0.5 GR."
-  },
-  {
     "ItemCode": "100250003",
     "ItemName": "ABLANDADOR DE CARNE 1X1 KG."
   },
@@ -47284,20 +47268,12 @@
     "ItemName": "GYOZA DE POLLO DIEZ PUNTOS 5X30 UN"
   },
   {
-    "ItemCode": "101300003",
-    "ItemName": "CHOCOLATE AMARGO EN POLVO 1X1 KG."
-  },
-  {
     "ItemCode": "101305007",
     "ItemName": "SALSA DE CHOCOLATE FOOD SERVICE 1X1 LT."
   },
   {
     "ItemCode": "200500023",
     "ItemName": "COLIFLOR IQF 7X1 KG."
-  },
-  {
-    "ItemCode": "100751005",
-    "ItemName": "MERMELADA DE GUINDA 1X250 GR"
   },
   {
     "ItemCode": "200201009",
@@ -48166,10 +48142,6 @@
   {
     "ItemCode": "300351022",
     "ItemName": "PATE DE CERDO 16x125 GRS"
-  },
-  {
-    "ItemCode": "300001002",
-    "ItemName": "CHOCOLATE CALLEBAUT SEMI AMARGO 54,5% 6X1 KG (811-U73)"
   },
   {
     "ItemCode": "104670066",
@@ -49414,5 +49386,33 @@
   {
     "ItemCode": "100550001",
     "ItemName": "AJI DE COLOR 1X1 KG"
+  },
+  {
+    "ItemCode": "100950002",
+    "ItemName": "CLARA DE HUEVO (ALBUMINA) 1X1 KG"
+  },
+  {
+    "ItemCode": "100751005",
+    "ItemName": "MERMELADA DE GUINDA 1X250 GR"
+  },
+  {
+    "ItemCode": "100202013",
+    "ItemName": "ENDULZANTE POLVO STEVIA 400X0.5 GR."
+  },
+  {
+    "ItemCode": "101300002",
+    "ItemName": "CHOCOLATE DULCE EN POLVO 1X1 KG."
+  },
+  {
+    "ItemCode": "101300003",
+    "ItemName": "CHOCOLATE AMARGO EN POLVO 1X1 KG."
+  },
+  {
+    "ItemCode": "101300004",
+    "ItemName": "CHOCOLATE POLVO (AMARGO) 25X150 GRS"
+  },
+  {
+    "ItemCode": "300001002",
+    "ItemName": "CHOCOLATE CALLEBAUT SEMI AMARGO 54,5% 6X1 KG (811-U73)"
   }
 ]
