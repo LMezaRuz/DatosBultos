@@ -26788,10 +26788,6 @@
     "ItemName": "ARANDANO IQF SMART CHOICE 10 X 1KG"
   },
   {
-    "ItemCode": "200050014",
-    "ItemName": "MORA IQF SMART CHOICE 10 X 1KG"
-  },
-  {
     "ItemCode": "200051044",
     "ItemName": "PULPA DE FRAMBUESAS SMART CHOICE S/S 10 X 1 KG"
   },
@@ -32094,10 +32090,6 @@
   {
     "ItemCode": "304460012",
     "ItemName": "QUESO MOZZARELLA NOAL BARRA 5X2,6 KG APROX"
-  },
-  {
-    "ItemCode": "304010001",
-    "ItemName": "SALSA CHEDDAR 100% LACTEO TONADITA 4X1 KG"
   },
   {
     "ItemCode": "202730018",
@@ -46580,10 +46572,6 @@
     "ItemName": "CROQUETA MERLUZA APANADA EL GOLFO 60X100 GR"
   },
   {
-    "ItemCode": "203230004",
-    "ItemName": "ARROLLADO DE JAMÓN QUESO DIEZ PUNTOS 10X10 UN"
-  },
-  {
     "ItemCode": "100101004",
     "ItemName": "ARROZ INTEGRAL TUCAPEL 10X1 KG"
   },
@@ -47002,10 +46990,6 @@
   {
     "ItemCode": "104210021",
     "ItemName": "ESPIRAL INTEGRAL 1X400 GR"
-  },
-  {
-    "ItemCode": "203230003",
-    "ItemName": "ARROLLADO DE PRIMAVERA DIEZ PUNTOS  10X10 UN"
   },
   {
     "ItemCode": "104670004",
@@ -48116,10 +48100,6 @@
     "ItemName": "NUTELLA UNIDAD 1X350 GR."
   },
   {
-    "ItemCode": "100101005",
-    "ItemName": "ARROZ G2 IMPORTADO 10X1 KG"
-  },
-  {
     "ItemCode": "100101016",
     "ItemName": "ARROZ G2 LARGO ANCHO MIRAFLORES 10X1 KG (571657)"
   },
@@ -48318,10 +48298,6 @@
   {
     "ItemCode": "300400009",
     "ItemName": "QUESO DE CABRA BARRA KG (3 KG APROX)"
-  },
-  {
-    "ItemCode": "200500008",
-    "ItemName": "PASTA DE CHOCLO 7X1 KG."
   },
   {
     "ItemCode": "203430017",
@@ -49414,5 +49390,29 @@
   {
     "ItemCode": "100101009",
     "ItemName": "ARROZ G1 MIRAFLORES 10X1 KG"
+  },
+  {
+    "ItemCode": "200050014",
+    "ItemName": "MORA IQF SMART CHOICE 10 X 1KG"
+  },
+  {
+    "ItemCode": "200500008",
+    "ItemName": "PASTA DE CHOCLO 7X1 KG."
+  },
+  {
+    "ItemCode": "304010001",
+    "ItemName": "SALSA CHEDDAR 100% LACTEO TONADITA 4X1 KG"
+  },
+  {
+    "ItemCode": "100101005",
+    "ItemName": "ARROZ G2 IMPORTADO 10X1 KG"
+  },
+  {
+    "ItemCode": "203230004",
+    "ItemName": "ARROLLADO DE JAMÓN QUESO DIEZ PUNTOS 10X10 UN"
+  },
+  {
+    "ItemCode": "203230003",
+    "ItemName": "ARROLLADO DE PRIMAVERA DIEZ PUNTOS  10X10 UN"
   }
 ]
