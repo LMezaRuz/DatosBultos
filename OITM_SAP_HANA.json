@@ -26492,14 +26492,6 @@
     "ItemName": "GINGER ALE LATA 6 UN X 310 CC"
   },
   {
-    "ItemCode": "100304046",
-    "ItemName": "NECTAR PERA JUMEX 24X335 ML."
-  },
-  {
-    "ItemCode": "100304048",
-    "ItemName": "NECTAR GUAYABA JUMEX 24X335 ML."
-  },
-  {
     "ItemCode": "100304050",
     "ItemName": "NECTAR MANGO JUMEX 12X460 ML."
   },
@@ -28382,10 +28374,6 @@
   {
     "ItemCode": "102930006",
     "ItemName": "CEREAL CHOCAPIC 18X330 GR"
-  },
-  {
-    "ItemCode": "202910022",
-    "ItemName": "COSTILLAR DE CERDO LOCAL (APROX 18 KG)"
   },
   {
     "ItemCode": "104320009",
@@ -32090,10 +32078,6 @@
   {
     "ItemCode": "203210111",
     "ItemName": "LOMO VETADO PORCIONADO S/MARINAR 250 GR (6 BOLSAS X 4 UN)"
-  },
-  {
-    "ItemCode": "304760108",
-    "ItemName": "LOMO LISO AL VACIO CAT-V BRASIL SWIFT 20 KG (APROX)"
   },
   {
     "ItemCode": "203550001",
@@ -36134,10 +36118,6 @@
   {
     "ItemCode": "103850003",
     "ItemName": "MANTEQUILLA LIQUIDA PACIFIC 6X3,79 LT"
-  },
-  {
-    "ItemCode": "304420004",
-    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
   },
   {
     "ItemCode": "200303012",
@@ -43052,10 +43032,6 @@
     "ItemName": "BAVAROIS DE FRAMBUESA TKF 1X1 KG"
   },
   {
-    "ItemCode": "204300083",
-    "ItemName": "ALA ENTERA DE POLLO CONG. BRASIL AURORA 1X15 KG"
-  },
-  {
     "ItemCode": "101201046",
     "ItemName": "AVENA CON LECHE TKF 1 X1 KG"
   },
@@ -43094,10 +43070,6 @@
   {
     "ItemCode": "100701016",
     "ItemName": "SOPA DE POLLO CON VERDURAS (REND. 16 LT) TKF 1X1 KG"
-  },
-  {
-    "ItemCode": "204300084",
-    "ItemName": "TRUTRO ALA DE POLLO CONG. BRASIL AURORA 6X2 KG"
   },
   {
     "ItemCode": "100351003",
@@ -47424,10 +47396,6 @@
     "ItemName": "MANTEQUILLA SIN SAL 1X250 GR."
   },
   {
-    "ItemCode": "100304010",
-    "ItemName": "JUGO DE MANZANA JUMEX 24X335 ML."
-  },
-  {
     "ItemCode": "202910066",
     "ItemName": "PULPA PIERNA DE CERDO DESH. 95 VL BRASIL PAMPLONA (20 KG APROX.)"
   },
@@ -47446,10 +47414,6 @@
   {
     "ItemCode": "100102015",
     "ItemName": "POROTO BLANCO 10X1 KG."
-  },
-  {
-    "ItemCode": "100304009",
-    "ItemName": "JUGO DE COCO PIÑA JUMEX 24X335 ML."
   },
   {
     "ItemCode": "300100001",
@@ -48708,16 +48672,8 @@
     "ItemName": "PEPINILLO DILL LAMINADO MAIFRE 10 UN X 1 KG"
   },
   {
-    "ItemCode": "100304047",
-    "ItemName": "NECTAR MANGO JUMEX 24X335 ML."
-  },
-  {
     "ItemCode": "101100054",
     "ItemName": "MOSTACCIOLI LUCCHETTI 1X5 KG"
-  },
-  {
-    "ItemCode": "100304012",
-    "ItemName": "JUGO DE DURAZNO JUMEX 24X335 ML."
   },
   {
     "ItemCode": "100902001",
@@ -48734,10 +48690,6 @@
   {
     "ItemCode": "102700021",
     "ItemName": "FANTA NARANJA LATA SABOR ORIGINAL 6X350 CC"
-  },
-  {
-    "ItemCode": "400001003",
-    "ItemName": "BOLSA DE BASURA BIO ROLLO 70X90 1X10 UN"
   },
   {
     "ItemCode": "100600002",
@@ -49414,5 +49366,53 @@
   {
     "ItemCode": "204300022",
     "ItemName": "TRUTRO ENTERO LOCAL 1X15 KG"
+  },
+  {
+    "ItemCode": "204300084",
+    "ItemName": "TRUTRO ALA DE POLLO CONG. BRASIL AURORA 6X2 KG"
+  },
+  {
+    "ItemCode": "304760108",
+    "ItemName": "LOMO LISO AL VACIO CAT-V BRASIL SWIFT 20 KG (APROX)"
+  },
+  {
+    "ItemCode": "202910022",
+    "ItemName": "COSTILLAR DE CERDO LOCAL (APROX 18 KG)"
+  },
+  {
+    "ItemCode": "204300083",
+    "ItemName": "ALA ENTERA DE POLLO CONG. BRASIL AURORA 1X15 KG"
+  },
+  {
+    "ItemCode": "400001003",
+    "ItemName": "BOLSA DE BASURA BIO ROLLO 70X90 1X10 UN"
+  },
+  {
+    "ItemCode": "100304046",
+    "ItemName": "NECTAR PERA JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "100304047",
+    "ItemName": "NECTAR MANGO JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "100304048",
+    "ItemName": "NECTAR GUAYABA JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "100304010",
+    "ItemName": "JUGO DE MANZANA JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "100304012",
+    "ItemName": "JUGO DE DURAZNO JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "100304009",
+    "ItemName": "JUGO DE COCO PIÑA JUMEX 24X335 ML."
+  },
+  {
+    "ItemCode": "304420004",
+    "ItemName": "SALSA DE QUESO CHEDDAR 8X1 KG"
   }
 ]
