@@ -27360,10 +27360,6 @@
     "ItemName": "QUESO MOZZARELLA EN HEBRAS CALO 2X3,5 KG"
   },
   {
-    "ItemCode": "302890012",
-    "ItemName": "SALAME AHUMADO LAMINADO 1X1,6 KG"
-  },
-  {
     "ItemCode": "202730088",
     "ItemName": "MINI BERLINA DE CHOCOLATE RELLENA C/CHOCOLATE BLANCO 175X25 GR"
   },
@@ -27514,10 +27510,6 @@
   {
     "ItemCode": "300157053",
     "ItemName": "YOGURT VAINILLA CALAN 48X110 GR"
-  },
-  {
-    "ItemCode": "300156001",
-    "ItemName": "YOGURT NATURAL 1X1 LT."
   },
   {
     "ItemCode": "300156010",
@@ -32400,10 +32392,6 @@
     "ItemName": "CAMARON IMP EC CRUDO C/CASCARA SMART CHOICE 36/40 20X500 GR"
   },
   {
-    "ItemCode": "204140007",
-    "ItemName": "PAN MOLDE SANDWICH INTEGRAL 6X800 GR"
-  },
-  {
     "ItemCode": "204790044",
     "ItemName": "PRIMAVERA DE VERDURAS DIEZ PUNTOS 20X500 GR"
   },
@@ -32590,10 +32578,6 @@
   {
     "ItemCode": "103600004",
     "ItemName": "VAINILLA CAPUCCINO EN POLVO PARA VENDING 10 X 1 KG"
-  },
-  {
-    "ItemCode": "204140006",
-    "ItemName": "PAN MOLDE SANDWICH BLANCO 6X800 GR"
   },
   {
     "ItemCode": "202720006",
@@ -43056,10 +43040,6 @@
     "ItemName": "LECHE ENTERA UHT 6x200 ml."
   },
   {
-    "ItemCode": "101009001",
-    "ItemName": "LECHE CON CHOCOLATE ORIGINAL 12X1 LT."
-  },
-  {
     "ItemCode": "101009003",
     "ItemName": "LECHE FRUTILLA 6X200 CC"
   },
@@ -47612,10 +47592,6 @@
     "ItemName": "CAFE INSTANTANEO 1X500 GR"
   },
   {
-    "ItemCode": "204140004",
-    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
-  },
-  {
     "ItemCode": "400011017",
     "ItemName": "PAÑO SPONGI VIRUTEX 1X1 UN (1100580)(1300500)"
   },
@@ -49028,10 +49004,6 @@
     "ItemName": "PAPAS PREFRITAS 10MM FARM FRITES 6X2 KG"
   },
   {
-    "ItemCode": "101010001",
-    "ItemName": "LECHE SEMI DESCREMADA SIN LACTOSA 12X1 LT COLUN"
-  },
-  {
     "ItemCode": "100750005",
     "ItemName": "MANJAR COLUN BOLSA 1X1 KG"
   },
@@ -49414,5 +49386,33 @@
   {
     "ItemCode": "202820011",
     "ItemName": "CAMARON IMP CHINO COCIDO PELADO 100/200 10X1 KG"
+  },
+  {
+    "ItemCode": "204140007",
+    "ItemName": "PAN MOLDE SANDWICH INTEGRAL 6X800 GR"
+  },
+  {
+    "ItemCode": "204140006",
+    "ItemName": "PAN MOLDE SANDWICH BLANCO 6X800 GR"
+  },
+  {
+    "ItemCode": "204140004",
+    "ItemName": "MINI PAN AMASADO BLANCO 125X40 GR"
+  },
+  {
+    "ItemCode": "302890012",
+    "ItemName": "SALAME AHUMADO LAMINADO 1X1,6 KG"
+  },
+  {
+    "ItemCode": "101009001",
+    "ItemName": "LECHE CON CHOCOLATE ORIGINAL 12X1 LT."
+  },
+  {
+    "ItemCode": "300156001",
+    "ItemName": "YOGURT NATURAL 1X1 LT."
+  },
+  {
+    "ItemCode": "101010001",
+    "ItemName": "LECHE SEMI DESCREMADA SIN LACTOSA 12X1 LT COLUN"
   }
 ]
