@@ -27968,10 +27968,6 @@
     "ItemName": "CARNE DE CENTOLLA NAC 10X500 GR"
   },
   {
-    "ItemCode": "101000008",
-    "ItemName": "PREPARADO HELADO PREMIUM BOCADO 1X10 LT."
-  },
-  {
     "ItemCode": "101000009",
     "ItemName": "PREPARADO HELADO PREMIUM CHOCOLATE 1X10 LT."
   },
@@ -28190,10 +28186,6 @@
   {
     "ItemCode": "200500037",
     "ItemName": "POROTO VERDE C/ FRANCES 9X1 KG"
-  },
-  {
-    "ItemCode": "101000002",
-    "ItemName": "PREPARADO HELADO SOFT CALO CHOCOLATE 12x1 lt"
   },
   {
     "ItemCode": "101150042",
@@ -40076,10 +40068,6 @@
     "ItemName": "SALSA BBQ GOURMET 10X1 KG"
   },
   {
-    "ItemCode": "200250041",
-    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
-  },
-  {
     "ItemCode": "100304010",
     "ItemName": "JUGO DE MANZANA JUMEX 24X335 ML."
   },
@@ -43058,10 +43046,6 @@
   {
     "ItemCode": "100905002",
     "ItemName": "SEMOLA 1x500 g."
-  },
-  {
-    "ItemCode": "200001001",
-    "ItemName": "CHURROS ESPAÑOLES CRUDOS 8X25X20 GR"
   },
   {
     "ItemCode": "200200011",
@@ -46512,10 +46496,6 @@
     "ItemName": "LOMO VETADO PORCIONADO S/MARINAR 250 GR (6 BOLSAS X 4 UN)"
   },
   {
-    "ItemCode": "101000003",
-    "ItemName": "PREPARADO PARA HELADO CALO BASE 12X1"
-  },
-  {
     "ItemCode": "100351014",
     "ItemName": "CAFE CORONADO 24X170 GR"
   },
@@ -47158,10 +47138,6 @@
   {
     "ItemCode": "304340007",
     "ItemName": "POSTRE CHANDELLE 1X140 GR"
-  },
-  {
-    "ItemCode": "204180027",
-    "ItemName": "PAPAS NOISETTES / DUQUESAS 4X2,5 KG"
   },
   {
     "ItemCode": "203190049",
@@ -47854,10 +47830,6 @@
   {
     "ItemCode": "100102004",
     "ItemName": "GARBANZOS ENTEROS SIN PIEL 10X1 KG"
-  },
-  {
-    "ItemCode": "100401002",
-    "ItemName": "JARABE DE GOMA MEL 1X1,03 LT."
   },
   {
     "ItemCode": "200302015",
@@ -49526,5 +49498,33 @@
   {
     "ItemCode": "400301077",
     "ItemName": "SACO DOGGIS MEDIANO DELIVERY 1X500 UN"
+  },
+  {
+    "ItemCode": "200250041",
+    "ItemName": "PAPAS PREFRITAS 7MM SIMPLOT 8X2,25 KG"
+  },
+  {
+    "ItemCode": "101000008",
+    "ItemName": "PREPARADO HELADO PREMIUM BOCADO 1X10 LT."
+  },
+  {
+    "ItemCode": "101000002",
+    "ItemName": "PREPARADO HELADO SOFT CALO CHOCOLATE 12x1 lt"
+  },
+  {
+    "ItemCode": "101000003",
+    "ItemName": "PREPARADO PARA HELADO CALO BASE 12X1"
+  },
+  {
+    "ItemCode": "204180027",
+    "ItemName": "PAPAS NOISETTES / DUQUESAS 4X2,5 KG"
+  },
+  {
+    "ItemCode": "200001001",
+    "ItemName": "CHURROS ESPAÑOLES CRUDOS 8X25X20 GR"
+  },
+  {
+    "ItemCode": "100401002",
+    "ItemName": "JARABE DE GOMA MEL 1X1,03 LT."
   }
 ]
