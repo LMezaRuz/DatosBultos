@@ -49184,10 +49184,6 @@
     "ItemName": "HARINA SIN POLVOS 10X1 KG."
   },
   {
-    "ItemCode": "101201042",
-    "ItemName": "JALEA DE FRUTILLA (REND. 15 LT) TKF 1 X 1 KG"
-  },
-  {
     "ItemCode": "101201011",
     "ItemName": "JALEA DE FRAMBUESA (REND. 15 LT) TKF 1X1 KG"
   },
@@ -49268,16 +49264,8 @@
     "ItemName": "POLVOS DE HORNEAR 1X500 GR."
   },
   {
-    "ItemCode": "101201041",
-    "ItemName": "JALEA DE DURAZNO (REND. 15 LT) TKF 1 X 1 KG"
-  },
-  {
     "ItemCode": "300157002",
     "ItemName": "YOGURT BATIDO SURTIDOS 1X120 CC."
-  },
-  {
-    "ItemCode": "300152006",
-    "ItemName": "MANTECA CRUCINA PANADERA 10X1"
   },
   {
     "ItemCode": "204380016",
@@ -49296,20 +49284,12 @@
     "ItemName": "GYOZA DE POLLO DIEZ PUNTOS 5X30 UN"
   },
   {
-    "ItemCode": "203190061",
-    "ItemName": "LOMITO DE CERDO A LA CERVEZA CONG. 5X2 KG (GC)"
-  },
-  {
     "ItemCode": "101100039",
     "ItemName": "GNOCCHI DE PAPA 12X500 GR"
   },
   {
     "ItemCode": "100101009",
     "ItemName": "ARROZ G1 MIRAFLORES 10X1 KG"
-  },
-  {
-    "ItemCode": "100950001",
-    "ItemName": "HUEVO DESHIDRATADO ENTERO BD 1X1 KG."
   },
   {
     "ItemCode": "203430007",
@@ -49378,10 +49358,6 @@
   {
     "ItemCode": "202900008",
     "ItemName": "TOCINO AHUMADO LAMINADO SWIFT 6,8 KG"
-  },
-  {
-    "ItemCode": "203190065",
-    "ItemName": "COSTILLA BABY BACK RIBS COCIDA AHUMADA 12 UN (8 KG APROX)"
   },
   {
     "ItemCode": "104210015",
@@ -49542,5 +49518,29 @@
   {
     "ItemCode": "400105005",
     "ItemName": "FILM ALUMINIO 30X100 MTS."
+  },
+  {
+    "ItemCode": "203190065",
+    "ItemName": "COSTILLA BABY BACK RIBS COCIDA AHUMADA 12 UN (8 KG APROX)"
+  },
+  {
+    "ItemCode": "203190061",
+    "ItemName": "LOMITO DE CERDO A LA CERVEZA CONG. 5X2 KG (GC)"
+  },
+  {
+    "ItemCode": "101201042",
+    "ItemName": "JALEA DE FRUTILLA (REND. 15 LT) TKF 1 X 1 KG"
+  },
+  {
+    "ItemCode": "101201041",
+    "ItemName": "JALEA DE DURAZNO (REND. 15 LT) TKF 1 X 1 KG"
+  },
+  {
+    "ItemCode": "100950001",
+    "ItemName": "HUEVO DESHIDRATADO ENTERO BD 1X1 KG."
+  },
+  {
+    "ItemCode": "300152006",
+    "ItemName": "MANTECA CRUCINA PANADERA 10X1"
   }
 ]
