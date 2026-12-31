@@ -46712,10 +46712,6 @@
     "ItemName": "AJI DE COLOR 1X250 GR"
   },
   {
-    "ItemCode": "101011001",
-    "ItemName": "QUESO RALLADO 1X1 KG."
-  },
-  {
     "ItemCode": "100550003",
     "ItemName": "AJI DE COLOR GOURMET 1X15 GR"
   },
@@ -47108,16 +47104,8 @@
     "ItemName": "SEMILLA DE SESAMO TOSTADO 1X1 KG"
   },
   {
-    "ItemCode": "104210015",
-    "ItemName": "LASAÑA PRECOCIDA CAROZZI ESTUCHE 24X330 GR"
-  },
-  {
     "ItemCode": "101301002",
     "ItemName": "MOSTACILLA MULTICOLOR 1X250 GR"
-  },
-  {
-    "ItemCode": "104560004",
-    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
   },
   {
     "ItemCode": "100652001",
@@ -47822,10 +47810,6 @@
   {
     "ItemCode": "101351023",
     "ItemName": "AJI JALAPEÑO LAMINADO 1 X 1 KG"
-  },
-  {
-    "ItemCode": "101404002",
-    "ItemName": "TOMATE PELADO IMP. COPPOLA 6X2,5 KG"
   },
   {
     "ItemCode": "100654007",
@@ -49542,5 +49526,21 @@
   {
     "ItemCode": "203190065",
     "ItemName": "COSTILLA BABY BACK RIBS COCIDA AHUMADA 12 UN (8 KG APROX)"
+  },
+  {
+    "ItemCode": "104210015",
+    "ItemName": "LASAÑA PRECOCIDA CAROZZI ESTUCHE 24X330 GR"
+  },
+  {
+    "ItemCode": "101011001",
+    "ItemName": "QUESO RALLADO 1X1 KG."
+  },
+  {
+    "ItemCode": "101404002",
+    "ItemName": "TOMATE PELADO IMP. COPPOLA 6X2,5 KG"
+  },
+  {
+    "ItemCode": "104560004",
+    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
   }
 ]
