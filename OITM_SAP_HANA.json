@@ -23396,10 +23396,6 @@
     "ItemName": "PENNE RIGATE N°145 (PASTA) IMP ARCOORO 3X3 KG"
   },
   {
-    "ItemCode": "103480031",
-    "ItemName": "GALLETA BISCOFF LOTUS DULCE 12X124 GR"
-  },
-  {
     "ItemCode": "300400023",
     "ItemName": "QUESO REGGIANITO EN PIEZA (4,5 KG APROX.)"
   },
@@ -27356,10 +27352,6 @@
     "ItemName": "SALSA HEINZ SWEET RELISH 12X375 GR NACIONAL"
   },
   {
-    "ItemCode": "103480004",
-    "ItemName": "GALLETA MINI PALMERITAS 30X35 GR"
-  },
-  {
     "ItemCode": "204300019",
     "ItemName": "TRUTRO CUARTO DE POLLO LOCAL 1X15 KG APROX."
   },
@@ -28278,10 +28270,6 @@
   {
     "ItemCode": "200203013",
     "ItemName": "PAN HAMBURGUESA 10CM X 270 UNIDADES SIN SESAMO"
-  },
-  {
-    "ItemCode": "103480000",
-    "ItemName": "GALLETA MINI CHIPS CHOC 30X35 GR"
   },
   {
     "ItemCode": "203430007",
@@ -47788,10 +47776,6 @@
     "ItemName": "CREMA DE CHOCLO (REND. 14 LT) TKF 1X1 KG"
   },
   {
-    "ItemCode": "100951004",
-    "ItemName": "HUEVOS BLANCO EXTRA 1X180 UN."
-  },
-  {
     "ItemCode": "101452005",
     "ItemName": "VINAGRE ROSADO TRAVERSO 1X5 LT. 4% ACIDEZ"
   },
@@ -49072,10 +49056,6 @@
     "ItemName": "PAN RALLADO JAPONES PANKO AMARILLO 10X1 KG"
   },
   {
-    "ItemCode": "101354019",
-    "ItemName": "MOSTAZA HEINZ 10X 1KG"
-  },
-  {
     "ItemCode": "103940025",
     "ItemName": "MOSTAZA DIJON CLOVIS 12X200 GR"
   },
@@ -49210,10 +49190,6 @@
   {
     "ItemCode": "100852011",
     "ItemName": "GALLETA DE LIMON 1X140 GR."
-  },
-  {
-    "ItemCode": "100852013",
-    "ItemName": "GALLETA DE MANTEQUILLA 1X140 GR."
   },
   {
     "ItemCode": "101000002",
@@ -49542,5 +49518,29 @@
   {
     "ItemCode": "200455011",
     "ItemName": "ALITAS REBOZADAS SADIA (CHICKEN WINGS) 3X2 KG"
+  },
+  {
+    "ItemCode": "103480031",
+    "ItemName": "GALLETA BISCOFF LOTUS DULCE 12X124 GR"
+  },
+  {
+    "ItemCode": "103480004",
+    "ItemName": "GALLETA MINI PALMERITAS 30X35 GR"
+  },
+  {
+    "ItemCode": "103480000",
+    "ItemName": "GALLETA MINI CHIPS CHOC 30X35 GR"
+  },
+  {
+    "ItemCode": "100852013",
+    "ItemName": "GALLETA DE MANTEQUILLA 1X140 GR."
+  },
+  {
+    "ItemCode": "101354019",
+    "ItemName": "MOSTAZA HEINZ 10X 1KG"
+  },
+  {
+    "ItemCode": "100951004",
+    "ItemName": "HUEVOS BLANCO EXTRA 1X180 UN."
   }
 ]
