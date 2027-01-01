@@ -27568,10 +27568,6 @@
     "ItemName": "TALLARIN LUCCHETTI 25 X 400 GR N 77"
   },
   {
-    "ItemCode": "204380036",
-    "ItemName": "PULPA DE PIÑA RIO ALTO 5X1 KG."
-  },
-  {
     "ItemCode": "104060001",
     "ItemName": "CARAMELO MENTA 12X430 GR"
   },
@@ -28006,10 +28002,6 @@
   {
     "ItemCode": "304110020",
     "ItemName": "QUESO CHANCO LAMINADO LAS PARCELAS 8X434 GR"
-  },
-  {
-    "ItemCode": "204380034",
-    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
   },
   {
     "ItemCode": "204380032",
@@ -32276,10 +32268,6 @@
     "ItemName": "WILD PROTEIN BAR CHOCOLATE 12 DISPL X 16 UN X 45GR."
   },
   {
-    "ItemCode": "204380023",
-    "ItemName": "PULPA DE MELON TUNA RIO ALTO 5X1 KG."
-  },
-  {
     "ItemCode": "103450020",
     "ItemName": "CIRUELAS SIN CAROZO 10 X 1 KG"
   },
@@ -32424,10 +32412,6 @@
     "ItemName": "PULPA DILUIDA DE MANGO BIDON 1X5 LT"
   },
   {
-    "ItemCode": "203200017",
-    "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
-  },
-  {
     "ItemCode": "204380020",
     "ItemName": "PULPA DE DURAZNO RIO ALTO 5X1 KG."
   },
@@ -32508,14 +32492,6 @@
     "ItemName": "DURAZNOS EN TROCITOS SMART CHOICE 6X2.84 KG"
   },
   {
-    "ItemCode": "204380021",
-    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
-  },
-  {
-    "ItemCode": "204380015",
-    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
-  },
-  {
     "ItemCode": "204380029",
     "ItemName": "MORA IQF NACIONAL 10X1 KG."
   },
@@ -32590,10 +32566,6 @@
   {
     "ItemCode": "104040041",
     "ItemName": "CEBOLLA FRITA 35X300 GR"
-  },
-  {
-    "ItemCode": "204380016",
-    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
   },
   {
     "ItemCode": "304420001",
@@ -44352,10 +44324,6 @@
     "ItemName": "MANTEL NEGRO GRANDE DOGGIS 1000 UN"
   },
   {
-    "ItemCode": "200051020",
-    "ItemName": "PULPA DE MARACUYA CON PEPA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "300157001",
     "ItemName": "PACK YOGURT CALAN UNIV 12X110 GR"
   },
@@ -47336,10 +47304,6 @@
     "ItemName": "AGUA VITAL S/GAS 6 UN X 1,6 LTS"
   },
   {
-    "ItemCode": "203230005",
-    "ItemName": "EMPANADA DE CAMARON QUESO DIEZ PUNTOS  10X10 UN"
-  },
-  {
     "ItemCode": "100304011",
     "ItemName": "JUGO DE PIÑA JUMEX 24X335 ML."
   },
@@ -47446,10 +47410,6 @@
   {
     "ItemCode": "300153011",
     "ItemName": "MANTEQUILLA CON SAL SOPROLE PAN 1X250 GR."
-  },
-  {
-    "ItemCode": "203230007",
-    "ItemName": "EMPANADA DE QUESO DIEZ PUNTOS 10X10 UN"
   },
   {
     "ItemCode": "400005017",
@@ -47926,10 +47886,6 @@
   {
     "ItemCode": "400001007",
     "ItemName": "BOLSA DE BASURA BIO ROLLO 110X120  1X5 UN"
-  },
-  {
-    "ItemCode": "203230003",
-    "ItemName": "ARROLLADO DE PRIMAVERA DIEZ PUNTOS  10X10 UN"
   },
   {
     "ItemCode": "101358007",
@@ -49542,5 +49498,49 @@
   {
     "ItemCode": "101000001",
     "ItemName": "PREPARADO HELADO SOFT CALO BOCADO 12X1 LT."
+  },
+  {
+    "ItemCode": "200051020",
+    "ItemName": "PULPA DE MARACUYA CON PEPA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "204380023",
+    "ItemName": "PULPA DE MELON TUNA RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "204380021",
+    "ItemName": "PULPA DE MARACUYA S/S RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "204380034",
+    "ItemName": "PULPA DE MANGO RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "204380016",
+    "ItemName": "PULPA DE FRUTILLA RIO ALTO  5X1 KG"
+  },
+  {
+    "ItemCode": "204380015",
+    "ItemName": "PULPA DE FRAMBUESA RIO ALTO 5X1 KG"
+  },
+  {
+    "ItemCode": "204380036",
+    "ItemName": "PULPA DE PIÑA RIO ALTO 5X1 KG."
+  },
+  {
+    "ItemCode": "203230003",
+    "ItemName": "ARROLLADO DE PRIMAVERA DIEZ PUNTOS  10X10 UN"
+  },
+  {
+    "ItemCode": "203230007",
+    "ItemName": "EMPANADA DE QUESO DIEZ PUNTOS 10X10 UN"
+  },
+  {
+    "ItemCode": "203230005",
+    "ItemName": "EMPANADA DE CAMARON QUESO DIEZ PUNTOS  10X10 UN"
+  },
+  {
+    "ItemCode": "203200017",
+    "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
   }
 ]
