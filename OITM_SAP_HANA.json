@@ -35068,10 +35068,6 @@
     "ItemName": "QUESO GAUDA GRANULADO LA VAQUITA 10X1 KG (3408)"
   },
   {
-    "ItemCode": "302970005",
-    "ItemName": "CHOCOLATE REAL SICAO LECHE 33% 10X1 KG (CHM-A05)"
-  },
-  {
     "ItemCode": "204100013",
     "ItemName": "FILETE DE CORVINA SIN PIEL 500 A 1000 GR"
   },
@@ -40100,10 +40096,6 @@
     "ItemName": "TAPAPECHO KG (NV)"
   },
   {
-    "ItemCode": "300351028",
-    "ItemName": "JAMON SANDWICH  1x500 g."
-  },
-  {
     "ItemCode": "200500007",
     "ItemName": "CHAMPIÑON LAM. CONGELADO 10X1 KG"
   },
@@ -43828,10 +43820,6 @@
     "ItemName": "POROTOS WASIL 16X380"
   },
   {
-    "ItemCode": "200051017",
-    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "200051019",
     "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
   },
@@ -43922,10 +43910,6 @@
   {
     "ItemCode": "200001001",
     "ItemName": "CHURROS ESPAÑOLES CRUDOS 8X25X20 GR"
-  },
-  {
-    "ItemCode": "100855012",
-    "ItemName": "PANCHITOS 1X500 GR."
   },
   {
     "ItemCode": "400012008",
@@ -44426,10 +44410,6 @@
   {
     "ItemCode": "200304001",
     "ItemName": "CHORITOS COCIDO (MYTILUS CHILENSIS) 1X1 KG"
-  },
-  {
-    "ItemCode": "200051005",
-    "ItemName": "PULPA DE MANGO MINUTO VERDE 10 X 1 KG"
   },
   {
     "ItemCode": "100552002",
@@ -47608,10 +47588,6 @@
     "ItemName": "PULPA PIERNA DE CERDO KG ( BRASIL) (25 KG APROX.)"
   },
   {
-    "ItemCode": "100355017",
-    "ItemName": "SALSA DE CHOCOLATE MONIN 1,89 LT"
-  },
-  {
     "ItemCode": "100401002",
     "ItemName": "JARABE DE GOMA MEL 1X1,03 LT."
   },
@@ -49344,10 +49320,6 @@
     "ItemName": "ALMIDON DE MAIZ 1X1 KG"
   },
   {
-    "ItemCode": "300351005",
-    "ItemName": "JAMON SERRANO 1X500 GR"
-  },
-  {
     "ItemCode": "302890006",
     "ItemName": "JAMON DE PIERNA LAMINADO 4X500 GR"
   },
@@ -49484,14 +49456,6 @@
     "ItemName": "GALLETA DE MANTEQUILLA 1X140 GR."
   },
   {
-    "ItemCode": "100300014",
-    "ItemName": "AGUA MINERAL SIN GAS PET PUYEHUE 12X500 CC"
-  },
-  {
-    "ItemCode": "100300015",
-    "ItemName": "AGUA MINERAL CON GAS PET PUYEHUE 12X500 CC"
-  },
-  {
     "ItemCode": "101000002",
     "ItemName": "PREPARADO HELADO SOFT CALO CHOCOLATE 12x1 lt"
   },
@@ -49542,5 +49506,41 @@
   {
     "ItemCode": "203200017",
     "ItemName": "FILETILLO DE POLLO COCIDO REBOZADO IQF 10 X 1 KG"
+  },
+  {
+    "ItemCode": "200051017",
+    "ItemName": "PULPA DE FRUTILLA GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "200051005",
+    "ItemName": "PULPA DE MANGO MINUTO VERDE 10 X 1 KG"
+  },
+  {
+    "ItemCode": "100300014",
+    "ItemName": "AGUA MINERAL SIN GAS PET PUYEHUE 12X500 CC"
+  },
+  {
+    "ItemCode": "100300015",
+    "ItemName": "AGUA MINERAL CON GAS PET PUYEHUE 12X500 CC"
+  },
+  {
+    "ItemCode": "100855012",
+    "ItemName": "PANCHITOS 1X500 GR."
+  },
+  {
+    "ItemCode": "300351028",
+    "ItemName": "JAMON SANDWICH  1x500 g."
+  },
+  {
+    "ItemCode": "300351005",
+    "ItemName": "JAMON SERRANO 1X500 GR"
+  },
+  {
+    "ItemCode": "100355017",
+    "ItemName": "SALSA DE CHOCOLATE MONIN 1,89 LT"
+  },
+  {
+    "ItemCode": "302970005",
+    "ItemName": "CHOCOLATE REAL SICAO LECHE 33% 10X1 KG (CHM-A05)"
   }
 ]
