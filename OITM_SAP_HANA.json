@@ -27892,14 +27892,6 @@
     "ItemName": "MERMELADA DE DAMASCO SIN AZUCAR WATTS 24X200 GR"
   },
   {
-    "ItemCode": "101009041",
-    "ItemName": "LECHE LONCOLECHE PROTEIN FULL PRO VAINILLA 18X250"
-  },
-  {
-    "ItemCode": "103750004",
-    "ItemName": "LECHE LONCOLECHE PROTEIN FULLPRO CAPPUCCINO 18X250"
-  },
-  {
     "ItemCode": "103480002",
     "ItemName": "GALLETA MINI DULCITAS 30X35 GR"
   },
@@ -27922,10 +27914,6 @@
   {
     "ItemCode": "304760625",
     "ItemName": "GANSO AL VACIO CAT-V PARAGUAY LA TROPA BEEF LOCAL 20 KG (APROX)"
-  },
-  {
-    "ItemCode": "304850035",
-    "ItemName": "YOGURT PROTEIN NATURAL CON GRANOLA EN POTE LONCOLECHE 12X142 GR"
   },
   {
     "ItemCode": "103910026",
@@ -36530,10 +36518,6 @@
   {
     "ItemCode": "304760648",
     "ItemName": "SOBRECOSTILLA AL VACIO CAT-V IMP BRASIL FRIGOCLASS 20KG (APROX)"
-  },
-  {
-    "ItemCode": "304760453",
-    "ItemName": "SOBRECOSTILLA AL VACIO CAT-V IMP BRASIL NATURAFRIG 20KG (APROX)"
   },
   {
     "ItemCode": "304760443",
@@ -48348,10 +48332,6 @@
     "ItemName": "CALDO MAGGI GALLINA 30X12X11 GR"
   },
   {
-    "ItemCode": "200500003",
-    "ItemName": "CHOCLO EN TROZO 12X1 KG."
-  },
-  {
     "ItemCode": "300157002",
     "ItemName": "YOGURT BATIDO SURTIDOS 1X120 CC."
   },
@@ -49542,5 +49522,25 @@
   {
     "ItemCode": "400010013",
     "ItemName": "MANTENEDOR DE PISO BAMBU DEFORT 2X5 LT"
+  },
+  {
+    "ItemCode": "304760453",
+    "ItemName": "SOBRECOSTILLA AL VACIO CAT-V IMP BRASIL NATURAFRIG 20KG (APROX)"
+  },
+  {
+    "ItemCode": "200500003",
+    "ItemName": "CHOCLO EN TROZO 12X1 KG."
+  },
+  {
+    "ItemCode": "304850035",
+    "ItemName": "YOGURT PROTEIN NATURAL CON GRANOLA EN POTE LONCOLECHE 12X142 GR"
+  },
+  {
+    "ItemCode": "101009041",
+    "ItemName": "LECHE LONCOLECHE PROTEIN FULL PRO VAINILLA 18X250"
+  },
+  {
+    "ItemCode": "103750004",
+    "ItemName": "LECHE LONCOLECHE PROTEIN FULLPRO CAPPUCCINO 18X250"
   }
 ]
