@@ -32120,10 +32120,6 @@
     "ItemName": "TOPPING BROWNIE CHOCOLATE 4X1 KG."
   },
   {
-    "ItemCode": "103600003",
-    "ItemName": "LECHE EN POLVO PARA VENDING 20 X 500 GR"
-  },
-  {
     "ItemCode": "204700005",
     "ItemName": "TORTA DE CHOCOLATE 16 PORCIONES"
   },
@@ -39964,10 +39960,6 @@
     "ItemName": "ACEITE CHEF EXTRAVIRGEN 6X1 LTS"
   },
   {
-    "ItemCode": "101010006",
-    "ItemName": "LECHE LONCO S/LAC NAT ENT 12X1  KG"
-  },
-  {
     "ItemCode": "100003007",
     "ItemName": "ACEITE CHEF MAIZ  2X10 LT"
   },
@@ -40282,10 +40274,6 @@
   {
     "ItemCode": "101002007",
     "ItemName": "CREMA PARA BATIR LONCO 12X1000 ML"
-  },
-  {
-    "ItemCode": "101008006",
-    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   },
   {
     "ItemCode": "101302002",
@@ -47692,10 +47680,6 @@
     "ItemName": "CONCENTRADO SABOR FRAMBUESA TRAVERSO 1X5 LT"
   },
   {
-    "ItemCode": "100351011",
-    "ItemName": "CAFE NESCAFE STICK 180 X1.8 GR"
-  },
-  {
     "ItemCode": "101357002",
     "ItemName": "SALSA DE SOYA GOURMET 1X1 LT"
   },
@@ -47906,10 +47890,6 @@
   {
     "ItemCode": "100300006",
     "ItemName": "AGUA MINERAL CON GAS VIDRIO PUYEHUE 12X330 CC."
-  },
-  {
-    "ItemCode": "300150002",
-    "ItemName": "CREMA CHANTILLY QUILLAYES 1X250 GR"
   },
   {
     "ItemCode": "100300011",
@@ -49542,5 +49522,25 @@
   {
     "ItemCode": "300400009",
     "ItemName": "QUESO DE CABRA BARRA KG (3 KG APROX)"
+  },
+  {
+    "ItemCode": "103600003",
+    "ItemName": "LECHE EN POLVO PARA VENDING 20 X 500 GR"
+  },
+  {
+    "ItemCode": "100351011",
+    "ItemName": "CAFE NESCAFE STICK 180 X1.8 GR"
+  },
+  {
+    "ItemCode": "101010006",
+    "ItemName": "LECHE LONCO S/LAC NAT ENT 12X1  KG"
+  },
+  {
+    "ItemCode": "300150002",
+    "ItemName": "CREMA CHANTILLY QUILLAYES 1X250 GR"
+  },
+  {
+    "ItemCode": "101008006",
+    "ItemName": "LECHE ENTERA LONCO LECHE 12X1 LT"
   }
 ]
