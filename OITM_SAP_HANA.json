@@ -28072,10 +28072,6 @@
     "ItemName": "CEBOLLA EN POLVO 10 UN X 1 KG"
   },
   {
-    "ItemCode": "104210013",
-    "ItemName": "LINGUINE (TALLARINES) IMP. BERRAK 20 X 400 GR"
-  },
-  {
     "ItemCode": "102970019",
     "ItemName": "CHOCOLATE AMARGO 70% CALLEBAUT 2X10 KG"
   },
@@ -28234,10 +28230,6 @@
   {
     "ItemCode": "200203013",
     "ItemName": "PAN HAMBURGUESA 10CM X 270 UNIDADES SIN SESAMO"
-  },
-  {
-    "ItemCode": "100102012",
-    "ItemName": "POROTO NEGRO 10X1 KG."
   },
   {
     "ItemCode": "203430007",
@@ -32568,10 +32560,6 @@
     "ItemName": "LECHE EVAPORADA IDEAL NESTLE 48X390 GR"
   },
   {
-    "ItemCode": "202910051",
-    "ItemName": "CHULETA VETADA DE CERDO PORCIONADA 5 KG (APROX)"
-  },
-  {
     "ItemCode": "304760318",
     "ItemName": "LOMO LISO VACIO CAT-V BRASIL BOA CARNE 20 KG (APROX) MAYOR"
   },
@@ -35652,10 +35640,6 @@
     "ItemName": "MERMELADA FRAMBUESA EN FRASCO WATT’S 10X500 GR"
   },
   {
-    "ItemCode": "204100020",
-    "ItemName": "PANGASIUS FILETE (130/220) 10X1 KG LOCAL"
-  },
-  {
     "ItemCode": "203200041",
     "ItemName": "TIRAS DE PECHUGA DE POLLO COCIDAS CONG. 12X400 GR"
   },
@@ -35766,10 +35750,6 @@
   {
     "ItemCode": "104910007",
     "ItemName": "AGAR TEXTURAS 24 X 500 GR"
-  },
-  {
-    "ItemCode": "203510018",
-    "ItemName": "HAMBURGUESA DE VACUNO 100% CARNE T-REX 30X185 GR"
   },
   {
     "ItemCode": "202730081",
@@ -36478,10 +36458,6 @@
   {
     "ItemCode": "202900008",
     "ItemName": "TOCINO AHUMADO LAMINADO SWIFT 6,8 KG"
-  },
-  {
-    "ItemCode": "104560004",
-    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
   },
   {
     "ItemCode": "104070008",
@@ -46696,10 +46672,6 @@
     "ItemName": "NESTUM 5 CEREALES 24X250 GR"
   },
   {
-    "ItemCode": "200051019",
-    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
-  },
-  {
     "ItemCode": "100100002",
     "ItemName": "ARROZ BASMATI 1X1 KG."
   },
@@ -47428,10 +47400,6 @@
     "ItemName": "SALSA AMERICANA TRAVERSO 6X1 KG"
   },
   {
-    "ItemCode": "102790002",
-    "ItemName": "CAFE NESCAFE TRADICION GRANULADO 12X400 GR"
-  },
-  {
     "ItemCode": "101358005",
     "ItemName": "SALSA PARA PIZZA 1X3 KG."
   },
@@ -47502,10 +47470,6 @@
   {
     "ItemCode": "100351003",
     "ItemName": "CAFE NESCAFE DOLCA TARRO 1X400 GR"
-  },
-  {
-    "ItemCode": "100356001",
-    "ItemName": "TE BRASIL 1X100 UN."
   },
   {
     "ItemCode": "100052005",
@@ -48372,10 +48336,6 @@
     "ItemName": "POLVOS DE HORNEAR 1X500 GR."
   },
   {
-    "ItemCode": "100102015",
-    "ItemName": "POROTO BLANCO 10X1 KG."
-  },
-  {
     "ItemCode": "101357005",
     "ItemName": "SALSA DE SOYA TRAVERSO 1X500 CC"
   },
@@ -48814,10 +48774,6 @@
   {
     "ItemCode": "100900005",
     "ItemName": "BICARBONATO DE SODIO 1X1 KG"
-  },
-  {
-    "ItemCode": "204790020",
-    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
   },
   {
     "ItemCode": "100559004",
@@ -49542,5 +49498,49 @@
   {
     "ItemCode": "103750004",
     "ItemName": "LECHE LONCOLECHE PROTEIN FULLPRO CAPPUCCINO 18X250"
+  },
+  {
+    "ItemCode": "200051019",
+    "ItemName": "PULPA DE MANGO GUALLARAUCO 10X1 KG."
+  },
+  {
+    "ItemCode": "202910051",
+    "ItemName": "CHULETA VETADA DE CERDO PORCIONADA 5 KG (APROX)"
+  },
+  {
+    "ItemCode": "100356001",
+    "ItemName": "TE BRASIL 1X100 UN."
+  },
+  {
+    "ItemCode": "102790002",
+    "ItemName": "CAFE NESCAFE TRADICION GRANULADO 12X400 GR"
+  },
+  {
+    "ItemCode": "104210013",
+    "ItemName": "LINGUINE (TALLARINES) IMP. BERRAK 20 X 400 GR"
+  },
+  {
+    "ItemCode": "204790020",
+    "ItemName": "PRIMAVERA DE VERDURAS SMART CHOICE 10X1 KG"
+  },
+  {
+    "ItemCode": "104560004",
+    "ItemName": "PASTA DE TOMATE (TRIPLE CONCENTRADO) SMART CHOICE 12X1 KG"
+  },
+  {
+    "ItemCode": "100102015",
+    "ItemName": "POROTO BLANCO 10X1 KG."
+  },
+  {
+    "ItemCode": "100102012",
+    "ItemName": "POROTO NEGRO 10X1 KG."
+  },
+  {
+    "ItemCode": "203510018",
+    "ItemName": "HAMBURGUESA DE VACUNO 100% CARNE T-REX 30X185 GR"
+  },
+  {
+    "ItemCode": "204100020",
+    "ItemName": "PANGASIUS FILETE (130/220) 10X1 KG LOCAL"
   }
 ]
